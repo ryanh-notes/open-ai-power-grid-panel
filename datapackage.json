@@ -1,0 +1,289 @@
+{
+  "content_sha256": "750affbea0363cb1624c7cbec63a7cfd3a09dc7e010bcaa89b5b0c78e29ce6d6",
+  "description": "Zero-API-key empirical panel combining U.S. DOE/EIA-861M (51 jurisdictions monthly sales & prices, 2010\u2013present), EIA-860M (plant-level operating/planned/canceled GW by Balancing Authority & technology), EIA Monthly Table 1.1/1.1A (net generation fuel mix), and 22 U.S. SEC EDGAR XBRL filers (16 live 2026Q3 power/cooling/EPC/IPP/REIT leaders + 6 hyperscaler/neocloud CapEx demand anchors). Uses within-state (Commercial - Residential) MWh spread to isolate data-center load from weather/HVAC shocks. Regulated utilities with lagging XBRL feeds (D, AEP, SO, NEE at 2026-03-31; CEG at 2026-06-30) and DLR are intentionally excluded from 2026Q3 SEC layer composites to prevent stale-quarter distortion.",
+  "homepage": "https://ryanh-notes.github.io/open-ai-power-grid-panel/",
+  "license": "CC-BY-4.0",
+  "name": "open-ai-power-grid-panel",
+  "profile": "data-package",
+  "resources": [
+    {
+      "format": "csv",
+      "mediatype": "text/csv",
+      "name": "eia_state_monthly_panel",
+      "path": "data/silver/eia_state_monthly_panel.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "ym",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "month",
+            "type": "integer"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "cohort",
+            "type": "string"
+          },
+          {
+            "name": "data_status",
+            "type": "string"
+          },
+          {
+            "name": "res_mwh",
+            "type": "number"
+          },
+          {
+            "name": "comm_mwh",
+            "type": "number"
+          },
+          {
+            "name": "ind_mwh",
+            "type": "number"
+          },
+          {
+            "name": "total_mwh",
+            "type": "number"
+          },
+          {
+            "name": "res_price_ckwh",
+            "type": "number"
+          },
+          {
+            "name": "comm_price_ckwh",
+            "type": "number"
+          },
+          {
+            "name": "res_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "comm_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "ind_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "weather_neutral_load_yoy_pp",
+            "type": "number"
+          },
+          {
+            "name": "comm_price_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "res_price_yoy_pct",
+            "type": "number"
+          }
+        ],
+        "primaryKey": [
+          "ym",
+          "state"
+        ]
+      }
+    },
+    {
+      "format": "csv",
+      "mediatype": "text/csv",
+      "name": "eia_generator_pipeline",
+      "path": "data/silver/eia_generator_pipeline.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "sheet_status",
+            "type": "string"
+          },
+          {
+            "name": "plant_state",
+            "type": "string"
+          },
+          {
+            "name": "balancing_authority",
+            "type": "string"
+          },
+          {
+            "name": "technology",
+            "type": "string"
+          },
+          {
+            "name": "tech_bucket",
+            "type": "string"
+          },
+          {
+            "name": "is_firm_baseload",
+            "type": "boolean"
+          },
+          {
+            "name": "energy_source",
+            "type": "string"
+          },
+          {
+            "name": "target_or_op_year",
+            "type": "string"
+          },
+          {
+            "name": "unit_status_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_count",
+            "type": "integer"
+          },
+          {
+            "name": "nameplate_mw",
+            "type": "number"
+          },
+          {
+            "name": "nameplate_gw",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "format": "csv",
+      "mediatype": "text/csv",
+      "name": "sec_power_grid_panel",
+      "path": "data/silver/sec_power_grid_panel.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "layer",
+            "type": "string"
+          },
+          {
+            "name": "role",
+            "type": "string"
+          },
+          {
+            "name": "calendar_qtr",
+            "type": "string"
+          },
+          {
+            "name": "period_start",
+            "type": "string"
+          },
+          {
+            "name": "period_end",
+            "type": "string"
+          },
+          {
+            "name": "period_days",
+            "type": "integer"
+          },
+          {
+            "name": "is_14w",
+            "type": "boolean"
+          },
+          {
+            "name": "rev_filed_at",
+            "type": "string"
+          },
+          {
+            "name": "rev_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "rev_91d_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "pit_rev_91d_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "restatement_m",
+            "type": "number"
+          },
+          {
+            "name": "ocf_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "ocf_91d_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "cash_capex_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "fin_lease_add_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "op_lease_add_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "contract_liab_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "rpo_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "backlog_proxy_usd_m",
+            "type": "number"
+          },
+          {
+            "name": "backlog_kind",
+            "type": "string"
+          },
+          {
+            "name": "rev_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "ocf_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "contract_liab_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "rpo_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "backlog_yoy_pct",
+            "type": "number"
+          },
+          {
+            "name": "ocf_margin_pct",
+            "type": "number"
+          }
+        ],
+        "primaryKey": [
+          "ticker",
+          "calendar_qtr"
+        ]
+      }
+    }
+  ],
+  "title": "Open AI Power & Grid Wall (2010\u20132026)",
+  "version": "v1.0.0"
+}

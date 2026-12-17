@@ -1,0 +1,121 @@
+name: Monthly EIA Power & SEC Grid ETL, Audit & Pages Deploy
+
+on:
+  schedule:
+    # 26th & 29th of each month after U.S. DOE/EIA monthly release (~25th)
+    - cron: "0 6 26,29 * *"
+    # Weekly Monday check for SEC 10-Q/10-K filings
+    - cron: "0 6 * * 1"
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+concurrency:
+  group: "pages-open-ai-power-grid-panel"
+  cancel-in-progress: false
+
+jobs:
+  # Job 1: Isolated, zero-binary-bloat ETL + Hard Audit + Semantic-Diff Commit
+  etl-audit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install openpyxl & pytest (pinned)
+        run: pip install --quiet openpyxl==3.1.5 pytest==8.3.4
+
+      - name: Fetch EIA & SEC XBRL Bronze (with --allow-cached fallback)
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || 'OpenAIPowerGridPanel research@ryanh-notes.dev' }}
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            python3 scripts/fetch_eia.py --allow-cached
+            python3 scripts/fetch_sec_xbrl.py --allow-cached --delay 0.25
+          fi
+
+      - name: Run zero-dependency Silver/Gold audit & compiler
+        run: python3 scripts/audit_and_build.py
+
+      - name: Verify deterministic zero-diff idempotency & pytest suite
+        run: |
+          HASH1=$(sha256sum data/gold/metrics_verified.json AUDIT_REPORT.md datapackage.json site/data.js)
+          python3 scripts/audit_and_build.py
+          HASH2=$(sha256sum data/gold/metrics_verified.json AUDIT_REPORT.md datapackage.json site/data.js)
+          test "$HASH1" = "$HASH2"
+          pytest -v tests/test_pipeline.py
+
+      - name: Commit ONLY on semantic data or contract diffs
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -n "$(git status --porcelain data/ config/ AUDIT_REPORT.md datapackage.json reports/verified_vars.typ site/data.js site/*.csv)" ]]; then
+            LATEST_YM=$(python3 -c "import json; print(json.load(open('data/gold/metrics_verified.json'))['eia861m']['ym_max'])")
+            git add data/ config/ AUDIT_REPORT.md datapackage.json reports/verified_vars.typ site/data.js site/*.csv
+            git commit -m "chore(data): automated EIA/SEC power-grid pulse through ${LATEST_YM}"
+            git push
+          else
+            echo "No semantic data changes detected — skipping commit (zero churn)."
+          fi
+
+  # Job 2: Isolated Rendering & GitHub Pages Deploy (zero binary artifacts committed to main)
+  render-and-deploy-pages:
+    needs: etl-audit
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - name: Checkout latest main (post-ETL)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.12 & install pinned rendering dependencies
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned requirements
+        run: pip install --quiet -r requirements.txt
+
+      - name: Generate deterministic figures & Parquet exports
+        run: |
+          python3 scripts/audit_and_build.py
+          python3 scripts/generate_report_assets.py
+
+      - name: Install CJK & serif fonts for Typst PDF compilation on Ubuntu
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-liberation
+
+      - name: Set up Typst 0.15.1
+        uses: typst-community/setup-typst@v4
+        with:
+          typst-version: "0.15.1"
+
+      - name: Compile EN & ZH research PDFs directly into ./site
+        run: |
+          typst compile reports/AI_Power_Grid_Wall_EN.typ site/AI_Power_Grid_Wall_EN.pdf
+          typst compile reports/AI_Power_Grid_Wall_ZH.typ site/AI_Power_Grid_Wall_ZH.pdf
+
+      - name: Configure, upload & deploy GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload ./site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./site"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

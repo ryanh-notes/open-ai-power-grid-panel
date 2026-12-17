@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open AI Power &amp; Grid Wall (2010–2026) — EIA + SEC XBRL Panel</title>
+  <meta name="description" content="Zero-API-key empirical panel bridging AI CapEx into physical electricity: U.S. DOE/EIA-861M 51-state weather-neutral DiD, EIA-860M grid pipeline attrition, and 22 SEC EDGAR XBRL filers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Open AI Power &amp; Grid Wall (2010–2026)" />
+  <meta property="og:description" content="Top-6 AI Hubs +32.9 pp weather-neutral load DiD, PJM 2.16x firm baseload cancellation overhang vs ERCOT 0.69x, and +28.4% YoY Grid/Cooling SEC XBRL pulse." />
+  <meta property="og:image" content="./og_preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@ryanh_notes" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
+          integrity="sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC"
+          crossorigin="anonymous"></script>
+  <script src="./data.js"></script>
+  <style>
+    :root {
+      --bg: #faf9f6; --surface: #ffffff; --surface-alt: #f4f3ee;
+      --ink: #18181b; --muted: #52525b; --border: #e4e2da;
+      --indigo: #3b3b8f; --teal: #0f766e; --green: #2f6b3a; --ochre: #b5651d; --crimson: #b91c1c;
+      --serif: Georgia, "Songti SC", "Noto Serif SC", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 26px 24px 64px; }
+    .series-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 8px 14px; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 8px; font-size: 12.4px; color: var(--muted); margin-bottom: 18px; }
+    .series-bar a { color: var(--indigo); font-weight: 600; text-decoration: none; }
+    .series-bar a:hover { text-decoration: underline; }
+    header { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 24px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .pill { font-family: var(--mono); font-size: 11.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); }
+    .pill.verified { border-color: #bbf7d0; background: #f0fdf4; color: var(--green); font-weight: 600; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { font-family: var(--sans); font-size: 12.5px; font-weight: 600; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; text-decoration: none; transition: all 0.15s ease; }
+    .btn:hover { border-color: var(--indigo); color: var(--indigo); }
+    .btn.primary { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+    .btn.primary:hover { background: #2d2d72; color: #fff; }
+    h1 { font-family: var(--serif); font-size: clamp(27px, 3.7vw, 38px); line-height: 1.18; margin: 0 0 10px; letter-spacing: -0.02em; }
+    .subtitle { font-size: 15px; color: var(--muted); max-width: 960px; margin: 0; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 15px; margin-bottom: 24px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--indigo); border-radius: 8px; padding: 15px 17px; }
+    .kpi.crimson { border-top-color: var(--crimson); }
+    .kpi.green { border-top-color: var(--green); }
+    .kpi.ochre { border-top-color: var(--ochre); }
+    .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; margin-bottom: 5px; }
+    .kpi-val { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.15; margin-bottom: 5px; }
+    .kpi-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .section-grid { display: grid; grid-template-columns: 1fr; gap: 22px; margin-bottom: 26px; }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); gap: 22px; margin-bottom: 26px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px 22px; }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+    .card h2 { font-family: var(--serif); font-size: 19px; margin: 0 0 4px; }
+    .card-desc { font-size: 12.8px; color: var(--muted); margin: 0; max-width: 720px; }
+    .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; background: var(--surface-alt); }
+    .seg button { border: 0; background: transparent; padding: 6px 10px; font-size: 11.8px; font-weight: 600; color: var(--muted); cursor: pointer; }
+    .seg button.active { background: var(--indigo); color: #fff; }
+    select.picker, input.searchbox { font-family: var(--sans); font-size: 12.2px; font-weight: 600; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); }
+    .chart-box { position: relative; height: 355px; width: 100%; }
+    .chart-box.tall { height: 390px; }
+    .callout { margin-top: 12px; padding: 10px 13px; border-radius: 6px; border-left: 3.5px solid var(--green); background: #f3f8f4; font-size: 12.6px; color: #1f2937; }
+    .callout.warn { border-left-color: var(--ochre); background: #fbf5ee; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.4px; }
+    th, td { padding: 7.5px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { font-size: 10.8px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: var(--surface-alt); position: sticky; top: 0; }
+    td.num, th.num { text-align: right; font-family: var(--mono); }
+    .pos { color: var(--green); font-weight: 700; }
+    .neg { color: var(--crimson); font-weight: 700; }
+    .table-scroll { max-height: 415px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; }
+    .audit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 12px; }
+    .audit-item { border: 1px solid var(--border); border-left: 3.5px solid var(--indigo); border-radius: 6px; padding: 12px 14px; background: #fcfcfb; font-size: 12.6px; }
+    .audit-item.warn { border-left-color: var(--ochre); }
+    .audit-item strong { display: block; margin-bottom: 4px; color: var(--ink); }
+    footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.4px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    footer a { color: var(--indigo); text-decoration: none; font-weight: 600; }
+    @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } .chart-box { height: 295px; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="series-bar">
+    <span id="seriesText">Open AI Economy Data Series · 3/4 Physical Power &amp; Grid Wall</span>
+    <span>
+      <a href="https://ryanh-notes.github.io/open-memory-panel/" target="_blank" rel="noopener">Memory Price ↗</a> ·
+      <a href="https://ryanh-notes.github.io/open-taiwan-ai-pulse/" target="_blank" rel="noopener">Taiwan Hardware ↗</a> ·
+      <a href="https://ryanh-notes.github.io/open-ai-capex-roi-panel/" target="_blank" rel="noopener">CapEx &amp; ROI ↗</a> ·
+      <a href="https://x.com/ryanh_notes" target="_blank" rel="noopener">@ryanh_notes</a>
+    </span>
+  </div>
+
+  <header>
+    <div class="topbar">
+      <div class="badge-row">
+        <span class="pill verified" id="pillVerified">EIA-861M · EIA-860M · SEC XBRL</span>
+        <span class="pill" id="pillVersion"></span>
+        <span class="pill" id="pillSpan"></span>
+        <span class="pill" id="pillRows"></span>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="langToggle">中文</button>
+        <a class="btn" href="./AI_Power_Grid_Wall_EN.pdf" target="_blank">EN PDF</a>
+        <a class="btn" href="./AI_Power_Grid_Wall_ZH.pdf" target="_blank">中文 PDF</a>
+        <a class="btn" href="./eia_state_monthly_panel.csv" download>EIA-861M CSV</a>
+        <a class="btn" href="./eia_generator_pipeline.csv" download>EIA-860M CSV</a>
+        <a class="btn" href="./sec_power_grid_panel.csv" download>SEC CSV</a>
+        <a class="btn" href="https://github.com/ryanh-notes/open-ai-power-grid-panel" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <h1 id="pageTitle"></h1>
+    <p class="subtitle" id="pageSub"></p>
+  </header>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+
+  <section class="section-grid">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 id="c1Title"></h2>
+          <p class="card-desc" id="c1Desc"></p>
+        </div>
+        <div class="seg" id="c1Mode">
+          <button data-mode="wn" class="active" id="btnWn">Weather-Neutral DiD</button>
+          <button data-mode="comm" id="btnComm">Commercial Only</button>
+          <button data-mode="price" id="btnPrice">Tariff (c/kWh)</button>
+        </div>
+      </div>
+      <div class="chart-box tall"><canvas id="chartDid"></canvas></div>
+      <div class="callout" id="c1Callout"></div>
+    </div>
+  </section>
+
+  <section class="two-col">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 id="c2Title"></h2>
+          <p class="card-desc" id="c2Desc"></p>
+        </div>
+        <div class="seg" id="c2Mode">
+          <button data-mode="firm" class="active" id="btnFirm">Firm (Gas+Nuc)</button>
+          <button data-mode="all" id="btnAllGrid">All Tech</button>
+          <button data-mode="queue" id="btnQueue">2026–30 Queue</button>
+        </div>
+      </div>
+      <div class="chart-box"><canvas id="chartGrid"></canvas></div>
+      <div class="callout warn" id="c2Callout"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 id="c3Title"></h2>
+          <p class="card-desc" id="c3Desc"></p>
+        </div>
+        <div class="seg" id="c3Mode">
+          <button data-mode="layers" class="active" id="btnLayers">4-Layer Rev YoY</button>
+          <button data-mode="backlog" id="btnBacklog">RPO &amp; Deposits</button>
+          <button data-mode="fuel" id="btnFuel">U.S. Fuel Mix</button>
+        </div>
+      </div>
+      <div class="chart-box"><canvas id="chartSec"></canvas></div>
+      <div class="callout" id="c3Callout"></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-bottom: 24px;">
+    <div class="card-head">
+      <div>
+        <h2 id="tblTitle"></h2>
+        <p class="card-desc" id="tblDesc"></p>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <select class="picker" id="cohortFilter">
+          <option value="ALL">All 51 Jurisdictions</option>
+          <option value="primary_ai_hub">Primary 6 AI Hubs</option>
+          <option value="emerging_ai_hub">Emerging Hubs</option>
+          <option value="pjm_spillover">PJM Spillover Ctrls</option>
+          <option value="rest_of_us">Rest of U.S.</option>
+        </select>
+        <input class="searchbox" id="stateSearch" type="text" placeholder="Filter state (e.g. VA, OH, TX)..." />
+      </div>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>State</th>
+            <th>Cohort</th>
+            <th class="num">2026 YTD Comm (TWh)</th>
+            <th class="num">19→26 Spread (pp)</th>
+            <th class="num">2026 Comm YoY</th>
+            <th class="num">2026 Spread YoY</th>
+            <th class="num">Price (c/kWh)</th>
+            <th class="num">Price YoY</th>
+          </tr>
+        </thead>
+        <tbody id="stateBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 id="auditTitle"></h2>
+    <p class="card-desc" id="auditDesc"></p>
+    <div class="audit-grid" id="auditGrid"></div>
+  </section>
+
+  <footer>
+    <span id="footLeft"></span>
+    <span>
+      <a href="https://github.com/ryanh-notes/open-ai-power-grid-panel" target="_blank" rel="noopener">GitHub Repo</a> ·
+      <a href="https://ryanh-notes.github.io/open-taiwan-ai-pulse/" target="_blank" rel="noopener">Taiwan Hardware</a> ·
+      <a href="https://ryanh-notes.github.io/open-ai-capex-roi-panel/" target="_blank" rel="noopener">CapEx &amp; ROI</a> ·
+      <a href="https://x.com/ryanh_notes" target="_blank" rel="noopener">@ryanh_notes</a>
+    </span>
+  </footer>
+</div>
+
+<script>
+const D = window.AI_POWER_GRID_DATA;
+let lang = "en";
+let c1Mode = "wn";
+let c2Mode = "firm";
+let c3Mode = "layers";
+let charts = {};
+
+const fmtPct = v => (v === null || v === undefined || v === "") ? "—" : `${Number(v) >= 0 ? "+" : ""}${Number(v).toFixed(1)}%`;
+const fmtPp = v => (v === null || v === undefined || v === "") ? "—" : `${Number(v) >= 0 ? "+" : ""}${Number(v).toFixed(1)} pp`;
+
+const I18N = {
+  en: {
+    toggle: "中文",
+    series: "Open AI Economy Data Series · Physical Power & Grid Companion (U.S. DOE/EIA + SEC XBRL)",
+    title: "Open AI Power & Grid Wall",
+    sub: () => `Zero-API-key empirical panel uniting U.S. DOE/EIA-861M (${D.meta.ym_min}–${D.meta.ym_max}, 51 jurisdictions), EIA-860M (${D.meta.eia860m_file}), EIA Table 1.1, and 22 SEC EDGAR XBRL filers (${D.meta.sec_qtr}) to track how Big-6 AI CapEx collides with megawatts, interconnection bottlenecks, and regional tariffs.`,
+    c1Title: "1 · Weather-Neutral Load DiD (Commercial − Residential vs 2019)",
+    c1Desc: "Subtracting residential load inside the same state removes weather & population noise before comparing Top-6 AI Hubs against the Rest of U.S.",
+    c2Title: "2 · Grid Supply Elasticity (EIA-860M Planned vs. Canceled GW)",
+    c2Desc: "Why PJM spiked across flat-load neighbors (MD/DC) while ERCOT absorbed +8.4% commercial load at flat 8.65 c/kWh.",
+    c3Title: "3 · Grid/Cooling Cash Scarcity (SEC 2026Q3) & U.S. Fuel Mix",
+    c3Desc: "4-layer Equal-Weighted Median growth, upfront RPO/deposit backlogs, and EIA Table 1.1 baseload gas+nuclear mix.",
+    tblTitle: "51-Jurisdiction Weather-Neutral Load & Commercial Rate Explorer (YTD-9M '26)",
+    tblDesc: "Includes EIA Final/Preliminary audit coverage across all 50 states + DC. Sorted by 2019→2026 weather-neutral load spread.",
+    auditTitle: "Bitemporal Audit Guardrails, Vintage Controls & Scope Discipline",
+    auditDesc: "Every methodological safeguard verified automatically by scripts/audit_and_build.py on every CI run.",
+    footLeft: () => `Open AI Power & Grid Wall ${D.meta.version} · Fingerprint ${D.meta.fingerprint} · U.S. DOE/EIA & SEC EDGAR · Not investment advice`,
+  },
+  zh: {
+    toggle: "EN",
+    series: "开源 AI 经济数据系列 · 物理电力与电网墙面板（美国 DOE/EIA + SEC EDGAR XBRL）",
+    title: "AI 电力与电网墙：负荷、装机队列与电价冲击",
+    sub: () => `零 API Key 自动化实证面板：融合美国 EIA-861M（${D.meta.ym_min}–${D.meta.ym_max}，51 辖区）、EIA-860M（${D.meta.eia860m_file}）、Table 1.1 与 22 家 SEC EDGAR XBRL 财报（${D.meta.sec_qtr}），追踪 AI 算力资本开支如何撞上电网物理容量墙。`,
+    c1Title: "1 · 同州去天气化负荷 DiD（商业 − 居民用电，基准 2019=100）",
+    c1Desc: "同州内扣除居民用电增速以剥离夏冬气候与人口迁移噪音，对照六大 AI 枢纽与全美其余 45 州。",
+    c2Title: "2 · 电网供给弹性对比（EIA-860M 规划 vs 取消/延期装机 GW）",
+    c2Desc: "揭示 PJM 为何在邻州负荷零增长下仍外溢涨价 +18%，而德州 ERCOT 以 8.65 美分平稳吸纳高增。",
+    c3Title: "3 · 电网/液冷设备预收款爆发（SEC 2026Q3）与全美燃料结构",
+    c3Desc: "四层设备商等权中位增速、GEV/PWR/VRT 在手订单及美国基荷电源构成。",
+    tblTitle: "全美 51 辖区去天气化超额负荷与商业电价浏览器（2026 前 9 月）",
+    tblDesc: "覆盖全美 50 州 + DC，默认按 2019→2026 去天气化净超额降序排列。",
+    auditTitle: "双时态审计、EIA 版本控制与口径边界声明",
+    auditDesc: "每次运行 scripts/audit_and_build.py 自动校验全部断言并保留完整审计溯源。",
+    footLeft: () => `AI 电力与电网墙 ${D.meta.version} · 指纹 ${D.meta.fingerprint} · U.S. DOE/EIA & SEC EDGAR · 仅供实证研究，不构成投资建议`,
+  }
+};
+
+function renderKPIs() {
+  const e = D.eia861m;
+  const g = D.eia860m;
+  const s = D.sec;
+  const pjm = g.ba_summary.find(b => b.code === "PJM");
+  const erco = g.ba_summary.find(b => b.code === "ERCO");
+  const cards = [
+    {
+      cls: "",
+      lbl: lang === "en" ? "TOP-6 AI HUBS DiD SPREAD" : "六大 AI 州去天气化 DiD",
+      val: fmtPp(e.did_hub6_vs_rest_2019_2026_pp),
+      sub: lang === "en" ? `Hub-6 (${fmtPp(e.ytd_cohorts.DC_HUB6.weather_neutral_19_26_pp)}) vs Rest of U.S. (${fmtPp(e.ytd_cohorts.REST_US.weather_neutral_19_26_pp)})` : `核心六州 ${fmtPp(e.ytd_cohorts.DC_HUB6.weather_neutral_19_26_pp)} vs 其余 45 州 ${fmtPp(e.ytd_cohorts.REST_US.weather_neutral_19_26_pp)}`,
+    },
+    {
+      cls: "crimson",
+      lbl: lang === "en" ? "PJM VS ERCOT FIRM ATTRITION" : "PJM vs 德州稳态取消/规划比",
+      val: `${pjm.firm_attrition_ratio.toFixed(2)}× vs ${erco.firm_attrition_ratio.toFixed(2)}×`,
+      sub: lang === "en" ? `PJM ${pjm.canceled_firm_gw}GW canc / ${pjm.planned_firm_gw}GW plan; MD/DC tariffs +18.4%/+18.5%` : `PJM 取消 ${pjm.canceled_firm_gw}GW / 规划 ${pjm.planned_firm_gw}GW；MD/DC 电价 +18.4%/+18.5%`,
+    },
+    {
+      cls: "green",
+      lbl: lang === "en" ? `POWER/COOLING STACK (${s.latest_common_qtr})` : `电网/液冷供应链 (${s.latest_common_qtr})`,
+      val: `${fmtPct(s.supply_q3.ew_median_rev_yoy_pct)} Rev`,
+      sub: lang === "en" ? `EW OCF ${fmtPct(s.supply_q3.ew_median_ocf_yoy_pct)} · Backlog ${fmtPct(s.supply_q3.ew_median_backlog_yoy_pct)} (VRT +264%, PWR +99%)` : `OCF ${fmtPct(s.supply_q3.ew_median_ocf_yoy_pct)} · 订单 ${fmtPct(s.supply_q3.ew_median_backlog_yoy_pct)}（VRT +264%, PWR +99%）`,
+    },
+    {
+      cls: "ochre",
+      lbl: lang === "en" ? "BIG-6 TTM CAPEX + LEASES ANCHOR" : "Big-6 滚动全年 CapEx+租约",
+      val: `$${s.big6_ttm_capex_plus_leases_b.toFixed(1)}B`,
+      sub: lang === "en" ? `$${s.big6_ttm_cash_capex_b.toFixed(1)}B Cash CapEx + Lease ROU (MSFT, GOOGL, AMZN, META, ORCL, CRWV)` : `纯现金 $${s.big6_ttm_cash_capex_b.toFixed(1)}B + 融资/经营租约（Big-4 + ORCL/CRWV）`,
+    }
+  ];
+  document.getElementById("kpiGrid").innerHTML = cards.map(c =>
+    `<div class="kpi ${c.cls}"><div class="kpi-label">${c.lbl}</div><div class="kpi-val">${c.val}</div><div class="kpi-sub">${c.sub}</div></div>`
+  ).join("");
+}
+
+function renderDidChart() {
+  if (charts.did) charts.did.destroy();
+  const dsMap = D.did_series;
+  const labels = dsMap.DC_HUB6.map(x => x.ym);
+  const cfg = [
+    ["VA", "Virginia (NoVA/PJM)", "#b91c1c", 2.4, []],
+    ["OH", "Ohio (Columbus/PJM)", "#b5651d", 2.0, []],
+    ["DC_HUB6", "Top-6 AI Hubs", "#3b3b8f", 2.8, []],
+    ["TX", "Texas (ERCOT)", "#0f766e", 2.0, []],
+    ["REST_US", "Rest of U.S. (45 States)", "#64748b", 2.2, [5, 4]],
+  ];
+  const datasets = cfg.map(([cid, lbl, col, bw, dash]) => ({
+    label: lbl,
+    data: dsMap[cid].map(x => c1Mode === "wn" ? x.wn_spread : (c1Mode === "comm" ? x.comm_idx : x.price)),
+    borderColor: col,
+    backgroundColor: col,
+    borderWidth: bw,
+    borderDash: dash,
+    pointRadius: 0,
+    tension: 0.15,
+  }));
+  charts.did = new Chart(document.getElementById("chartDid"), {
+    type: "line",
+    data: { labels, datasets },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: "index", intersect: false },
+      scales: {
+        x: { ticks: { maxTicksLimit: 12 } },
+        y: { title: { display: true, text: c1Mode === "wn" ? "TTM Comm − Res Spread vs 2019 (pp)" : (c1Mode === "comm" ? "TTM Commercial MWh Index (2019=100)" : "Commercial Tariff (c/kWh)") } }
+      },
+      plugins: { legend: { position: "top" } }
+    }
+  });
+  const yc = D.eia861m.ytd_cohorts;
+  document.getElementById("c1Callout").innerHTML = lang === "en"
+    ? `<strong>2026 Divergence:</strong> Primary-6 Hubs lead Rest-of-U.S. by <strong>${fmtPp(D.eia861m.did_hub6_vs_rest_2019_2026_pp)}</strong> weather-neutral (2019–2026 YTD). In 2026 YTD, VA slowed to <strong>${fmtPct(yc.VA.latest_yoy_comm_pct)}</strong> while prices jumped <strong>${fmtPct(yc.VA.comm_price_yoy_pct)}</strong>, OH surged <strong>${fmtPp(yc.OH.latest_yoy_wn_pp)} / ${fmtPct(yc.OH.comm_price_yoy_pct)}</strong>, and TX added <strong>${yc.TX.comm_twh} TWh (${fmtPct(yc.TX.latest_yoy_comm_pct)})</strong> at <strong>${yc.TX.comm_price_ckwh} c/kWh (${fmtPct(yc.TX.comm_price_yoy_pct)})</strong>.`
+    : `<strong>2026 年剪刀差实证：</strong>六大 AI 枢纽相对其余 45 州去天气化超额 <strong>${fmtPp(D.eia861m.did_hub6_vs_rest_2019_2026_pp)}</strong>。2026 前 9 月 VA 增速降至 <strong>${fmtPct(yc.VA.latest_yoy_comm_pct)}</strong> 但电价大涨 <strong>${fmtPct(yc.VA.comm_price_yoy_pct)}</strong>；OH 量价双升 <strong>${fmtPp(yc.OH.latest_yoy_wn_pp)} / ${fmtPct(yc.OH.comm_price_yoy_pct)}</strong>；德州 <strong>${yc.TX.comm_twh} TWh（${fmtPct(yc.TX.latest_yoy_comm_pct)}）</strong> 电价稳守 <strong>${yc.TX.comm_price_ckwh} c/kWh（${fmtPct(yc.TX.comm_price_yoy_pct)}）</strong>。`;
+}
+
+function renderGridChart() {
+  if (charts.grid) charts.grid.destroy();
+  const g = D.eia860m;
+  if (c2Mode === "queue") {
+    const tl = g.planned_timeline;
+    charts.grid = new Chart(document.getElementById("chartGrid"), {
+      type: "bar",
+      data: {
+        labels: tl.map(x => x.year),
+        datasets: [
+          { label: "Natural Gas", data: tl.map(x => x["Natural Gas"]), backgroundColor: "#b91c1c" },
+          { label: "Nuclear", data: tl.map(x => x["Nuclear"]), backgroundColor: "#3b3b8f" },
+          { label: "Battery Storage", data: tl.map(x => x["Battery & Storage"]), backgroundColor: "#0f766e" },
+          { label: "Solar PV", data: tl.map(x => x["Solar"]), backgroundColor: "#b5651d" },
+          { label: "Wind", data: tl.map(x => x["Wind"]), backgroundColor: "#94a3b8" },
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: "Planned Additions (GW)" } } }
+      }
+    });
+  } else {
+    const bas = g.ba_summary.filter(b => b.planned_all_gw >= 5.0);
+    charts.grid = new Chart(document.getElementById("chartGrid"), {
+      type: "bar",
+      data: {
+        labels: bas.map(b => b.code),
+        datasets: [
+          {
+            label: c2Mode === "firm" ? "Planned Firm (Gas+Nuc GW)" : "Planned All Tech (GW)",
+            data: bas.map(b => c2Mode === "firm" ? b.planned_firm_gw : b.planned_all_gw),
+            backgroundColor: "#0f766e"
+          },
+          {
+            label: c2Mode === "firm" ? "Canceled/Postponed Firm (GW)" : "Canceled/Postponed All (GW)",
+            data: bas.map(b => c2Mode === "firm" ? b.canceled_firm_gw : b.canceled_all_gw),
+            backgroundColor: "#b91c1c"
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { title: { display: true, text: "Nameplate Capacity (GW)" } } }
+      }
+    });
+  }
+  const yc = D.eia861m.ytd_cohorts;
+  document.getElementById("c2Callout").innerHTML = lang === "en"
+    ? `<strong>PJM Attrition Overhang:</strong> U.S. total queue = <strong>${g.sheet_totals_gw.Planned} GW</strong> Planned vs <strong>${g.sheet_totals_gw["Canceled or Postponed"]} GW</strong> Canceled/Postponed. PJM firm cancellations (15.5 GW) are <strong>2.16×</strong> firm additions (7.2 GW), driving <strong>${fmtPct(yc.MD.comm_price_yoy_pct)} / ${fmtPct(yc.DC.comm_price_yoy_pct)}</strong> spillover rate hikes in flat-load MD/DC.`
+    : `<strong>PJM 并网取消悬崖：</strong>全美规划 <strong>${g.sheet_totals_gw.Planned} GW</strong>、已取消/延期 <strong>${g.sheet_totals_gw["Canceled or Postponed"]} GW</strong>。PJM 气电+核电取消量（15.5 GW）达规划量（7.2 GW）的 <strong>2.16 倍</strong>，致使自身零增/萎缩的邻州 MD/DC 也遭遇 <strong>${fmtPct(yc.MD.comm_price_yoy_pct)} / ${fmtPct(yc.DC.comm_price_yoy_pct)}</strong> 电价溢出。`;
+}
+
+function renderSecChart() {
+  if (charts.sec) charts.sec.destroy();
+  const s = D.sec;
+  if (c3Mode === "layers") {
+    const ser = s.series;
+    const cqs = ser.layer_1_grid_power_hw.map(x => x.calendar_qtr);
+    charts.sec = new Chart(document.getElementById("chartSec"), {
+      type: "line",
+      data: {
+        labels: cqs,
+        datasets: s.layers.map(l => ({
+          label: l.short_en,
+          data: ser[l.id].map(x => x.ew_median_rev_yoy_pct === "" ? null : Number(x.ew_median_rev_yoy_pct)),
+          borderColor: l.color,
+          backgroundColor: l.color,
+          borderWidth: 2.2,
+          pointRadius: 1.5,
+          tension: 0.15,
+        }))
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { title: { display: true, text: "EW Median Rev YoY (%)" } } }
+      }
+    });
+  } else if (c3Mode === "backlog") {
+    const bl = s.backlog_leaders.slice(0, 8);
+    charts.sec = new Chart(document.getElementById("chartSec"), {
+      type: "bar",
+      data: {
+        labels: bl.map(r => `${r.ticker} (${r.backlog_kind})`),
+        datasets: [{
+          label: "RPO or Customer Deposits ($B)",
+          data: bl.map(r => Number(r.backlog_proxy_usd_m) / 1000.0),
+          backgroundColor: bl.map(r => r.backlog_kind === "ContractLiab" ? "#b91c1c" : "#3b3b8f")
+        }]
+      },
+      options: {
+        indexAxis: "y",
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { x: { type: "logarithmic", title: { display: true, text: "$ Billion (Log Scale)" } } }
+      }
+    });
+  } else {
+    const eg = D.eia_generation;
+    const anns = eg.annuals;
+    charts.sec = new Chart(document.getElementById("chartSec"), {
+      type: "line",
+      data: {
+        labels: [...anns.map(a => a.period), "TTM '26-09"],
+        datasets: [
+          { label: "Natural Gas (%)", data: [...anns.map(a => Number(a.gas_share_pct)), eg.ttm_shares.gas], borderColor: "#b91c1c", borderWidth: 2.2 },
+          { label: "Coal (%)", data: [...anns.map(a => Number(a.coal_share_pct)), eg.ttm_shares.coal], borderColor: "#475569", borderDash: [5, 3], borderWidth: 2 },
+          { label: "Nuclear (%)", data: [...anns.map(a => Number(a.nuclear_share_pct)), eg.ttm_shares.nuclear], borderColor: "#3b3b8f", borderWidth: 2 },
+          { label: "Utility Wind+Solar (%)", data: [...anns.map(a => Number(a.wind_solar_util_share_pct)), eg.ttm_shares.wind_solar], borderColor: "#2f6b3a", borderWidth: 2 },
+        ]
+      },
+      options: { responsive: true, maintainAspectRatio: false, scales: { y: { title: { display: true, text: "Share (%)" } } } }
+    });
+  }
+  document.getElementById("c3Callout").innerHTML = lang === "en"
+    ? `<strong>Cash-Upfront Scarcity:</strong> Revenue lags 2–4yr equipment lead times (<em>r = ${s.corr}</em> vs Big-6 CapEx YoY), so real-time shortages show up on balance sheets: <strong>VRT deposits +264% ($4.1B)</strong>, <strong>FIX deposits +123% ($3.9B)</strong>, <strong>PWR RPO +99% ($41.8B)</strong>, <strong>GEV RPO +45% ($196.7B)</strong>.`
+    : `<strong>现金预收先行于营收：</strong>电网与燃机存在 2–4 年交期，即时稀缺体现在资产负债表：<strong>VRT 客户预收 +264%（$4.1B）</strong>、<strong>FIX +123%（$3.9B）</strong>、<strong>PWR RPO +99%（$41.8B）</strong>、<strong>GEV RPO +45%（$196.7B）</strong>。`;
+}
+
+function renderStateTable() {
+  const coh = document.getElementById("cohortFilter").value;
+  const q = document.getElementById("stateSearch").value.trim().toUpperCase();
+  const rows = D.eia861m.state_ytd_leaderboard.filter(r =>
+    (coh === "ALL" || r.cohort === coh) && (!q || r.state.includes(q))
+  );
+  document.getElementById("stateBody").innerHTML = rows.map(r => `
+    <tr>
+      <td><strong>${r.state}</strong></td>
+      <td>${r.cohort}</td>
+      <td class="num">${r.comm_twh_ytd.toFixed(2)}</td>
+      <td class="num ${r.weather_neutral_2019_pp >= 0 ? "pos" : "neg"}">${fmtPp(r.weather_neutral_2019_pp)}</td>
+      <td class="num">${fmtPct(r.comm_yoy_pct)}</td>
+      <td class="num ${r.weather_neutral_yoy_pp >= 0 ? "pos" : "neg"}">${fmtPp(r.weather_neutral_yoy_pp)}</td>
+      <td class="num">${r.comm_price_ckwh.toFixed(2)}</td>
+      <td class="num ${r.comm_price_yoy_pct >= 8 ? "neg" : ""}">${fmtPct(r.comm_price_yoy_pct)}</td>
+    </tr>
+  `).join("");
+}
+
+function renderAudit() {
+  const s = D.sec.audit;
+  const e = D.eia861m;
+  const items = lang === "en" ? [
+    { w: false, t: "1. Weather-Neutral Control & AI Attribution Guard", b: "Subtracting same-state Residential MWh growth eliminates weather/population shocks, though EIA Commercial tariffs still blend non-AI offices and re-shoring factories." },
+    { w: false, t: "2. EIA-861M Vintage & National Recon (0.0%)", b: `Preserves Final vs Preliminary status verbatim (${e.preliminary_months.join(", ")} flagged preliminary across 51 jurisdictions).` },
+    { w: true, t: "3. Zero-Stale-Quarter SEC Discipline", b: `Utilities lagging at 2026-03-31 (D, AEP, SO, NEE) & DLR / CEG are excluded from 2026Q3 indices; 5 mistagged FY-in-Q4 filings & AMZN 365d TTM rows blocked (${s.recent_max_fy_recon_err_pct}% max 2024+ FY error).` },
+    { w: false, t: "4. Dual License & Reproducible Contract", b: `Deterministic fingerprint <code>${D.meta.fingerprint}</code>, zero wall-clock churn, Frictionless <code>datapackage.json</code>, MIT (code) + CC BY 4.0 (datasets).` }
+  ] : [
+    { w: false, t: "1. 同州去天气化归因边界", b: "扣除居民用电消除了气候与人口干扰，但 EIA 商业口径仍混合数据中心与写字楼/厂房，不能 100% 归因于 AI。" },
+    { w: false, t: "2. EIA-861M 版本与全美加总校验 (0.0%)", b: `逐行保留 Final / Preliminary 状态（${e.preliminary_months[0]}–${e.ym_max} 标注为初步数据，51 辖区全覆盖）。` },
+    { w: true, t: "3. 严格剔除陈旧财季与错报隔离", b: `剔除申报滞后在 2026-03-31 的管制公用事业（D/AEP/SO/NEE）与 DLR/CEG；自动拦截 5 条全年误标为 Q4 记录（2024+ 对账最大误差 ${s.recent_max_fy_recon_err_pct}%）。` },
+    { w: false, t: "4. 零时间戳契约与双许可", b: `内容指纹 <code>${D.meta.fingerprint}</code>，配套 Frictionless <code>datapackage.json</code> 与 MIT（代码）+ CC BY 4.0（数据）双许可。` }
+  ];
+  document.getElementById("auditGrid").innerHTML = items.map(it =>
+    `<div class="audit-item ${it.w ? "warn" : ""}"><strong>${it.t}</strong>${it.b}</div>`
+  ).join("");
+}
+
+function applyAll() {
+  const t = I18N[lang];
+  document.getElementById("langToggle").textContent = t.toggle;
+  document.getElementById("seriesText").textContent = t.series;
+  document.getElementById("pillVersion").textContent = `${D.meta.version} · fp ${D.meta.fingerprint}`;
+  document.getElementById("pillSpan").textContent = `${D.meta.ym_min} → ${D.meta.ym_max} | SEC ${D.meta.sec_qtr}`;
+  document.getElementById("pillRows").textContent = `${D.eia861m.rows.toLocaleString()} EIA-861M · 22 SEC`;
+  document.getElementById("pageTitle").textContent = t.title;
+  document.getElementById("pageSub").textContent = t.sub();
+  document.getElementById("c1Title").textContent = t.c1Title;
+  document.getElementById("c1Desc").textContent = t.c1Desc;
+  document.getElementById("c2Title").textContent = t.c2Title;
+  document.getElementById("c2Desc").textContent = t.c2Desc;
+  document.getElementById("c3Title").textContent = t.c3Title;
+  document.getElementById("c3Desc").textContent = t.c3Desc;
+  document.getElementById("tblTitle").textContent = t.tblTitle;
+  document.getElementById("tblDesc").textContent = t.tblDesc;
+  document.getElementById("auditTitle").textContent = t.auditTitle;
+  document.getElementById("auditDesc").textContent = t.auditDesc;
+  document.getElementById("footLeft").textContent = t.footLeft();
+  renderKPIs();
+  renderDidChart();
+  renderGridChart();
+  renderSecChart();
+  renderStateTable();
+  renderAudit();
+}
+
+document.getElementById("langToggle").addEventListener("click", () => { lang = lang === "en" ? "zh" : "en"; applyAll(); });
+document.querySelectorAll("#c1Mode button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#c1Mode button").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); c1Mode = b.dataset.mode; renderDidChart();
+}));
+document.querySelectorAll("#c2Mode button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#c2Mode button").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); c2Mode = b.dataset.mode; renderGridChart();
+}));
+document.querySelectorAll("#c3Mode button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#c3Mode button").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); c3Mode = b.dataset.mode; renderSecChart();
+}));
+document.getElementById("cohortFilter").addEventListener("change", renderStateTable);
+document.getElementById("stateSearch").addEventListener("input", renderStateTable);
+applyAll();
+</script>
+</body>
+</html>

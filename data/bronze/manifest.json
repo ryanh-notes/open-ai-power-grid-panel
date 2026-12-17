@@ -1,0 +1,136 @@
+{
+  "files": {
+    "eia/eia860m_ba_tech_summary.csv": {
+      "rows": 12277,
+      "sha256": "e054eedeea69c9fa223f66d8a62b7fdd8ccf5eaf8edd6509330f152e0521c22b",
+      "source_file": "october_generator2026.xlsx",
+      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    },
+    "eia/eia861m_monthly_states.csv": {
+      "rows": 10251,
+      "sha256": "4069bc91deac5235df8b09ee80e76934d1b1324f3601039064d7d11deb74b59b",
+      "source_url": "https://www.eia.gov/electricity/data/eia861m/xls/sales_revenue.xlsx",
+      "ym_range": "2010-01..2026-09"
+    },
+    "eia/eia_monthly_generation.csv": {
+      "monthly_range": "2024-01..2026-09",
+      "rows": 43,
+      "sha256": "97cbafb23e459bd5963852a76c7338eda00171df25f28e1c47d00e7f18729324",
+      "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_01.xlsx"
+    },
+    "eia/eia_vintages.json": {
+      "sha256": "b8cdbfb7c984d666d148bd16a7605930c1eaf7434fa6438257cac40032f818a9"
+    },
+    "sec_xbrl/AMZN_facts.json": {
+      "cik": "0001018724",
+      "fact_count": 894,
+      "sha256": "ffd827879b69a56719aae338003e0b4df09aa832abecf8a5f2766e033d9cbe4d"
+    },
+    "sec_xbrl/CRWV_facts.json": {
+      "cik": "0001769628",
+      "fact_count": 111,
+      "sha256": "eca6c8b1f28f50fcf298473bc056a736892c28222c051e929879e666882cfb50"
+    },
+    "sec_xbrl/EME_facts.json": {
+      "cik": "0000105634",
+      "fact_count": 522,
+      "sha256": "a02314b40064e5a9185d1517cfad9512cd05a3864e4593e16d8f13732725c895"
+    },
+    "sec_xbrl/EQIX_facts.json": {
+      "cik": "0001101239",
+      "fact_count": 640,
+      "sha256": "cf15a01e1a5d163184f95173b67012d0531155a26577452e26aae729a7d3f651"
+    },
+    "sec_xbrl/ETN_facts.json": {
+      "cik": "0001551182",
+      "fact_count": 476,
+      "sha256": "7cfa82a287c368251ba56b18146bd44bd6c25bc1598e2451dd6799e1be148457"
+    },
+    "sec_xbrl/FIX_facts.json": {
+      "cik": "0001035983",
+      "fact_count": 512,
+      "sha256": "05e70af028d7edf74ae2de4f9a14df43da4663fbc264c93cc23988ca65471ecd"
+    },
+    "sec_xbrl/GEV_facts.json": {
+      "cik": "0001996810",
+      "fact_count": 145,
+      "sha256": "167e0939cb03c9b730610270434fcb32afd1f396b6b866acc1cffa6e2b4e3779"
+    },
+    "sec_xbrl/GNRC_facts.json": {
+      "cik": "0001474735",
+      "fact_count": 469,
+      "sha256": "107c37d6f6074a9e7505a27aff1e01ddaa59e21a0716b4fe5f440c8dbe11a2a6"
+    },
+    "sec_xbrl/GOOGL_facts.json": {
+      "cik": "0001652044",
+      "fact_count": 521,
+      "sha256": "577245f362c99f1a6c08f1f3d2bc4b6fab4dbb9dd94a03a88a64c71dc2e8bbb3"
+    },
+    "sec_xbrl/HUBB_facts.json": {
+      "cik": "0000048898",
+      "fact_count": 396,
+      "sha256": "3aba0246852518ddbd9be404c7d05babce798e4cd63a211148a5ffde6065a2da"
+    },
+    "sec_xbrl/META_facts.json": {
+      "cik": "0001326801",
+      "fact_count": 459,
+      "sha256": "e4aa178521165776f8259ab84959493583f32e1a5cae3c0dba6a1dbda0b356f1"
+    },
+    "sec_xbrl/MOD_facts.json": {
+      "cik": "0000067347",
+      "fact_count": 404,
+      "sha256": "7b50496c82980a109beed18bf6b638e878762d26b452288cc900c997f85a6233"
+    },
+    "sec_xbrl/MSFT_facts.json": {
+      "cik": "0000789019",
+      "fact_count": 766,
+      "sha256": "d62ec8392ad728511ce0a3f0955313b21a1c44595b5a30ac90c0ef7e713da169"
+    },
+    "sec_xbrl/NRG_facts.json": {
+      "cik": "0001013871",
+      "fact_count": 534,
+      "sha256": "9a605b79ce480a041da2505368ea428c9a4f795f1b4f638d1e42235ab4a90998"
+    },
+    "sec_xbrl/NVT_facts.json": {
+      "cik": "0001720635",
+      "fact_count": 397,
+      "sha256": "d3859ba28d6326e91aa7857a119e77b84c99307d1aebf092c2ac7d6ae2f3cb47"
+    },
+    "sec_xbrl/ORCL_facts.json": {
+      "cik": "0001341439",
+      "fact_count": 510,
+      "sha256": "c341b45baac0f32f7255dda9b1dd0ae4262515c89eed5a4d938d60fa0761ceb1"
+    },
+    "sec_xbrl/POWL_facts.json": {
+      "cik": "0000080420",
+      "fact_count": 361,
+      "sha256": "464c9f1efee395ed5eafa6c65e5fc9bcc380908e5b5dd09e2d438e04834d33b0"
+    },
+    "sec_xbrl/PWR_facts.json": {
+      "cik": "0001050915",
+      "fact_count": 588,
+      "sha256": "a68eaf2164fdc39e613cb557c7e2fe9846b750c426be0d11b4b93fe27c4a814c"
+    },
+    "sec_xbrl/TLN_facts.json": {
+      "cik": "0001622536",
+      "fact_count": 129,
+      "sha256": "c291eba565b8522a7679bb5a23e87d0411ea26a09feb649c8e4416bb7abfee7d"
+    },
+    "sec_xbrl/TT_facts.json": {
+      "cik": "0001466258",
+      "fact_count": 350,
+      "sha256": "0bc15abb4450ae0638220255356f391089b6ff083d62860b36639b377af741dc"
+    },
+    "sec_xbrl/VRT_facts.json": {
+      "cik": "0001674101",
+      "fact_count": 358,
+      "sha256": "c2c66160327ce71bbad94e3b2b56f0372a0899867592dc886f01b4f61bc3091a"
+    },
+    "sec_xbrl/VST_facts.json": {
+      "cik": "0001692819",
+      "fact_count": 454,
+      "sha256": "574f6526767a1182374739a86de66c67876d0b49d789b4784fbc62f7e653f17a"
+    }
+  },
+  "schema_version": "1.0"
+}

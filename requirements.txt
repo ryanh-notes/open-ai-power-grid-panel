@@ -1,0 +1,7 @@
+# Bronze EIA unpacker uses openpyxl to convert official .xlsx into plain CSVs;
+# Silver/Gold audit & compiler (scripts/audit_and_build.py) uses Python 3 stdlib ONLY.
+openpyxl==3.1.5
+pytest==8.3.4
+matplotlib==3.9.4
+numpy==2.1.3
+pyarrow==18.1.0
