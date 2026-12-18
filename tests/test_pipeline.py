@@ -117,4 +117,31 @@ def test_frictionless_datapackage_and_site_parity() -> None:
     html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
     assert "sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC" in html
     assert 'crossorigin="anonymous"' in html
+    assert "https://ryanh-notes.github.io/open-memory-panel/" in html
     assert "AI_POWER_GRID_DATA" in (ROOT / "site" / "data.js").read_text(encoding="utf-8")
+
+
+def test_pages_lakehouse_artifacts() -> None:
+    import importlib.util
+
+    site_data = ROOT / "site" / "data"
+    assert (site_data / "datapackage.json").exists()
+    assert (site_data / "metrics_verified.json").exists()
+    dp_pages = json.loads((site_data / "datapackage.json").read_text(encoding="utf-8"))
+    pq_names = {r["path"] for r in dp_pages["resources"] if r.get("format") == "parquet"}
+    expected = {
+        "eia_state_monthly_panel.parquet",
+        "eia_generator_pipeline.parquet",
+        "eia_fuel_generation.parquet",
+        "sec_power_grid_panel.parquet",
+        "grid_hub_diff_in_diff.parquet",
+        "power_stack_indices.parquet",
+    }
+    assert pq_names == expected
+    if importlib.util.find_spec("pyarrow") is not None:
+        import pyarrow.parquet as pq  # type: ignore
+
+        for name in expected:
+            p = site_data / name
+            assert p.exists() and p.stat().st_size > 0
+            assert pq.read_table(p).num_rows > 0

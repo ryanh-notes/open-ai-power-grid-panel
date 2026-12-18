@@ -210,10 +210,33 @@
     <div class="audit-grid" id="auditGrid"></div>
   </section>
 
+  <section class="card" style="margin-top:22px;">
+    <div class="card-head">
+      <div>
+        <h2 id="duckTitle"></h2>
+        <p class="card-desc" id="duckDesc"></p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="./data/eia_state_monthly_panel.parquet" download>EIA-861M Parquet</a>
+        <a class="btn" href="./data/eia_generator_pipeline.parquet" download>EIA-860M Parquet</a>
+        <a class="btn" href="./data/sec_power_grid_panel.parquet" download>SEC Parquet</a>
+        <a class="btn" href="./data/datapackage.json" target="_blank" rel="noopener">datapackage.json</a>
+        <a class="btn" href="./data/metrics_verified.json" target="_blank" rel="noopener">metrics_verified.json</a>
+        <button class="btn" id="btnCopyDuck" onclick="copyDuckSnippet()">Copy SQL</button>
+      </div>
+    </div>
+    <pre id="duckSnippet" style="margin:0;padding:12px 14px;background:var(--surface-alt);border:1px solid var(--border);border-radius:8px;font-family:var(--mono);font-size:12px;overflow-x:auto;color:var(--ink);">-- DuckDB CLI / Wasm (zero clone)
+SELECT ym, state, cohort, comm_yoy_pct, weather_neutral_load_yoy_pp, comm_price_ckwh FROM read_parquet('https://ryanh-notes.github.io/open-ai-power-grid-panel/data/eia_state_monthly_panel.parquet') WHERE ym >= '2026-01' ORDER BY ym DESC, weather_neutral_load_yoy_pp DESC LIMIT 10;
+
+# Python (pip install duckdb)
+import duckdb; duckdb.sql("SELECT * FROM read_parquet('https://ryanh-notes.github.io/open-ai-power-grid-panel/data/eia_generator_pipeline.parquet') LIMIT 10").show()</pre>
+  </section>
+
   <footer>
     <span id="footLeft"></span>
     <span>
       <a href="https://github.com/ryanh-notes/open-ai-power-grid-panel" target="_blank" rel="noopener">GitHub Repo</a> ·
+      <a href="https://ryanh-notes.github.io/open-memory-panel/" target="_blank" rel="noopener">Memory Price</a> ·
       <a href="https://ryanh-notes.github.io/open-taiwan-ai-pulse/" target="_blank" rel="noopener">Taiwan Hardware</a> ·
       <a href="https://ryanh-notes.github.io/open-ai-capex-roi-panel/" target="_blank" rel="noopener">CapEx &amp; ROI</a> ·
       <a href="https://x.com/ryanh_notes" target="_blank" rel="noopener">@ryanh_notes</a>
@@ -248,6 +271,8 @@ const I18N = {
     tblDesc: "Includes EIA Final/Preliminary audit coverage across all 50 states + DC. Sorted by 2019→2026 weather-neutral load spread.",
     auditTitle: "Bitemporal Audit Guardrails, Vintage Controls & Scope Discipline",
     auditDesc: "Every methodological safeguard verified automatically by scripts/audit_and_build.py on every CI run.",
+    duckTitle: "Query via DuckDB / Parquet (Zero-Clone HTTP)",
+    duckDesc: "Query typed Parquet tables directly from GitHub Pages via HTTP range requests, or inspect the Frictionless Data Package schema.",
     footLeft: () => `Open AI Power & Grid Wall ${D.meta.version} · Fingerprint ${D.meta.fingerprint} · U.S. DOE/EIA & SEC EDGAR · Not investment advice`,
   },
   zh: {
@@ -265,6 +290,8 @@ const I18N = {
     tblDesc: "覆盖全美 50 州 + DC，默认按 2019→2026 去天气化净超额降序排列。",
     auditTitle: "双时态审计、EIA 版本控制与口径边界声明",
     auditDesc: "每次运行 scripts/audit_and_build.py 自动校验全部断言并保留完整审计溯源。",
+    duckTitle: "通过 DuckDB / Parquet 免克隆远程查询",
+    duckDesc: "直接通过 HTTP Range Request 在 DuckDB 或 Python 中查询托管于 GitHub Pages 的 Parquet 面板，或获取 Frictionless 数据契约。",
     footLeft: () => `AI 电力与电网墙 ${D.meta.version} · 指纹 ${D.meta.fingerprint} · U.S. DOE/EIA & SEC EDGAR · 仅供实证研究，不构成投资建议`,
   }
 };
@@ -527,6 +554,8 @@ function applyAll() {
   document.getElementById("tblDesc").textContent = t.tblDesc;
   document.getElementById("auditTitle").textContent = t.auditTitle;
   document.getElementById("auditDesc").textContent = t.auditDesc;
+  document.getElementById("duckTitle").textContent = t.duckTitle;
+  document.getElementById("duckDesc").textContent = t.duckDesc;
   document.getElementById("footLeft").textContent = t.footLeft();
   renderKPIs();
   renderDidChart();
@@ -552,6 +581,15 @@ document.querySelectorAll("#c3Mode button").forEach(b => b.addEventListener("cli
 document.getElementById("cohortFilter").addEventListener("change", renderStateTable);
 document.getElementById("stateSearch").addEventListener("input", renderStateTable);
 applyAll();
+
+function copyDuckSnippet() {
+  const txt = document.getElementById("duckSnippet").textContent;
+  navigator.clipboard?.writeText(txt).then(() => {
+    const btn = document.getElementById("btnCopyDuck");
+    btn.textContent = "Copied";
+    setTimeout(() => { btn.textContent = "Copy SQL"; }, 1400);
+  });
+}
 </script>
 </body>
 </html>

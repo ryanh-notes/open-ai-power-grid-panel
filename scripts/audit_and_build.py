@@ -37,6 +37,7 @@ SILVER_DIR = ROOT / "data" / "silver"
 GOLD_DIR = ROOT / "data" / "gold"
 REPORTS_DIR = ROOT / "reports"
 SITE_DIR = ROOT / "site"
+SITE_DATA_DIR = SITE_DIR / "data"
 
 AUDIT_MD = ROOT / "AUDIT_REPORT.md"
 DATAPACKAGE_JSON = ROOT / "datapackage.json"
@@ -58,13 +59,16 @@ def write_csv_atomic(path: Path, fieldnames: list[str], rows: list[dict[str, Any
     return data
 
 
-def maybe_write_parquet(csv_path: Path) -> None:
+def maybe_write_parquet(csv_path: Path, extra_out: Path | None = None) -> None:
     try:
         import pyarrow.csv as pv  # type: ignore
         import pyarrow.parquet as pq  # type: ignore
 
         tbl = pv.read_csv(csv_path)
         pq.write_table(tbl, csv_path.with_suffix(".parquet"), compression="snappy")
+        if extra_out is not None:
+            extra_out.parent.mkdir(parents=True, exist_ok=True)
+            pq.write_table(tbl, extra_out, compression="snappy")
     except Exception:
         pass
 
@@ -1197,8 +1201,8 @@ def build_sec_power_grid_panel(universe: dict[str, Any]) -> tuple[list[dict[str,
 # -------------------- Frictionless Schema & Outputs --------------------
 
 
-def build_datapackage(metrics: dict[str, Any]) -> dict[str, Any]:
-    return {
+def build_datapackage(metrics: dict[str, Any], pages_mode: bool = False) -> dict[str, Any]:
+    pkg = {
         "profile": "data-package",
         "name": "open-ai-power-grid-panel",
         "title": "Open AI Power & Grid Wall (2010–2026)",
@@ -1210,7 +1214,7 @@ def build_datapackage(metrics: dict[str, Any]) -> dict[str, Any]:
         "resources": [
             {
                 "name": "eia_state_monthly_panel",
-                "path": "data/silver/eia_state_monthly_panel.csv",
+                "path": "../eia_state_monthly_panel.csv" if pages_mode else "data/silver/eia_state_monthly_panel.csv",
                 "format": "csv",
                 "mediatype": "text/csv",
                 "profile": "tabular-data-resource",
@@ -1240,7 +1244,7 @@ def build_datapackage(metrics: dict[str, Any]) -> dict[str, Any]:
             },
             {
                 "name": "eia_generator_pipeline",
-                "path": "data/silver/eia_generator_pipeline.csv",
+                "path": "../eia_generator_pipeline.csv" if pages_mode else "data/silver/eia_generator_pipeline.csv",
                 "format": "csv",
                 "mediatype": "text/csv",
                 "profile": "tabular-data-resource",
@@ -1263,7 +1267,7 @@ def build_datapackage(metrics: dict[str, Any]) -> dict[str, Any]:
             },
             {
                 "name": "sec_power_grid_panel",
-                "path": "data/silver/sec_power_grid_panel.csv",
+                "path": "../sec_power_grid_panel.csv" if pages_mode else "data/silver/sec_power_grid_panel.csv",
                 "format": "csv",
                 "mediatype": "text/csv",
                 "profile": "tabular-data-resource",
@@ -1304,6 +1308,19 @@ def build_datapackage(metrics: dict[str, Any]) -> dict[str, Any]:
             },
         ],
     }
+    if pages_mode:
+        pkg["resources"].extend(
+            [
+                {"name": "eia_state_monthly_panel_parquet", "path": "eia_state_monthly_panel.parquet", "format": "parquet", "mediatype": "application/vnd.apache.parquet"},
+                {"name": "eia_generator_pipeline_parquet", "path": "eia_generator_pipeline.parquet", "format": "parquet", "mediatype": "application/vnd.apache.parquet"},
+                {"name": "eia_fuel_generation_parquet", "path": "eia_fuel_generation.parquet", "format": "parquet", "mediatype": "application/vnd.apache.parquet"},
+                {"name": "sec_power_grid_panel_parquet", "path": "sec_power_grid_panel.parquet", "format": "parquet", "mediatype": "application/vnd.apache.parquet"},
+                {"name": "grid_hub_diff_in_diff_parquet", "path": "grid_hub_diff_in_diff.parquet", "format": "parquet", "mediatype": "application/vnd.apache.parquet"},
+                {"name": "power_stack_indices_parquet", "path": "power_stack_indices.parquet", "format": "parquet", "mediatype": "application/vnd.apache.parquet"},
+                {"name": "metrics_verified", "path": "metrics_verified.json", "format": "json", "mediatype": "application/json"},
+            ]
+        )
+    return pkg
 
 
 def write_verified_typ_vars(metrics: dict[str, Any]) -> str:
@@ -1510,6 +1527,7 @@ def main() -> int:
     g1 = write_csv_atomic(GOLD_DIR / "grid_hub_diff_in_diff.csv", list(g_did[0].keys()), g_did)
     g2 = write_csv_atomic(GOLD_DIR / "power_stack_indices.csv", list(g_sec[0].keys()), g_sec)
 
+    SITE_DATA_DIR.mkdir(parents=True, exist_ok=True)
     for p in [
         SILVER_DIR / "eia_state_monthly_panel.csv",
         SILVER_DIR / "eia_generator_pipeline.csv",
@@ -1518,7 +1536,7 @@ def main() -> int:
         GOLD_DIR / "grid_hub_diff_in_diff.csv",
         GOLD_DIR / "power_stack_indices.csv",
     ]:
-        maybe_write_parquet(p)
+        maybe_write_parquet(p, SITE_DATA_DIR / p.with_suffix(".parquet").name)
 
     # Deterministic content SHA-256 fingerprint
     h = hashlib.sha256()
@@ -1538,11 +1556,14 @@ def main() -> int:
         "eia_generation": mgen,
         "sec": msec,
     }
-    (GOLD_DIR / "metrics_verified.json").write_text(
-        json.dumps(metrics, indent=2, sort_keys=True) + "\n", encoding="utf-8"
-    )
+    metrics_json = json.dumps(metrics, indent=2, sort_keys=True) + "\n"
+    (GOLD_DIR / "metrics_verified.json").write_text(metrics_json, encoding="utf-8")
+    (SITE_DATA_DIR / "metrics_verified.json").write_text(metrics_json, encoding="utf-8")
     DATAPACKAGE_JSON.write_text(
-        json.dumps(build_datapackage(metrics), indent=2, sort_keys=True) + "\n", encoding="utf-8"
+        json.dumps(build_datapackage(metrics, pages_mode=False), indent=2, sort_keys=True) + "\n", encoding="utf-8"
+    )
+    (SITE_DATA_DIR / "datapackage.json").write_text(
+        json.dumps(build_datapackage(metrics, pages_mode=True), indent=2, sort_keys=True) + "\n", encoding="utf-8"
     )
     write_verified_typ_vars(metrics)
     write_audit_md(metrics)

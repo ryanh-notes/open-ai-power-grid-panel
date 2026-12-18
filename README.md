@@ -41,6 +41,27 @@
 
 ---
 
+## Zero-Clone Query via DuckDB / Parquet
+
+All Silver/Gold Parquet tables and Frictionless metadata (`datapackage.json`) are published statically on GitHub Pages so DuckDB can query them over HTTP range requests without cloning:
+
+```sql
+SELECT ym, state, cohort, comm_yoy_pct, weather_neutral_load_yoy_pp, comm_price_ckwh
+FROM read_parquet('https://ryanh-notes.github.io/open-ai-power-grid-panel/data/eia_state_monthly_panel.parquet')
+WHERE ym >= '2026-01'
+ORDER BY ym DESC, weather_neutral_load_yoy_pp DESC
+LIMIT 10;
+```
+
+Or in Python (`pip install duckdb`):
+
+```python
+import duckdb
+df = duckdb.sql("SELECT * FROM read_parquet('https://ryanh-notes.github.io/open-ai-power-grid-panel/data/eia_generator_pipeline.parquet')").df()
+```
+
+---
+
 ## Reproducible Medallion Pipeline & Zero-Diff CI/CD
 
 ```bash
