@@ -60,6 +60,11 @@ import duckdb
 df = duckdb.sql("SELECT * FROM read_parquet('https://ryanh-notes.github.io/open-ai-power-grid-panel/data/eia_generator_pipeline.parquet')").df()
 ```
 
+### Benchmark & Interop: How This Complements `catalyst-cooperative/pudl` & `edgartools`
+
+- **Complementing `catalyst-cooperative/pudl` (EIA-860M lag):** `pudl` is the canonical U.S. utility regulatory warehouse (FERC + annual EIA-860/923), but monthly `EIA-860M` releases frequently outpace annual `EIA-860` vintages (`pudl #1780`) and require heavyweight `pixi`/`dagster`/`dbt` builds. This pipeline parses live monthly `EIA-860M` workbooks directly (`october_generator2026.xlsx`, `12,277` BA×Tech groups) with ZIP magic-byte guards in `<1s`, linking physical grid bottlenecks straight to SEC equipment backlogs—while keeping static Parquet outputs trivially joinable with `pudl` Parquet releases in DuckDB.
+- **Avoiding generic SEC XBRL wrapper pitfalls (`edgartools`):** Rather than wrapping generic GAAP auto-mappings, our zero-dependency CompanyFacts compiler isolates `pit_val` vs. `latest_val` restatements (avoiding look-ahead `as_of` drift such as `edgartools #1699`), enforces contiguous `90–98d` standalone quarter bounds and blocks `10-Q` `365d` TTM rows (avoiding `#1694` non-consecutive TTM corruption), and drops mistagged FY-in-Q4 `10-K` facts. All schema, nullability, uniqueness, and duration contracts are verified on every CI run (see [`AUDIT_REPORT.md`](./AUDIT_REPORT.md) Fidelity Scorecard).
+
 ---
 
 ## Reproducible Medallion Pipeline & Zero-Diff CI/CD

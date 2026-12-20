@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import collections
 import csv
+import datetime as dt
 import hashlib
 import io
 import json
@@ -183,13 +184,53 @@ def parse_eia861m_bytes(raw: bytes) -> tuple[list[dict[str, Any]], dict[str, Any
     return rows, vintage
 
 
-def discover_eia860m_candidates() -> list[str]:
-    html = fetch_bytes(EIA860M_INDEX_URL).decode("utf-8", errors="replace")
-    matches = re.findall(r'href="([^"]*generator\d{4}\.xlsx)"', html, re.I)
+MONTH_NAMES_BY_NUM = {
+    1: "january",
+    2: "february",
+    3: "march",
+    4: "april",
+    5: "may",
+    6: "june",
+    7: "july",
+    8: "august",
+    9: "september",
+    10: "october",
+    11: "november",
+    12: "december",
+}
+
+
+def generate_rolling_eia860m_candidates(
+    today: dt.date | None = None,
+    months_back: int = 6,
+) -> list[str]:
+    """Synthesize newest-first EIA-860M workbook URLs across year boundaries (2026->2027 safe)."""
+    d = today or dt.date.today()
+    y, m = d.year, d.month
+    urls: list[str] = []
+    for _ in range(months_back):
+        urls.append(f"https://www.eia.gov/electricity/data/eia860m/xls/{MONTH_NAMES_BY_NUM[m]}_generator{y}.xlsx")
+        m -= 1
+        if m == 0:
+            m = 12
+            y -= 1
+    return urls
+
+
+def discover_eia860m_candidates(today: dt.date | None = None) -> list[str]:
     out: list[str] = []
     seen: set[str] = set()
-    for m in matches:
-        url = m if m.startswith("http") else f"https://www.eia.gov{m if m.startswith('/') else '/' + m}"
+    try:
+        html = fetch_bytes(EIA860M_INDEX_URL).decode("utf-8", errors="replace")
+        matches = re.findall(r'href="([^"]*generator\d{4}\.xlsx)"', html, re.I)
+        for m in matches:
+            url = m if m.startswith("http") else f"https://www.eia.gov{m if m.startswith('/') else '/' + m}"
+            if url not in seen:
+                seen.add(url)
+                out.append(url)
+    except Exception as exc:
+        print(f"[EIA-860M WARN] Index page unavailable ({exc}); falling back to rolling monthly probe.")
+    for url in generate_rolling_eia860m_candidates(today=today, months_back=6):
         if url not in seen:
             seen.add(url)
             out.append(url)
@@ -437,10 +478,8 @@ def main() -> int:
 
         # 2. EIA-860M (iterate candidates newest-first until ZIP magic bytes pass)
         cands = discover_eia860m_candidates()
-        if not cands:
-            cands = ["https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"]
         rows860, v860 = None, None
-        for url in cands[:6]:
+        for url in cands[:8]:
             try:
                 raw860 = fetch_bytes(url)
                 if not is_valid_xlsx_bytes(raw860):

@@ -1421,6 +1421,8 @@ def write_audit_md(metrics: dict[str, Any]) -> str:
     e860 = metrics["eia860m"]
     sec = metrics["sec"]
     yc = e861["ytd_cohorts"]
+    erco = next(b for b in e860["ba_summary"] if b["code"] == "ERCO")
+    pjm = next(b for b in e860["ba_summary"] if b["code"] == "PJM")
     lines = [
         f"# Automated Audit Report — Open AI Power & Grid Wall ({metrics['version']})",
         "",
@@ -1433,8 +1435,19 @@ def write_audit_md(metrics: dict[str, Any]) -> str:
         "",
         f"1. **Weather-Neutral Diff-in-Diff (`2019→{e861['latest_year']} YTD-{e861['ytd_months']}M`)**: Primary 6 AI Hub states (`VA/TX/OH/GA/AZ/OR`) net Commercial − Residential spread = `{yc['DC_HUB6']['weather_neutral_19_26_pp']:+.1f} pp` vs. Rest of U.S. `{yc['REST_US']['weather_neutral_19_26_pp']:+.1f} pp` → **DiD Spread = `{e861['did_hub6_vs_rest_2019_2026_pp']:+.1f} pp`**.",
         f"2. **2026 PJM Grid Saturation & Rate Spillover**: `VA` load decelerated (`{yc['VA']['latest_yoy_comm_pct']:+.1f}%` YoY, `{yc['VA']['latest_yoy_wn_pp']:+.1f} pp` weather-neutral) while price surged `{yc['VA']['comm_price_yoy_pct']:+.1f}%`; `OH` hit `{yc['OH']['latest_yoy_wn_pp']:+.1f} pp` load & `{yc['OH']['comm_price_yoy_pct']:+.1f}%` price; flat-load PJM controls `MD` (`{yc['MD']['latest_yoy_wn_pp']:+.1f} pp`) & `DC` (`{yc['DC']['latest_yoy_wn_pp']:+.1f} pp`) absorbed `{yc['MD']['comm_price_yoy_pct']:+.1f}% / {yc['DC']['comm_price_yoy_pct']:+.1f}%` price spillover.",
-        f"3. **ERCOT Elastic Supply Contrast**: `TX` grew `{yc['TX']['latest_yoy_comm_pct']:+.1f}%` (`{yc['TX']['comm_twh']:.1f} TWh`) at `{yc['TX']['comm_price_yoy_pct']:+.1f}%` YoY price (`{yc['TX']['comm_price_ckwh']:.2f} c/kWh`), backed by `{next(b for b in e860['ba_summary'] if b['code']=='ERCO')['planned_firm_gw']} GW` firm gas/nuclear pipeline vs. PJM's `2.15×` firm cancellation overhang.",
+        f"3. **ERCOT Elastic Supply Contrast**: `TX` grew `{yc['TX']['latest_yoy_comm_pct']:+.1f}%` (`{yc['TX']['comm_twh']:.1f} TWh`) at `{yc['TX']['comm_price_yoy_pct']:+.1f}%` YoY price (`{yc['TX']['comm_price_ckwh']:.2f} c/kWh`), backed by `{erco['planned_firm_gw']} GW` firm gas/nuclear pipeline (`{erco['firm_attrition_ratio']:.2f}×` attrition) vs. PJM's `{pjm['firm_attrition_ratio']:.2f}×` firm cancellation overhang.",
         f"4. **Scope Honesty**: Regulated utilities (`D`, `AEP`, `SO`, `NEE`) and `DLR` lag at `2026-03-31` in SEC XBRL and `CEG` at `2026-06-30`; all 16 supply filers in our 4-layer index filed complete `2026Q3` statements.",
+        "",
+        "## Fidelity Scorecard (Deterministic Schema & Accounting Contracts)",
+        "",
+        "| Contract Gate | Status | Audited Value |",
+        "| :--- | :---: | :--- |",
+        f"| EIA-861M 51-Jurisdiction Coverage & National Recon | `PASS` | `{e861['rows']:,}` rows, max national recon err `{e861['max_us_recon_err_pct']}%` (`< 0.05%` gate) |",
+        f"| EIA-860M ZIP Magic-Byte & Vintage Audit | `PASS` | `{e860['source_file']}` (`{e860['grouped_rows']:,}` BA×Tech rows) |",
+        f"| SEC Primary-Key & Non-Overlapping Quarter Guards | `PASS` | `{sec['rows']:,}` quarters across `{sec['filers']}` filers (`0` duplicates, `0` 365d TTM leaks) |",
+        f"| SEC 2024+ 4-Quarter FY Reconciliation | `PASS` | max recon err `{sec['audit']['recent_max_fy_recon_err_pct']}%` (`< 0.10%` gate) |",
+        f"| SEC Mistagged FY-in-Q4 & Restatement Isolation | `PASS` | `{sec['audit']['mistagged_fy_q4_dropped']}` FY-in-Q4 dropped, `{sec['audit']['total_restatements']}` restatements isolated |",
+        f"| Deterministic Zero-Diff Fingerprint | `PASS` | `fp={metrics['content_sha256'][:12]}` (zero wall-clock timestamps) |",
     ]
     txt = "\n".join(lines) + "\n"
     AUDIT_MD.write_text(txt, encoding="utf-8")

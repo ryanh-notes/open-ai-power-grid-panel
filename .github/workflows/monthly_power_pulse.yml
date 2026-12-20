@@ -99,6 +99,7 @@ jobs:
           test -f site/data/sec_power_grid_panel.parquet
           test -f site/data/grid_hub_diff_in_diff.parquet
           test -f site/data/power_stack_indices.parquet
+          pytest -v tests/test_pipeline.py
           python3 scripts/generate_report_assets.py
 
       - name: Install CJK & serif fonts for Typst PDF compilation on Ubuntu

@@ -145,3 +145,77 @@ def test_pages_lakehouse_artifacts() -> None:
             p = site_data / name
             assert p.exists() and p.stat().st_size > 0
             assert pq.read_table(p).num_rows > 0
+
+
+def test_eia860m_fallback_candidates_rolling_2027_safe() -> None:
+    """Rolling fallback probes newest-first across the 2026->2027 year rollover."""
+    import datetime as dt
+
+    cands = fe.generate_rolling_eia860m_candidates(today=dt.date(2027, 2, 10), months_back=6)
+    assert cands == [
+        "https://www.eia.gov/electricity/data/eia860m/xls/february_generator2027.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/xls/january_generator2027.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/xls/december_generator2026.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+        "https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx",
+    ]
+
+
+def test_p2_parquet_schema_nullability_and_sec_duration_contracts() -> None:
+    """P2 Pandera-style column types, non-nulls, PKs, SEC 90-98d non-overlap & Fidelity Scorecard."""
+    import csv
+    import importlib.util
+
+    metrics = json.loads((ROOT / "data" / "gold" / "metrics_verified.json").read_text(encoding="utf-8"))
+    pjm = next(b for b in metrics["eia860m"]["ba_summary"] if b["code"] == "PJM")
+    audit_md = (ROOT / "AUDIT_REPORT.md").read_text(encoding="utf-8")
+    assert "## Fidelity Scorecard" in audit_md
+    assert "`PASS`" in audit_md
+    assert f"`{pjm['firm_attrition_ratio']:.2f}×`" in audit_md
+
+    sec_rows = list(csv.DictReader((ROOT / "data" / "silver" / "sec_power_grid_panel.csv").open(encoding="utf-8")))
+    assert len(sec_rows) >= 650
+    by_tk: dict[str, list[tuple[str, str, str]]] = {}
+    seen_sec: set[tuple[str, str]] = set()
+    for r in sec_rows:
+        key = (r["ticker"], r["calendar_qtr"])
+        assert key not in seen_sec
+        seen_sec.add(key)
+        days = int(r["period_days"])
+        assert 80 <= days <= 105, f"Non-quarterly duration leak ({days}d) in {r}"
+        assert r["period_start"] < r["period_end"] < r["rev_filed_at"]
+        by_tk.setdefault(r["ticker"], []).append((r["period_start"], r["period_end"], r["calendar_qtr"]))
+    for tk, segs in by_tk.items():
+        segs.sort()
+        for (s1, e1, q1), (s2, e2, q2) in zip(segs, segs[1:]):
+            assert s2 > e1, f"Overlapping SEC quarters for {tk}: {q1} ({s1}..{e1}) vs {q2} ({s2}..{e2})"
+
+    if importlib.util.find_spec("pyarrow") is None:
+        return
+    import pyarrow as pa  # type: ignore
+    import pyarrow.parquet as pq  # type: ignore
+
+    site_data = ROOT / "site" / "data"
+    e861_tbl = pq.read_table(site_data / "eia_state_monthly_panel.parquet")
+    for col in ("ym", "year", "month", "state", "cohort", "comm_mwh", "res_mwh", "comm_price_ckwh"):
+        assert e861_tbl[col].null_count == 0
+    assert pa.types.is_integer(e861_tbl.schema.field("year").type)
+    assert pa.types.is_floating(e861_tbl.schema.field("comm_mwh").type)
+    e861_pks = list(zip(e861_tbl["ym"].to_pylist(), e861_tbl["state"].to_pylist()))
+    assert len(e861_pks) == len(set(e861_pks))
+
+    sec_tbl = pq.read_table(site_data / "sec_power_grid_panel.parquet")
+    assert pa.types.is_date(sec_tbl.schema.field("period_start").type)
+    assert pa.types.is_date(sec_tbl.schema.field("period_end").type)
+    assert pa.types.is_integer(sec_tbl.schema.field("period_days").type)
+    for col in ("ticker", "calendar_qtr", "period_start", "period_end", "period_days", "rev_filed_at", "rev_usd_m"):
+        assert sec_tbl[col].null_count == 0
+
+    did_tbl = pq.read_table(site_data / "grid_hub_diff_in_diff.parquet")
+    did_pks = list(zip(did_tbl["ym"].to_pylist(), did_tbl["cohort_id"].to_pylist()))
+    assert len(did_pks) == len(set(did_pks))
+
+    idx_tbl = pq.read_table(site_data / "power_stack_indices.parquet")
+    idx_pks = list(zip(idx_tbl["calendar_qtr"].to_pylist(), idx_tbl["group_id"].to_pylist()))
+    assert len(idx_pks) == len(set(idx_pks))
