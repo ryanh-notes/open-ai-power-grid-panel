@@ -1,25 +1,25 @@
 {
   "files": {
     "eia/eia860m_ba_tech_summary.csv": {
-      "rows": 12277,
-      "sha256": "e054eedeea69c9fa223f66d8a62b7fdd8ccf5eaf8edd6509330f152e0521c22b",
-      "source_file": "october_generator2026.xlsx",
-      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+      "rows": 12324,
+      "sha256": "8f38f6dbf2b5e15440e171b259b06881fc44144527861bb6e658cb8c5f675a95",
+      "source_file": "november_generator2026.xlsx",
+      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx"
     },
     "eia/eia861m_monthly_states.csv": {
-      "rows": 10251,
-      "sha256": "4069bc91deac5235df8b09ee80e76934d1b1324f3601039064d7d11deb74b59b",
+      "rows": 10302,
+      "sha256": "3700d8b9e48ea38b037a421d4118da2b18832eaa731d5406e9d5b689b9ed920d",
       "source_url": "https://www.eia.gov/electricity/data/eia861m/xls/sales_revenue.xlsx",
-      "ym_range": "2010-01..2026-09"
+      "ym_range": "2010-01..2026-10"
     },
     "eia/eia_monthly_generation.csv": {
-      "monthly_range": "2024-01..2026-09",
-      "rows": 43,
-      "sha256": "97cbafb23e459bd5963852a76c7338eda00171df25f28e1c47d00e7f18729324",
+      "monthly_range": "2024-01..2026-10",
+      "rows": 44,
+      "sha256": "03773ac65787052ddcd3269589bca2a6e183071a5e236a2c25e71e7c659eafdf",
       "source_url": "https://www.eia.gov/electricity/monthly/xls/table_1_01.xlsx"
     },
     "eia/eia_vintages.json": {
-      "sha256": "b8cdbfb7c984d666d148bd16a7605930c1eaf7434fa6438257cac40032f818a9"
+      "sha256": "3389c5ba6a41f0eeee9aa322545267d844cc28948b868e982c0972fbd7d38467"
     },
     "sec_xbrl/AMZN_facts.json": {
       "cik": "0001018724",

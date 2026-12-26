@@ -1,42 +1,42 @@
 {
   "eia860m": {
-    "grouped_rows": 12277,
+    "grouped_rows": 12324,
     "sheet_totals": {
       "Canceled or Postponed": {
-        "gw": 186.431,
-        "units": 1750
+        "gw": 186.483,
+        "units": 1752
       },
       "Operating": {
-        "gw": 1421.643,
-        "units": 28552
+        "gw": 1426.242,
+        "units": 28699
       },
       "Planned": {
-        "gw": 288.485,
-        "units": 2325
+        "gw": 294.979,
+        "units": 2396
       },
       "Retired": {
-        "gw": 299.05,
-        "units": 7326
+        "gw": 299.22,
+        "units": 7329
       }
     },
-    "source_file": "october_generator2026.xlsx",
-    "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+    "source_file": "november_generator2026.xlsx",
+    "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx"
   },
   "eia861m": {
     "latest_status": [
       "Preliminary"
     ],
-    "months": 201,
-    "rows": 10251,
+    "months": 202,
+    "rows": 10302,
     "us_total_rows": 0,
-    "ym_max": "2026-09",
+    "ym_max": "2026-10",
     "ym_min": "2010-01"
   },
   "eia_generation": {
-    "monthly_max": "2026-09",
+    "monthly_max": "2026-10",
     "monthly_min": "2024-01",
-    "rows": 43,
-    "t101_title": "Table 1.1. Net Generation by Energy Source:  Total (All Sectors), 2016-September 2026",
-    "t101a_title": "Table 1.1.A. Net Generation from Renewable Sources:  Total (All Sectors), 2016-September 2026"
+    "rows": 44,
+    "t101_title": "Table 1.1. Net Generation by Energy Source:  Total (All Sectors), 2016-October 2026",
+    "t101a_title": "Table 1.1.A. Net Generation from Renewable Sources:  Total (All Sectors), 2016-October 2026"
   }
 }

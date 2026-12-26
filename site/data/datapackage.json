@@ -1,5 +1,5 @@
 {
-  "content_sha256": "750affbea0363cb1624c7cbec63a7cfd3a09dc7e010bcaa89b5b0c78e29ce6d6",
+  "content_sha256": "b1a59f1042ac74c1d88d2536b35714fc6b333acc8f4e749fc261d5790a1cb718",
   "description": "Zero-API-key empirical panel combining U.S. DOE/EIA-861M (51 jurisdictions monthly sales & prices, 2010\u2013present), EIA-860M (plant-level operating/planned/canceled GW by Balancing Authority & technology), EIA Monthly Table 1.1/1.1A (net generation fuel mix), and 22 U.S. SEC EDGAR XBRL filers (16 live 2026Q3 power/cooling/EPC/IPP/REIT leaders + 6 hyperscaler/neocloud CapEx demand anchors). Uses within-state (Commercial - Residential) MWh spread to isolate data-center load from weather/HVAC shocks. Regulated utilities with lagging XBRL feeds (D, AEP, SO, NEE at 2026-03-31; CEG at 2026-06-30) and DLR are intentionally excluded from 2026Q3 SEC layer composites to prevent stale-quarter distortion.",
   "homepage": "https://ryanh-notes.github.io/open-ai-power-grid-panel/",
   "license": "CC-BY-4.0",

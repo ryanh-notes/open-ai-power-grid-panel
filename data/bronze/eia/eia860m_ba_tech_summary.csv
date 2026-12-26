@@ -166,6 +166,7 @@ Canceled or Postponed,ME,ISNE,Solar Photovoltaic,SUN,,,7,121.6
 Canceled or Postponed,ME,NBSO,Natural Gas Fired Combined Cycle,NG,,,2,80.0
 Canceled or Postponed,ME,Unknown,Conventional Hydroelectric,WAT,,,4,44.0
 Canceled or Postponed,MI,MISO,Conventional Hydroelectric,WAT,,,2,0.5
+Canceled or Postponed,MI,MISO,Landfill Gas,LFG,,,1,1.6
 Canceled or Postponed,MI,MISO,Natural Gas Fired Combined Cycle,NG,,,1,253.0
 Canceled or Postponed,MI,MISO,Onshore Wind Turbine,WND,,,2,152.8
 Canceled or Postponed,MI,MISO,Solar Photovoltaic,SUN,,,1,20.0
@@ -319,7 +320,7 @@ Canceled or Postponed,UT,PACE,Natural Gas Fired Combustion Turbine,NG,,,2,36.4
 Canceled or Postponed,UT,PACE,Onshore Wind Turbine,WND,,,2,180.0
 Canceled or Postponed,UT,PACE,Solar Photovoltaic,SUN,,,1,2.9
 Canceled or Postponed,UT,Unknown,Conventional Hydroelectric,WAT,,,3,3.4
-Canceled or Postponed,VA,PJM,Batteries,MWH,,,6,710.0
+Canceled or Postponed,VA,PJM,Batteries,MWH,,,7,760.0
 Canceled or Postponed,VA,PJM,Conventional Hydroelectric,WAT,,,4,1.6
 Canceled or Postponed,VA,PJM,Natural Gas Fired Combined Cycle,NG,,,5,3793.3
 Canceled or Postponed,VA,PJM,Natural Gas Fired Combustion Turbine,NG,,,1,195.5
@@ -633,7 +634,7 @@ Operating,AL,SOCO,Solar Photovoltaic,SUN,2015,(OP) Operating,1,30.0
 Operating,AL,SOCO,Solar Photovoltaic,SUN,2017,(OP) Operating,3,97.2
 Operating,AL,SOCO,Solar Photovoltaic,SUN,2023,(OP) Operating,2,180.0
 Operating,AL,SOCO,Solar Photovoltaic,SUN,2025,(OP) Operating,1,80.0
-Operating,AL,SOCO,Solar Photovoltaic,SUN,2026,(OP) Operating,3,240.0
+Operating,AL,SOCO,Solar Photovoltaic,SUN,2026,(OP) Operating,4,320.0
 Operating,AL,SOCO,Wood/Wood Waste Biomass,BLQ,1966,(OP) Operating,1,40.0
 Operating,AL,SOCO,Wood/Wood Waste Biomass,BLQ,1967,(OP) Operating,1,40.5
 Operating,AL,SOCO,Wood/Wood Waste Biomass,BLQ,1978,(OP) Operating,1,48.0
@@ -728,7 +729,7 @@ Operating,AR,MISO,Solar Photovoltaic,SUN,2022,(OP) Operating,4,112.0
 Operating,AR,MISO,Solar Photovoltaic,SUN,2023,(OP) Operating,10,474.5
 Operating,AR,MISO,Solar Photovoltaic,SUN,2024,(OP) Operating,11,949.9
 Operating,AR,MISO,Solar Photovoltaic,SUN,2025,(OP) Operating,4,735.0
-Operating,AR,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,6,254.2
+Operating,AR,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,7,259.1
 Operating,AR,MISO,Wood/Wood Waste Biomass,BLQ,1958,(OP) Operating,2,60.0
 Operating,AR,MISO,Wood/Wood Waste Biomass,BLQ,1962,(OP) Operating,1,25.0
 Operating,AR,MISO,Wood/Wood Waste Biomass,BLQ,1977,(OP) Operating,1,28.0
@@ -839,6 +840,7 @@ Operating,AZ,AZPS,Wood/Wood Waste Biomass,WDS,2008,(OP) Operating,1,27.2
 Operating,AZ,CISO,Batteries,MWH,2023,(OP) Operating,1,100.0
 Operating,AZ,CISO,Batteries,MWH,2024,(OP) Operating,2,160.0
 Operating,AZ,CISO,Batteries,MWH,2025,(OP) Operating,4,635.0
+Operating,AZ,CISO,Batteries,MWH,2026,(OP) Operating,1,210.0
 Operating,AZ,CISO,Solar Photovoltaic,SUN,2011,(OP) Operating,2,26.0
 Operating,AZ,CISO,Solar Photovoltaic,SUN,2012,(OP) Operating,12,370.7
 Operating,AZ,CISO,Solar Photovoltaic,SUN,2014,(OP) Operating,1,121.0
@@ -847,7 +849,7 @@ Operating,AZ,CISO,Solar Photovoltaic,SUN,2020,(OP) Operating,1,160.0
 Operating,AZ,CISO,Solar Photovoltaic,SUN,2021,(OP) Operating,1,150.0
 Operating,AZ,CISO,Solar Photovoltaic,SUN,2023,(OP) Operating,1,200.0
 Operating,AZ,CISO,Solar Photovoltaic,SUN,2024,(OP) Operating,3,531.5
-Operating,AZ,CISO,Solar Photovoltaic,SUN,2026,(OP) Operating,3,600.0
+Operating,AZ,CISO,Solar Photovoltaic,SUN,2026,(OP) Operating,4,700.0
 Operating,AZ,DEAA,Natural Gas Fired Combined Cycle,NG,2002,(OP) Operating,3,713.0
 Operating,AZ,DOPD,Batteries,MWH,2026,(OP) Operating,1,150.0
 Operating,AZ,GRIF,Natural Gas Fired Combined Cycle,NG,2002,(OP) Operating,3,655.0
@@ -1065,7 +1067,7 @@ Operating,CA,CISO,Batteries,MWH,2022,(OP) Operating,40,2310.3
 Operating,CA,CISO,Batteries,MWH,2023,(OP) Operating,35,3021.7
 Operating,CA,CISO,Batteries,MWH,2024,(OP) Operating,59,3478.9
 Operating,CA,CISO,Batteries,MWH,2025,(OP) Operating,51,3221.5
-Operating,CA,CISO,Batteries,MWH,2026,(OP) Operating,29,1488.2
+Operating,CA,CISO,Batteries,MWH,2026,(OP) Operating,32,1514.8
 Operating,CA,CISO,Conventional Hydroelectric,WAT,1899,(OS) Out of service and NOT expected to return to service in next calendar year,4,3.2
 Operating,CA,CISO,Conventional Hydroelectric,WAT,1900,(OS) Out of service and NOT expected to return to service in next calendar year,2,6.4
 Operating,CA,CISO,Conventional Hydroelectric,WAT,1902,(OP) Operating,1,1.0
@@ -1447,8 +1449,8 @@ Operating,CA,CISO,Solar Photovoltaic,SUN,2013,(OP) Operating,81,1757.1
 Operating,CA,CISO,Solar Photovoltaic,SUN,2014,(OP) Operating,136,2034.8
 Operating,CA,CISO,Solar Photovoltaic,SUN,2015,(OP) Operating,68,1139.8
 Operating,CA,CISO,Solar Photovoltaic,SUN,2016,(OA) Out of service but expected to return to service in next calendar year,1,1.5
-Operating,CA,CISO,Solar Photovoltaic,SUN,2016,(OP) Operating,85,2328.1
-Operating,CA,CISO,Solar Photovoltaic,SUN,2017,(OP) Operating,57,718.3
+Operating,CA,CISO,Solar Photovoltaic,SUN,2016,(OP) Operating,90,2332.2
+Operating,CA,CISO,Solar Photovoltaic,SUN,2017,(OP) Operating,60,720.3
 Operating,CA,CISO,Solar Photovoltaic,SUN,2018,(OP) Operating,47,827.4
 Operating,CA,CISO,Solar Photovoltaic,SUN,2019,(OP) Operating,30,924.3
 Operating,CA,CISO,Solar Photovoltaic,SUN,2020,(OP) Operating,56,1661.1
@@ -1458,7 +1460,7 @@ Operating,CA,CISO,Solar Photovoltaic,SUN,2023,(OA) Out of service but expected t
 Operating,CA,CISO,Solar Photovoltaic,SUN,2023,(OP) Operating,52,2349.7
 Operating,CA,CISO,Solar Photovoltaic,SUN,2024,(OP) Operating,61,2156.9
 Operating,CA,CISO,Solar Photovoltaic,SUN,2025,(OP) Operating,60,1843.9
-Operating,CA,CISO,Solar Photovoltaic,SUN,2026,(OP) Operating,46,1169.5
+Operating,CA,CISO,Solar Photovoltaic,SUN,2026,(OP) Operating,51,1395.2
 Operating,CA,CISO,Solar Thermal without Energy Storage,SUN,2013,(OP) Operating,4,517.8
 Operating,CA,CISO,Solar Thermal without Energy Storage,SUN,2014,(OP) Operating,3,405.0
 Operating,CA,CISO,Wood/Wood Waste Biomass,WDS,1938,(OS) Out of service and NOT expected to return to service in next calendar year,1,7.5
@@ -1635,6 +1637,7 @@ Operating,CA,TIDC,Natural Gas Fired Combustion Turbine,NG,1986,(OP) Operating,2,
 Operating,CA,TIDC,Natural Gas Fired Combustion Turbine,NG,1996,(OP) Operating,1,49.5
 Operating,CA,TIDC,Natural Gas Fired Combustion Turbine,NG,2012,(OP) Operating,3,174.0
 Operating,CA,TIDC,Natural Gas Internal Combustion Engine,NG,2024,(OP) Operating,4,46.8
+Operating,CA,TIDC,Solar Photovoltaic,SUN,2025,(OP) Operating,1,2.0
 Operating,CA,WALC,Conventional Hydroelectric,WAT,1942,(OP) Operating,2,60.0
 Operating,CA,WALC,Conventional Hydroelectric,WAT,1943,(OP) Operating,2,60.0
 Operating,CA,WALC,Conventional Hydroelectric,WAT,1987,(OP) Operating,2,4.4
@@ -1644,7 +1647,7 @@ Operating,CO,PSCO,Batteries,MWH,2021,(OP) Operating,1,1.0
 Operating,CO,PSCO,Batteries,MWH,2023,(OP) Operating,2,225.0
 Operating,CO,PSCO,Batteries,MWH,2024,(OP) Operating,2,15.6
 Operating,CO,PSCO,Batteries,MWH,2025,(OP) Operating,3,122.4
-Operating,CO,PSCO,Batteries,MWH,2026,(OP) Operating,1,200.0
+Operating,CO,PSCO,Batteries,MWH,2026,(OP) Operating,2,250.0
 Operating,CO,PSCO,Conventional Hydroelectric,WAT,1906,(OP) Operating,1,0.6
 Operating,CO,PSCO,Conventional Hydroelectric,WAT,1908,(OP) Operating,2,1.2
 Operating,CO,PSCO,Conventional Hydroelectric,WAT,1909,(OP) Operating,2,14.4
@@ -1741,14 +1744,15 @@ Operating,CO,PSCO,Solar Photovoltaic,SUN,2021,(OP) Operating,13,362.9
 Operating,CO,PSCO,Solar Photovoltaic,SUN,2022,(OP) Operating,2,207.8
 Operating,CO,PSCO,Solar Photovoltaic,SUN,2023,(OP) Operating,13,863.3
 Operating,CO,PSCO,Solar Photovoltaic,SUN,2024,(OP) Operating,8,174.9
-Operating,CO,PSCO,Solar Photovoltaic,SUN,2025,(OP) Operating,12,674.2
-Operating,CO,PSCO,Solar Photovoltaic,SUN,2026,(OP) Operating,10,548.7
+Operating,CO,PSCO,Solar Photovoltaic,SUN,2025,(OP) Operating,13,676.1
+Operating,CO,PSCO,Solar Photovoltaic,SUN,2026,(OP) Operating,11,550.5
 Operating,CO,SWPP,Solar Photovoltaic,SUN,2009,(OP) Operating,1,1.5
 Operating,CO,SWPP,Solar Photovoltaic,SUN,2014,(OP) Operating,1,1.5
 Operating,CO,SWPP,Solar Photovoltaic,SUN,2020,(OP) Operating,2,3.0
 Operating,CO,SWPP,Solar Photovoltaic,SUN,2021,(OP) Operating,4,13.5
 Operating,CO,WACM,All Other,WH,1984,(OP) Operating,1,6.1
 Operating,CO,WACM,Batteries,MWH,2018,(OP) Operating,2,8.2
+Operating,CO,WACM,Batteries,MWH,2021,(OP) Operating,1,1.2
 Operating,CO,WACM,Batteries,MWH,2024,(OP) Operating,7,98.2
 Operating,CO,WACM,Conventional Hydroelectric,WAT,1905,(OP) Operating,1,2.3
 Operating,CO,WACM,Conventional Hydroelectric,WAT,1906,(OP) Operating,2,5.9
@@ -1821,8 +1825,8 @@ Operating,CO,WACM,Solar Photovoltaic,SUN,2016,(OP) Operating,3,19.8
 Operating,CO,WACM,Solar Photovoltaic,SUN,2017,(OP) Operating,2,5.0
 Operating,CO,WACM,Solar Photovoltaic,SUN,2018,(OP) Operating,3,7.0
 Operating,CO,WACM,Solar Photovoltaic,SUN,2019,(OP) Operating,6,40.6
-Operating,CO,WACM,Solar Photovoltaic,SUN,2020,(OP) Operating,3,67.6
-Operating,CO,WACM,Solar Photovoltaic,SUN,2021,(OP) Operating,2,6.5
+Operating,CO,WACM,Solar Photovoltaic,SUN,2020,(OP) Operating,4,69.2
+Operating,CO,WACM,Solar Photovoltaic,SUN,2021,(OP) Operating,3,12.4
 Operating,CO,WACM,Solar Photovoltaic,SUN,2022,(OP) Operating,12,18.7
 Operating,CO,WACM,Solar Photovoltaic,SUN,2023,(OP) Operating,5,25.8
 Operating,CO,WACM,Solar Photovoltaic,SUN,2024,(OP) Operating,5,15.1
@@ -2078,7 +2082,6 @@ Operating,FL,FPC,Other Waste Biomass,AB,2004,(OP) Operating,1,15.0
 Operating,FL,FPC,Other Waste Biomass,AB,2006,(OP) Operating,1,20.0
 Operating,FL,FPC,Other Waste Biomass,AB,2007,(OP) Operating,1,14.0
 Operating,FL,FPC,Petroleum Liquids,DFO,1972,(OP) Operating,2,110.8
-Operating,FL,FPC,Petroleum Liquids,DFO,1973,(OP) Operating,3,170.1
 Operating,FL,FPC,Petroleum Liquids,DFO,1974,(OP) Operating,6,340.2
 Operating,FL,FPC,Petroleum Liquids,DFO,1975,(OP) Operating,2,133.6
 Operating,FL,FPC,Petroleum Liquids,DFO,1976,(OP) Operating,3,200.4
@@ -2105,7 +2108,7 @@ Operating,FL,FPC,Solar Photovoltaic,SUN,2026,(OP) Operating,3,224.7
 Operating,FL,FPL,Batteries,MWH,2018,(OP) Operating,2,14.0
 Operating,FL,FPL,Batteries,MWH,2019,(OP) Operating,1,10.0
 Operating,FL,FPL,Batteries,MWH,2021,(OP) Operating,3,469.0
-Operating,FL,FPL,Batteries,MWH,2025,(OP) Operating,7,521.5
+Operating,FL,FPL,Batteries,MWH,2025,(OP) Operating,18,1341.0
 Operating,FL,FPL,Conventional Hydroelectric,WAT,2001,(OP) Operating,1,14.5
 Operating,FL,FPL,Conventional Hydroelectric,WAT,2002,(OP) Operating,1,14.5
 Operating,FL,FPL,Conventional Hydroelectric,WAT,2003,(OP) Operating,1,14.5
@@ -2202,6 +2205,7 @@ Operating,FL,HST,Natural Gas Internal Combustion Engine,NG,1981,(OP) Operating,2
 Operating,FL,HST,Petroleum Liquids,DFO,1970,(OP) Operating,1,2.0
 Operating,FL,HST,Petroleum Liquids,DFO,2013,(SB) Standby/Backup: available for service but not normally used,1,0.1
 Operating,FL,JEA,Batteries,MWH,2019,(OP) Operating,1,5.0
+Operating,FL,JEA,Batteries,MWH,2026,(OP) Operating,1,50.0
 Operating,FL,JEA,Conventional Steam Coal,BIT,1966,(OP) Operating,1,297.5
 Operating,FL,JEA,Conventional Steam Coal,BIT,1972,(OP) Operating,1,297.5
 Operating,FL,JEA,Landfill Gas,LFG,2008,(OP) Operating,6,9.6
@@ -2226,6 +2230,7 @@ Operating,FL,JEA,Solar Photovoltaic,SUN,2010,(OP) Operating,1,12.6
 Operating,FL,JEA,Solar Photovoltaic,SUN,2017,(OP) Operating,4,16.5
 Operating,FL,JEA,Solar Photovoltaic,SUN,2018,(OP) Operating,1,4.0
 Operating,FL,JEA,Solar Photovoltaic,SUN,2019,(OP) Operating,1,5.0
+Operating,FL,JEA,Solar Photovoltaic,SUN,2026,(OP) Operating,1,74.5
 Operating,FL,JEA,Wood/Wood Waste Biomass,BLQ,1982,(OP) Operating,1,59.5
 Operating,FL,JEA,Wood/Wood Waste Biomass,BLQ,1988,(OP) Operating,1,37.4
 Operating,FL,JEA,Wood/Wood Waste Biomass,WDL,1950,(OP) Operating,1,20.0
@@ -2451,7 +2456,7 @@ Operating,GA,SOCO,Solar Photovoltaic,SUN,2021,(OP) Operating,9,868.9
 Operating,GA,SOCO,Solar Photovoltaic,SUN,2022,(OP) Operating,10,561.8
 Operating,GA,SOCO,Solar Photovoltaic,SUN,2023,(OP) Operating,25,508.5
 Operating,GA,SOCO,Solar Photovoltaic,SUN,2024,(OP) Operating,7,638.0
-Operating,GA,SOCO,Solar Photovoltaic,SUN,2025,(OP) Operating,1,260.0
+Operating,GA,SOCO,Solar Photovoltaic,SUN,2025,(OP) Operating,2,261.8
 Operating,GA,SOCO,Solar Photovoltaic,SUN,2026,(OP) Operating,2,82.2
 Operating,GA,SOCO,Wood/Wood Waste Biomass,BLQ,1948,(OP) Operating,1,12.8
 Operating,GA,SOCO,Wood/Wood Waste Biomass,BLQ,1954,(OP) Operating,2,14.2
@@ -2719,6 +2724,7 @@ Operating,IA,MISO,Other Waste Biomass,OBG,2009,(OP) Operating,3,2.1
 Operating,IA,MISO,Other Waste Biomass,OBG,2009,(OS) Out of service and NOT expected to return to service in next calendar year,1,0.7
 Operating,IA,MISO,Other Waste Biomass,OBG,2013,(OP) Operating,1,1.0
 Operating,IA,MISO,Other Waste Biomass,OBG,2015,(SB) Standby/Backup: available for service but not normally used,2,2.8
+Operating,IA,MISO,Other Waste Biomass,OBG,2023,(OP) Operating,2,2.8
 Operating,IA,MISO,Petroleum Coke,PC,2007,(OP) Operating,1,34.4
 Operating,IA,MISO,Petroleum Liquids,DFO,1939,(OP) Operating,1,0.2
 Operating,IA,MISO,Petroleum Liquids,DFO,1940,(OP) Operating,1,0.2
@@ -2821,7 +2827,7 @@ Operating,IA,MISO,Solar Photovoltaic,SUN,2021,(OP) Operating,1,100.0
 Operating,IA,MISO,Solar Photovoltaic,SUN,2022,(OP) Operating,6,142.0
 Operating,IA,MISO,Solar Photovoltaic,SUN,2024,(OP) Operating,11,416.7
 Operating,IA,MISO,Solar Photovoltaic,SUN,2025,(OP) Operating,7,19.7
-Operating,IA,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,1,150.0
+Operating,IA,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,2,152.5
 Operating,IA,SWPP,Batteries,MWH,2022,(OP) Operating,1,1.8
 Operating,IA,SWPP,Natural Gas Fired Combustion Turbine,NG,2004,(OP) Operating,3,202.6
 Operating,IA,SWPP,Natural Gas Fired Combustion Turbine,NG,2007,(OP) Operating,1,60.5
@@ -3059,6 +3065,7 @@ Operating,IL,MISO,Onshore Wind Turbine,WND,2022,(OP) Operating,1,121.3
 Operating,IL,MISO,Onshore Wind Turbine,WND,2023,(OP) Operating,2,430.8
 Operating,IL,MISO,Onshore Wind Turbine,WND,2025,(OP) Operating,2,354.4
 Operating,IL,MISO,Onshore Wind Turbine,WND,2026,(OP) Operating,1,200.0
+Operating,IL,MISO,Other Waste Biomass,OBG,2023,(OP) Operating,1,2.0
 Operating,IL,MISO,Petroleum Liquids,DFO,1940,(OP) Operating,2,0.4
 Operating,IL,MISO,Petroleum Liquids,DFO,1946,(OS) Out of service and NOT expected to return to service in next calendar year,1,0.2
 Operating,IL,MISO,Petroleum Liquids,DFO,1948,(OP) Operating,1,1.1
@@ -3129,8 +3136,8 @@ Operating,IL,MISO,Solar Photovoltaic,SUN,2021,(OP) Operating,37,480.1
 Operating,IL,MISO,Solar Photovoltaic,SUN,2022,(OP) Operating,7,228.4
 Operating,IL,MISO,Solar Photovoltaic,SUN,2023,(OP) Operating,6,58.0
 Operating,IL,MISO,Solar Photovoltaic,SUN,2024,(OP) Operating,35,1641.6
-Operating,IL,MISO,Solar Photovoltaic,SUN,2025,(OP) Operating,76,1150.2
-Operating,IL,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,51,1118.1
+Operating,IL,MISO,Solar Photovoltaic,SUN,2025,(OP) Operating,77,1155.2
+Operating,IL,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,58,1144.6
 Operating,IL,PJM,Batteries,MWH,2013,(OP) Operating,1,4.5
 Operating,IL,PJM,Batteries,MWH,2014,(OP) Operating,1,20.0
 Operating,IL,PJM,Batteries,MWH,2015,(OP) Operating,1,31.5
@@ -3230,6 +3237,7 @@ Operating,IL,PJM,Onshore Wind Turbine,WND,2019,(OP) Operating,2,399.5
 Operating,IL,PJM,Onshore Wind Turbine,WND,2020,(OP) Operating,4,544.0
 Operating,IL,PJM,Onshore Wind Turbine,WND,2023,(OP) Operating,3,414.3
 Operating,IL,PJM,Onshore Wind Turbine,WND,2025,(OP) Operating,1,204.0
+Operating,IL,PJM,Onshore Wind Turbine,WND,2026,(OP) Operating,1,150.0
 Operating,IL,PJM,Other Gases,OG,1986,(OP) Operating,1,11.2
 Operating,IL,PJM,Other Gases,OG,1987,(OP) Operating,1,25.7
 Operating,IL,PJM,Other Gases,OG,1987,(OS) Out of service and NOT expected to return to service in next calendar year,1,6.5
@@ -3257,7 +3265,7 @@ Operating,IL,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,6,11.8
 Operating,IL,PJM,Solar Photovoltaic,SUN,2023,(OP) Operating,26,311.9
 Operating,IL,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,68,149.4
 Operating,IL,PJM,Solar Photovoltaic,SUN,2025,(OP) Operating,70,198.3
-Operating,IL,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,30,98.4
+Operating,IL,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,39,130.7
 Operating,IN,MISO,All Other,WH,1998,(OP) Operating,1,94.6
 Operating,IN,MISO,Batteries,MWH,2016,(OP) Operating,1,20.0
 Operating,IN,MISO,Batteries,MWH,2019,(OP) Operating,2,6.0
@@ -3431,7 +3439,7 @@ Operating,IN,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,2,17.8
 Operating,IN,PJM,Solar Photovoltaic,SUN,2023,(OP) Operating,5,171.0
 Operating,IN,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,3,650.0
 Operating,IN,PJM,Solar Photovoltaic,SUN,2025,(OP) Operating,1,150.0
-Operating,IN,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,2,300.0
+Operating,IN,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,4,900.0
 Operating,KS,SWPP,All Other,WH,2005,(OP) Operating,1,2.0
 Operating,KS,SWPP,Conventional Hydroelectric,WAT,1920,(OP) Operating,1,0.3
 Operating,KS,SWPP,Conventional Hydroelectric,WAT,1922,(OP) Operating,4,1.3
@@ -3622,6 +3630,7 @@ Operating,KS,SWPP,Petroleum Liquids,DFO,2004,(OS) Out of service and NOT expecte
 Operating,KS,SWPP,Petroleum Liquids,DFO,2005,(OP) Operating,5,13.1
 Operating,KS,SWPP,Petroleum Liquids,DFO,2005,(SB) Standby/Backup: available for service but not normally used,1,2.3
 Operating,KS,SWPP,Petroleum Liquids,DFO,2007,(OP) Operating,3,5.7
+Operating,KS,SWPP,Petroleum Liquids,DFO,2010,(OP) Operating,1,1.4
 Operating,KS,SWPP,Petroleum Liquids,DFO,2014,(OP) Operating,1,1.0
 Operating,KS,SWPP,Petroleum Liquids,DFO,2014,(SB) Standby/Backup: available for service but not normally used,1,2.0
 Operating,KS,SWPP,Petroleum Liquids,DFO,2015,(OP) Operating,2,2.4
@@ -3633,6 +3642,7 @@ Operating,KS,SWPP,Petroleum Liquids,DFO,2018,(OP) Operating,3,6.0
 Operating,KS,SWPP,Petroleum Liquids,DFO,2019,(OP) Operating,2,4.0
 Operating,KS,SWPP,Petroleum Liquids,DFO,2020,(OP) Operating,2,4.0
 Operating,KS,SWPP,Petroleum Liquids,DFO,2021,(OP) Operating,1,1.8
+Operating,KS,SWPP,Petroleum Liquids,DFO,2022,(OA) Out of service but expected to return to service in next calendar year,2,2.4
 Operating,KS,SWPP,Petroleum Liquids,DFO,2022,(OP) Operating,1,3.1
 Operating,KS,SWPP,Petroleum Liquids,DFO,2023,(OP) Operating,4,8.7
 Operating,KS,SWPP,Petroleum Liquids,DFO,2024,(OP) Operating,4,11.0
@@ -3718,6 +3728,7 @@ Operating,KY,PJM,Solar Photovoltaic,SUN,2017,(OP) Operating,5,16.3
 Operating,KY,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,1,50.0
 Operating,KY,PJM,Solar Photovoltaic,SUN,2023,(OP) Operating,1,2.0
 Operating,KY,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,3,167.3
+Operating,KY,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,1,70.0
 Operating,KY,PJM,Wood/Wood Waste Biomass,WDS,1995,(OP) Operating,1,4.0
 Operating,KY,PJM,Wood/Wood Waste Biomass,WDS,2002,(OP) Operating,1,1.0
 Operating,KY,TVA,Conventional Hydroelectric,WAT,1944,(OP) Operating,2,84.8
@@ -3736,6 +3747,7 @@ Operating,KY,TVA,Natural Gas Fired Combustion Turbine,NG,2002,(SB) Standby/Backu
 Operating,KY,TVA,Natural Gas Fired Combustion Turbine,NG,2023,(OP) Operating,3,693.6
 Operating,KY,TVA,Solar Photovoltaic,SUN,2023,(OP) Operating,1,2.5
 Operating,KY,TVA,Solar Photovoltaic,SUN,2024,(OP) Operating,2,176.5
+Operating,KY,TVA,Solar Photovoltaic,SUN,2026,(OP) Operating,1,5.0
 Operating,LA,MISO,All Other,OTH,1990,(OP) Operating,1,5.7
 Operating,LA,MISO,All Other,OTH,2004,(OP) Operating,1,4.5
 Operating,LA,MISO,All Other,PUR,1943,(OS) Out of service and NOT expected to return to service in next calendar year,3,22.5
@@ -3872,9 +3884,9 @@ Operating,MA,ISNE,Batteries,MWH,2019,(OP) Operating,9,29.3
 Operating,MA,ISNE,Batteries,MWH,2020,(OP) Operating,16,34.4
 Operating,MA,ISNE,Batteries,MWH,2021,(OP) Operating,41,108.7
 Operating,MA,ISNE,Batteries,MWH,2022,(OP) Operating,27,88.4
-Operating,MA,ISNE,Batteries,MWH,2023,(OP) Operating,9,20.8
-Operating,MA,ISNE,Batteries,MWH,2024,(OP) Operating,16,29.3
-Operating,MA,ISNE,Batteries,MWH,2025,(OP) Operating,10,177.7
+Operating,MA,ISNE,Batteries,MWH,2023,(OP) Operating,10,25.7
+Operating,MA,ISNE,Batteries,MWH,2024,(OP) Operating,17,31.3
+Operating,MA,ISNE,Batteries,MWH,2025,(OP) Operating,11,179.7
 Operating,MA,ISNE,Batteries,MWH,2026,(OP) Operating,1,250.0
 Operating,MA,ISNE,Conventional Hydroelectric,WAT,1893,(OP) Operating,1,0.8
 Operating,MA,ISNE,Conventional Hydroelectric,WAT,1905,(OP) Operating,1,1.3
@@ -4047,15 +4059,15 @@ Operating,MA,ISNE,Solar Photovoltaic,SUN,2014,(OP) Operating,56,150.4
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2015,(OA) Out of service but expected to return to service in next calendar year,1,1.9
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2015,(OP) Operating,28,67.0
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2016,(OP) Operating,40,118.4
-Operating,MA,ISNE,Solar Photovoltaic,SUN,2017,(OP) Operating,105,219.6
-Operating,MA,ISNE,Solar Photovoltaic,SUN,2018,(OP) Operating,46,110.0
+Operating,MA,ISNE,Solar Photovoltaic,SUN,2017,(OP) Operating,107,223.3
+Operating,MA,ISNE,Solar Photovoltaic,SUN,2018,(OP) Operating,47,111.0
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2019,(OP) Operating,35,109.5
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2020,(OP) Operating,47,139.2
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2021,(OP) Operating,62,204.1
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2022,(OP) Operating,30,96.6
-Operating,MA,ISNE,Solar Photovoltaic,SUN,2023,(OP) Operating,16,43.5
-Operating,MA,ISNE,Solar Photovoltaic,SUN,2024,(OP) Operating,10,22.3
-Operating,MA,ISNE,Solar Photovoltaic,SUN,2025,(OP) Operating,14,43.8
+Operating,MA,ISNE,Solar Photovoltaic,SUN,2023,(OP) Operating,17,48.4
+Operating,MA,ISNE,Solar Photovoltaic,SUN,2024,(OP) Operating,11,24.3
+Operating,MA,ISNE,Solar Photovoltaic,SUN,2025,(OP) Operating,15,45.8
 Operating,MA,ISNE,Solar Photovoltaic,SUN,2026,(OP) Operating,2,9.0
 Operating,MA,ISNE,Wood/Wood Waste Biomass,WDS,1992,(OP) Operating,1,18.0
 Operating,MA,SOCO,Batteries,MWH,2023,(OP) Operating,1,1.0
@@ -4148,7 +4160,7 @@ Operating,MD,PJM,Solar Photovoltaic,SUN,2018,(OP) Operating,11,104.3
 Operating,MD,PJM,Solar Photovoltaic,SUN,2019,(OP) Operating,14,33.6
 Operating,MD,PJM,Solar Photovoltaic,SUN,2020,(OP) Operating,17,86.7
 Operating,MD,PJM,Solar Photovoltaic,SUN,2021,(OP) Operating,16,51.2
-Operating,MD,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,17,113.5
+Operating,MD,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,18,115.5
 Operating,MD,PJM,Solar Photovoltaic,SUN,2023,(OP) Operating,19,65.4
 Operating,MD,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,23,145.9
 Operating,MD,PJM,Solar Photovoltaic,SUN,2025,(OP) Operating,25,369.4
@@ -4246,12 +4258,12 @@ Operating,ME,ISNE,Petroleum Liquids,RFO,1958,(OP) Operating,1,50.0
 Operating,ME,ISNE,Petroleum Liquids,RFO,1965,(OP) Operating,1,113.6
 Operating,ME,ISNE,Petroleum Liquids,RFO,1978,(OP) Operating,1,632.4
 Operating,ME,ISNE,Solar Photovoltaic,SUN,2017,(OP) Operating,3,15.5
-Operating,ME,ISNE,Solar Photovoltaic,SUN,2020,(OP) Operating,1,49.4
+Operating,ME,ISNE,Solar Photovoltaic,SUN,2020,(OP) Operating,2,52.0
 Operating,ME,ISNE,Solar Photovoltaic,SUN,2021,(OP) Operating,12,143.7
 Operating,ME,ISNE,Solar Photovoltaic,SUN,2022,(OP) Operating,41,183.3
 Operating,ME,ISNE,Solar Photovoltaic,SUN,2023,(OP) Operating,40,159.1
-Operating,ME,ISNE,Solar Photovoltaic,SUN,2024,(OP) Operating,67,357.5
-Operating,ME,ISNE,Solar Photovoltaic,SUN,2025,(OP) Operating,8,35.0
+Operating,ME,ISNE,Solar Photovoltaic,SUN,2024,(OP) Operating,68,361.0
+Operating,ME,ISNE,Solar Photovoltaic,SUN,2025,(OP) Operating,9,37.0
 Operating,ME,ISNE,Solar Photovoltaic,SUN,2026,(OP) Operating,1,1.0
 Operating,ME,ISNE,Wood/Wood Waste Biomass,BLQ,1965,(OS) Out of service and NOT expected to return to service in next calendar year,1,12.5
 Operating,ME,ISNE,Wood/Wood Waste Biomass,BLQ,1976,(OP) Operating,1,45.9
@@ -4373,7 +4385,7 @@ Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,1995,(OP) Operating,2,138.
 Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,1997,(OP) Operating,2,10.0
 Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,1998,(OP) Operating,1,13.4
 Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,1999,(OP) Operating,1,0.9
-Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,2001,(OP) Operating,2,314.6
+Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,2001,(OP) Operating,3,471.9
 Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,2002,(OP) Operating,12,1239.8
 Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,2013,(OP) Operating,3,98.0
 Operating,MI,MISO,Natural Gas Fired Combined Cycle,NG,2017,(OP) Operating,3,149.4
@@ -4792,7 +4804,7 @@ Operating,MN,MISO,Solar Photovoltaic,SUN,2022,(OP) Operating,30,51.0
 Operating,MN,MISO,Solar Photovoltaic,SUN,2023,(OP) Operating,39,145.5
 Operating,MN,MISO,Solar Photovoltaic,SUN,2024,(OP) Operating,25,352.6
 Operating,MN,MISO,Solar Photovoltaic,SUN,2025,(OP) Operating,21,261.1
-Operating,MN,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,4,254.5
+Operating,MN,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,7,262.0
 Operating,MN,MISO,Wood/Wood Waste Biomass,BLQ,2001,(OP) Operating,1,27.6
 Operating,MN,MISO,Wood/Wood Waste Biomass,BLQ,2015,(OP) Operating,1,52.3
 Operating,MN,MISO,Wood/Wood Waste Biomass,WDS,1949,(OP) Operating,1,35.3
@@ -5376,7 +5388,7 @@ Operating,NC,DUK,Solar Photovoltaic,SUN,2022,(OP) Operating,11,173.6
 Operating,NC,DUK,Solar Photovoltaic,SUN,2023,(OP) Operating,4,64.9
 Operating,NC,DUK,Solar Photovoltaic,SUN,2024,(OP) Operating,6,97.4
 Operating,NC,DUK,Solar Photovoltaic,SUN,2025,(OP) Operating,4,97.5
-Operating,NC,DUK,Solar Photovoltaic,SUN,2026,(OP) Operating,4,153.9
+Operating,NC,DUK,Solar Photovoltaic,SUN,2026,(OP) Operating,5,188.4
 Operating,NC,DUK,Wood/Wood Waste Biomass,WDS,1985,(OP) Operating,1,7.5
 Operating,NC,DUK,Wood/Wood Waste Biomass,WDS,1993,(OP) Operating,1,0.9
 Operating,NC,PJM,Batteries,MWH,2017,(OP) Operating,1,1.0
@@ -5644,7 +5656,7 @@ Operating,NE,SWPP,Solar Photovoltaic,SUN,2019,(OP) Operating,2,6.5
 Operating,NE,SWPP,Solar Photovoltaic,SUN,2020,(OP) Operating,1,4.4
 Operating,NE,SWPP,Solar Photovoltaic,SUN,2021,(OP) Operating,4,4.4
 Operating,NE,SWPP,Solar Photovoltaic,SUN,2023,(OP) Operating,5,5.0
-Operating,NE,SWPP,Solar Photovoltaic,SUN,2024,(OP) Operating,2,90.9
+Operating,NE,SWPP,Solar Photovoltaic,SUN,2024,(OP) Operating,3,92.9
 Operating,NE,SWPP,Solar Photovoltaic,SUN,2025,(OP) Operating,1,2.0
 Operating,NE,WACM,Batteries,MWH,2022,(OP) Operating,1,2.1
 Operating,NE,WACM,Onshore Wind Turbine,WND,2018,(OP) Operating,1,30.0
@@ -5831,7 +5843,7 @@ Operating,NJ,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,28,62.9
 Operating,NJ,PJM,Solar Photovoltaic,SUN,2023,(OP) Operating,26,73.2
 Operating,NJ,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,7,18.0
 Operating,NJ,PJM,Solar Photovoltaic,SUN,2025,(OP) Operating,13,58.6
-Operating,NJ,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,17,68.5
+Operating,NJ,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,20,77.9
 Operating,NM,AZPS,Conventional Steam Coal,BIT,1969,(OP) Operating,1,818.1
 Operating,NM,AZPS,Conventional Steam Coal,BIT,1970,(OP) Operating,1,818.1
 Operating,NM,CISO,Onshore Wind Turbine,WND,2026,(OP) Operating,2,3650.2
@@ -6030,7 +6042,7 @@ Operating,NV,NEVP,Solar Photovoltaic,SUN,2021,(OP) Operating,4,453.9
 Operating,NV,NEVP,Solar Photovoltaic,SUN,2022,(OP) Operating,7,309.9
 Operating,NV,NEVP,Solar Photovoltaic,SUN,2023,(OP) Operating,10,652.0
 Operating,NV,NEVP,Solar Photovoltaic,SUN,2024,(OP) Operating,8,1174.1
-Operating,NV,NEVP,Solar Photovoltaic,SUN,2025,(OP) Operating,4,193.8
+Operating,NV,NEVP,Solar Photovoltaic,SUN,2025,(OP) Operating,5,194.8
 Operating,NV,NEVP,Solar Thermal with Energy Storage,SUN,2015,(OP) Operating,1,125.0
 Operating,NV,NEVP,Solar Thermal without Energy Storage,SUN,2007,(OP) Operating,1,75.7
 Operating,NV,WALC,Batteries,MWH,2021,(OP) Operating,1,90.0
@@ -6063,7 +6075,7 @@ Operating,NY,NYIS,Batteries,MWH,2023,(OA) Out of service but expected to return 
 Operating,NY,NYIS,Batteries,MWH,2023,(OP) Operating,5,32.5
 Operating,NY,NYIS,Batteries,MWH,2024,(OP) Operating,5,20.0
 Operating,NY,NYIS,Batteries,MWH,2025,(OP) Operating,8,33.7
-Operating,NY,NYIS,Batteries,MWH,2026,(OP) Operating,4,13.5
+Operating,NY,NYIS,Batteries,MWH,2026,(OP) Operating,5,16.0
 Operating,NY,NYIS,Conventional Hydroelectric,WAT,1902,(OP) Operating,1,0.4
 Operating,NY,NYIS,Conventional Hydroelectric,WAT,1903,(OS) Out of service and NOT expected to return to service in next calendar year,1,0.4
 Operating,NY,NYIS,Conventional Hydroelectric,WAT,1907,(OA) Out of service but expected to return to service in next calendar year,1,0.4
@@ -6406,12 +6418,12 @@ Operating,NY,NYIS,Solar Photovoltaic,SUN,2017,(OP) Operating,21,43.9
 Operating,NY,NYIS,Solar Photovoltaic,SUN,2018,(OP) Operating,57,139.5
 Operating,NY,NYIS,Solar Photovoltaic,SUN,2019,(OP) Operating,73,236.0
 Operating,NY,NYIS,Solar Photovoltaic,SUN,2020,(OP) Operating,66,194.6
-Operating,NY,NYIS,Solar Photovoltaic,SUN,2021,(OP) Operating,80,320.2
-Operating,NY,NYIS,Solar Photovoltaic,SUN,2022,(OP) Operating,59,276.3
-Operating,NY,NYIS,Solar Photovoltaic,SUN,2023,(OP) Operating,64,312.8
-Operating,NY,NYIS,Solar Photovoltaic,SUN,2024,(OP) Operating,134,926.7
-Operating,NY,NYIS,Solar Photovoltaic,SUN,2025,(OP) Operating,93,375.2
-Operating,NY,NYIS,Solar Photovoltaic,SUN,2026,(OP) Operating,20,90.8
+Operating,NY,NYIS,Solar Photovoltaic,SUN,2021,(OP) Operating,85,330.0
+Operating,NY,NYIS,Solar Photovoltaic,SUN,2022,(OP) Operating,62,290.2
+Operating,NY,NYIS,Solar Photovoltaic,SUN,2023,(OP) Operating,67,318.9
+Operating,NY,NYIS,Solar Photovoltaic,SUN,2024,(OP) Operating,136,936.2
+Operating,NY,NYIS,Solar Photovoltaic,SUN,2025,(OP) Operating,95,384.0
+Operating,NY,NYIS,Solar Photovoltaic,SUN,2026,(OP) Operating,24,379.2
 Operating,NY,NYIS,Wood/Wood Waste Biomass,WDL,1987,(OP) Operating,1,29.0
 Operating,OH,PJM,Batteries,MWH,2015,(OP) Operating,2,4.0
 Operating,OH,PJM,Batteries,MWH,2016,(OS) Out of service and NOT expected to return to service in next calendar year,1,7.0
@@ -6535,7 +6547,9 @@ Operating,OH,PJM,Petroleum Liquids,DFO,1971,(OS) Out of service and NOT expected
 Operating,OH,PJM,Petroleum Liquids,DFO,1971,(SB) Standby/Backup: available for service but not normally used,1,2.1
 Operating,OH,PJM,Petroleum Liquids,DFO,1972,(OP) Operating,2,47.0
 Operating,OH,PJM,Petroleum Liquids,DFO,1973,(OP) Operating,2,130.6
+Operating,OH,PJM,Petroleum Liquids,DFO,1973,(SB) Standby/Backup: available for service but not normally used,2,5.2
 Operating,OH,PJM,Petroleum Liquids,DFO,1983,(SB) Standby/Backup: available for service but not normally used,2,2.4
+Operating,OH,PJM,Petroleum Liquids,DFO,1987,(SB) Standby/Backup: available for service but not normally used,3,16.9
 Operating,OH,PJM,Petroleum Liquids,DFO,1989,(OP) Operating,1,16.3
 Operating,OH,PJM,Petroleum Liquids,DFO,1992,(SB) Standby/Backup: available for service but not normally used,1,14.0
 Operating,OH,PJM,Petroleum Liquids,DFO,1998,(SB) Standby/Backup: available for service but not normally used,2,2.8
@@ -6634,7 +6648,7 @@ Operating,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2008,(OP) Operating,4,
 Operating,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2009,(OP) Operating,3,135.0
 Operating,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2015,(OP) Operating,1,122.0
 Operating,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2017,(OP) Operating,7,462.0
-Operating,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,(OP) Operating,3,690.2
+Operating,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,(OP) Operating,5,1138.2
 Operating,OK,SWPP,Natural Gas Internal Combustion Engine,NG,1936,(OP) Operating,3,1.5
 Operating,OK,SWPP,Natural Gas Internal Combustion Engine,NG,1939,(OP) Operating,1,0.8
 Operating,OK,SWPP,Natural Gas Internal Combustion Engine,NG,1949,(OS) Out of service and NOT expected to return to service in next calendar year,1,1.0
@@ -6713,7 +6727,7 @@ Operating,OK,SWPP,Solar Photovoltaic,SUN,2022,(OP) Operating,1,5.0
 Operating,OK,SWPP,Solar Photovoltaic,SUN,2023,(OP) Operating,1,5.0
 Operating,OK,SWPP,Solar Photovoltaic,SUN,2024,(OP) Operating,1,120.0
 Operating,OK,SWPP,Solar Photovoltaic,SUN,2025,(OP) Operating,1,250.0
-Operating,OK,SWPP,Solar Photovoltaic,SUN,2026,(OP) Operating,8,911.4
+Operating,OK,SWPP,Solar Photovoltaic,SUN,2026,(OP) Operating,10,1311.4
 Operating,OK,SWPP,Wood/Wood Waste Biomass,BLQ,1971,(OP) Operating,1,68.0
 Operating,OR,AVRN,Natural Gas Fired Combined Cycle,NG,2001,(OP) Operating,3,501.5
 Operating,OR,AVRN,Natural Gas Fired Combustion Turbine,NG,2002,(OP) Operating,4,117.6
@@ -7055,7 +7069,7 @@ Operating,PA,PJM,Natural Gas Steam Turbine,NG,1984,(OP) Operating,1,2.6
 Operating,PA,PJM,Natural Gas Steam Turbine,NG,1988,(OP) Operating,1,23.2
 Operating,PA,PJM,Natural Gas Steam Turbine,NG,1997,(OP) Operating,1,57.6
 Operating,PA,PJM,Natural Gas Steam Turbine,NG,2017,(OP) Operating,2,5.1
-Operating,PA,PJM,Natural Gas Steam Turbine,NG,2021,(OP) Operating,1,2.8
+Operating,PA,PJM,Natural Gas Steam Turbine,NG,2021,(OP) Operating,2,5.6
 Operating,PA,PJM,Nuclear,NUC,1974,(OP) Operating,2,2876.4
 Operating,PA,PJM,Nuclear,NUC,1974,(OS) Out of service and NOT expected to return to service in next calendar year,1,980.8
 Operating,PA,PJM,Nuclear,NUC,1976,(OP) Operating,1,923.4
@@ -7097,7 +7111,9 @@ Operating,PA,PJM,Petroleum Liquids,DFO,1972,(OP) Operating,6,153.5
 Operating,PA,PJM,Petroleum Liquids,DFO,1972,(OS) Out of service and NOT expected to return to service in next calendar year,1,2.5
 Operating,PA,PJM,Petroleum Liquids,DFO,1973,(OP) Operating,2,131.6
 Operating,PA,PJM,Petroleum Liquids,DFO,1974,(OP) Operating,8,546.4
+Operating,PA,PJM,Petroleum Liquids,DFO,1976,(SB) Standby/Backup: available for service but not normally used,3,8.4
 Operating,PA,PJM,Petroleum Liquids,DFO,1984,(OP) Operating,1,4.4
+Operating,PA,PJM,Petroleum Liquids,DFO,1987,(SB) Standby/Backup: available for service but not normally used,2,8.4
 Operating,PA,PJM,Petroleum Liquids,DFO,1994,(OS) Out of service and NOT expected to return to service in next calendar year,1,1.2
 Operating,PA,PJM,Petroleum Liquids,DFO,1996,(SB) Standby/Backup: available for service but not normally used,2,3.0
 Operating,PA,PJM,Petroleum Liquids,DFO,1997,(OP) Operating,1,156.0
@@ -7123,9 +7139,9 @@ Operating,PA,PJM,Solar Photovoltaic,SUN,2020,(OP) Operating,5,68.0
 Operating,PA,PJM,Solar Photovoltaic,SUN,2021,(OP) Operating,3,7.4
 Operating,PA,PJM,Solar Photovoltaic,SUN,2022,(OP) Operating,1,20.0
 Operating,PA,PJM,Solar Photovoltaic,SUN,2023,(OP) Operating,11,515.6
-Operating,PA,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,14,185.5
+Operating,PA,PJM,Solar Photovoltaic,SUN,2024,(OP) Operating,16,188.5
 Operating,PA,PJM,Solar Photovoltaic,SUN,2025,(OP) Operating,11,254.4
-Operating,PA,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,10,120.3
+Operating,PA,PJM,Solar Photovoltaic,SUN,2026,(OP) Operating,13,127.3
 Operating,PA,PJM,Wood/Wood Waste Biomass,BLQ,1993,(OP) Operating,1,54.0
 Operating,PA,PJM,Wood/Wood Waste Biomass,BLQ,1994,(OP) Operating,1,39.1
 Operating,RI,ISNE,Batteries,MWH,2022,(OP) Operating,1,3.0
@@ -7162,7 +7178,7 @@ Operating,RI,ISNE,Solar Photovoltaic,SUN,2018,(OP) Operating,8,22.4
 Operating,RI,ISNE,Solar Photovoltaic,SUN,2019,(OP) Operating,8,76.1
 Operating,RI,ISNE,Solar Photovoltaic,SUN,2020,(OP) Operating,19,57.1
 Operating,RI,ISNE,Solar Photovoltaic,SUN,2021,(OP) Operating,9,58.3
-Operating,RI,ISNE,Solar Photovoltaic,SUN,2022,(OP) Operating,9,61.0
+Operating,RI,ISNE,Solar Photovoltaic,SUN,2022,(OP) Operating,10,63.9
 Operating,RI,ISNE,Solar Photovoltaic,SUN,2023,(OP) Operating,10,105.3
 Operating,RI,ISNE,Solar Photovoltaic,SUN,2024,(OP) Operating,7,33.2
 Operating,RI,ISNE,Solar Photovoltaic,SUN,2025,(OP) Operating,4,17.8
@@ -7248,7 +7264,7 @@ Operating,SC,DUK,Solar Photovoltaic,SUN,2022,(OP) Operating,3,24.0
 Operating,SC,DUK,Solar Photovoltaic,SUN,2023,(OP) Operating,2,10.9
 Operating,SC,DUK,Solar Photovoltaic,SUN,2024,(OP) Operating,2,12.0
 Operating,SC,DUK,Solar Photovoltaic,SUN,2025,(OP) Operating,3,275.0
-Operating,SC,DUK,Solar Photovoltaic,SUN,2026,(OP) Operating,1,40.8
+Operating,SC,DUK,Solar Photovoltaic,SUN,2026,(OP) Operating,2,90.8
 Operating,SC,SC,Conventional Hydroelectric,WAT,1942,(OP) Operating,5,145.2
 Operating,SC,SC,Conventional Hydroelectric,WAT,1950,(OP) Operating,1,2.0
 Operating,SC,SC,Conventional Hydroelectric,WAT,1985,(OP) Operating,3,84.0
@@ -7540,7 +7556,7 @@ Operating,TX,ERCO,Batteries,MWH,2023,(OA) Out of service but expected to return 
 Operating,TX,ERCO,Batteries,MWH,2023,(OP) Operating,33,1943.5
 Operating,TX,ERCO,Batteries,MWH,2024,(OP) Operating,56,4120.3
 Operating,TX,ERCO,Batteries,MWH,2025,(OP) Operating,55,5615.5
-Operating,TX,ERCO,Batteries,MWH,2026,(OP) Operating,66,5695.6
+Operating,TX,ERCO,Batteries,MWH,2026,(OP) Operating,67,5746.0
 Operating,TX,ERCO,Conventional Hydroelectric,WAT,1927,(OP) Operating,2,3.6
 Operating,TX,ERCO,Conventional Hydroelectric,WAT,1927,(OS) Out of service and NOT expected to return to service in next calendar year,4,5.2
 Operating,TX,ERCO,Conventional Hydroelectric,WAT,1931,(OS) Out of service and NOT expected to return to service in next calendar year,2,4.8
@@ -7680,7 +7696,7 @@ Operating,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2023,(OP) Operating,
 Operating,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2024,(OP) Operating,38,15.2
 Operating,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2024,(SB) Standby/Backup: available for service but not normally used,1,30.0
 Operating,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2025,(OP) Operating,29,187.6
-Operating,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2026,(OP) Operating,18,208.0
+Operating,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2026,(OP) Operating,21,217.9
 Operating,TX,ERCO,Natural Gas Steam Turbine,NG,1956,(OP) Operating,1,135.7
 Operating,TX,ERCO,Natural Gas Steam Turbine,NG,1958,(OP) Operating,4,688.4
 Operating,TX,ERCO,Natural Gas Steam Turbine,NG,1960,(OP) Operating,1,247.7
@@ -7774,7 +7790,7 @@ Operating,TX,ERCO,Solar Photovoltaic,SUN,2022,(OP) Operating,17,2525.1
 Operating,TX,ERCO,Solar Photovoltaic,SUN,2023,(OP) Operating,20,3552.8
 Operating,TX,ERCO,Solar Photovoltaic,SUN,2024,(OP) Operating,33,7286.9
 Operating,TX,ERCO,Solar Photovoltaic,SUN,2025,(OP) Operating,47,7817.5
-Operating,TX,ERCO,Solar Photovoltaic,SUN,2026,(OP) Operating,27,3862.4
+Operating,TX,ERCO,Solar Photovoltaic,SUN,2026,(OP) Operating,30,4433.2
 Operating,TX,ERCO,Wood/Wood Waste Biomass,WDS,2012,(OP) Operating,1,114.0
 Operating,TX,MISO,Conventional Hydroelectric,WAT,1965,(OP) Operating,2,52.0
 Operating,TX,MISO,Conventional Hydroelectric,WAT,1969,(OP) Operating,2,81.0
@@ -7983,7 +7999,7 @@ Operating,UT,WAUW,Solar Photovoltaic,SUN,2024,(OP) Operating,1,80.0
 Operating,VA,LGEE,Solar Photovoltaic,SUN,2023,(OP) Operating,1,3.0
 Operating,VA,PJM,Batteries,MWH,2022,(OP) Operating,3,60.6
 Operating,VA,PJM,Batteries,MWH,2023,(OP) Operating,1,20.0
-Operating,VA,PJM,Batteries,MWH,2026,(OP) Operating,1,150.0
+Operating,VA,PJM,Batteries,MWH,2026,(OP) Operating,7,197.0
 Operating,VA,PJM,Conventional Hydroelectric,WAT,1903,(OP) Operating,4,10.0
 Operating,VA,PJM,Conventional Hydroelectric,WAT,1903,(OS) Out of service and NOT expected to return to service in next calendar year,1,2.5
 Operating,VA,PJM,Conventional Hydroelectric,WAT,1912,(OP) Operating,7,30.0
@@ -8236,7 +8252,7 @@ Operating,WA,AVA,Petroleum Liquids,DFO,2009,(SB) Standby/Backup: available for s
 Operating,WA,AVA,Solar Photovoltaic,SUN,2018,(OP) Operating,1,19.2
 Operating,WA,AVA,Wood/Wood Waste Biomass,WDS,1983,(OP) Operating,1,50.7
 Operating,WA,AVRN,Onshore Wind Turbine,WND,2006,(OP) Operating,1,199.0
-Operating,WA,AVRN,Onshore Wind Turbine,WND,2011,(OP) Operating,2,201.2
+Operating,WA,AVRN,Onshore Wind Turbine,WND,2011,(OP) Operating,2,186.4
 Operating,WA,AVRN,Solar Photovoltaic,SUN,2022,(OP) Operating,1,150.0
 Operating,WA,BPAT,Batteries,MWH,2020,(OP) Operating,1,1.0
 Operating,WA,BPAT,Batteries,MWH,2021,(OP) Operating,1,1.0
@@ -8651,7 +8667,7 @@ Operating,WI,MISO,Solar Photovoltaic,SUN,2022,(OP) Operating,8,270.6
 Operating,WI,MISO,Solar Photovoltaic,SUN,2023,(OP) Operating,20,864.4
 Operating,WI,MISO,Solar Photovoltaic,SUN,2024,(OP) Operating,19,452.8
 Operating,WI,MISO,Solar Photovoltaic,SUN,2025,(OP) Operating,23,428.6
-Operating,WI,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,4,15.9
+Operating,WI,MISO,Solar Photovoltaic,SUN,2026,(OP) Operating,6,22.2
 Operating,WI,MISO,Wood/Wood Waste Biomass,BLQ,1951,(OP) Operating,1,5.0
 Operating,WI,MISO,Wood/Wood Waste Biomass,BLQ,1976,(OP) Operating,1,15.0
 Operating,WI,MISO,Wood/Wood Waste Biomass,BLQ,1991,(OP) Operating,1,13.1
@@ -8793,9 +8809,9 @@ Planned,AK,Unknown,Conventional Hydroelectric,WAT,2027,"(P) Planned for installa
 Planned,AK,Unknown,Conventional Hydroelectric,WAT,2028,(L) Regulatory approvals pending. Not under construction,3,19.8
 Planned,AL,SOCO,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,200.0
 Planned,AL,SOCO,Natural Gas Fired Combustion Turbine,NG,2029,(L) Regulatory approvals pending. Not under construction,1,438.0
-Planned,AL,SOCO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,80.0
-Planned,AL,SOCO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,4,172.8
+Planned,AL,SOCO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,92.8
 Planned,AL,SOCO,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,1,200.0
+Planned,AL,SOCO,Solar Photovoltaic,SUN,2029,(T) Regulatory approvals received. Not under construction,1,80.0
 Planned,AL,TVA,Batteries,MWH,2029,(T) Regulatory approvals received. Not under construction,1,200.0
 Planned,AL,TVA,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,200.0
 Planned,AL,TVA,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,193.0
@@ -8808,7 +8824,6 @@ Planned,AR,MISO,Batteries,MWH,2030,"(U) Under construction, less than or equal t
 Planned,AR,MISO,Conventional Hydroelectric,WAT,2031,(L) Regulatory approvals pending. Not under construction,3,25.8
 Planned,AR,MISO,Natural Gas Fired Combined Cycle,NG,2029,(L) Regulatory approvals pending. Not under construction,2,820.0
 Planned,AR,MISO,Natural Gas Fired Combustion Turbine,NG,2028,(L) Regulatory approvals pending. Not under construction,1,467.3
-Planned,AR,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,4.9
 Planned,AR,MISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,75.0
 Planned,AR,MISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,14.4
 Planned,AR,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",4,1140.0
@@ -8816,31 +8831,26 @@ Planned,AR,MISO,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than o
 Planned,AR,MISO,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",3,900.0
 Planned,AR,MISO,Solar Photovoltaic,SUN,2029,"(U) Under construction, less than or equal to 50 percent complete",1,500.0
 Planned,AR,MISO,Solar Photovoltaic,SUN,2030,"(U) Under construction, less than or equal to 50 percent complete",1,500.0
-Planned,AR,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,"(TS) Construction complete, but not yet in commercial operation",1,69.3
-Planned,AZ,AZPS,Batteries,MWH,2026,(OT) Other,1,100.0
-Planned,AZ,AZPS,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",1,150.0
+Planned,AR,SWPP,Natural Gas Fired Combustion Turbine,NG,2027,"(TS) Construction complete, but not yet in commercial operation",1,69.3
 Planned,AZ,AZPS,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,550.0
-Planned,AZ,AZPS,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,275.0
+Planned,AZ,AZPS,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,100.0
 Planned,AZ,AZPS,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,400.0
+Planned,AZ,AZPS,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",1,150.0
 Planned,AZ,AZPS,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",3,906.0
-Planned,AZ,AZPS,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",3,600.0
+Planned,AZ,AZPS,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",4,875.0
 Planned,AZ,AZPS,Batteries,MWH,2028,(L) Regulatory approvals pending. Not under construction,2,550.0
 Planned,AZ,AZPS,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,694.0
 Planned,AZ,AZPS,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",1,225.0
 Planned,AZ,AZPS,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,300.0
 Planned,AZ,AZPS,Natural Gas Fired Combined Cycle,NG,2030,"(P) Planned for installation, but regulatory approvals not initiated",4,1250.0
-Planned,AZ,AZPS,Solar Photovoltaic,SUN,2026,(OT) Other,1,100.0
-Planned,AZ,AZPS,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,168.0
-Planned,AZ,AZPS,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,275.0
+Planned,AZ,AZPS,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",2,268.0
 Planned,AZ,AZPS,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,400.0
 Planned,AZ,AZPS,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",2,681.0
-Planned,AZ,AZPS,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,500.0
+Planned,AZ,AZPS,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,775.0
 Planned,AZ,AZPS,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,2,550.0
 Planned,AZ,AZPS,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,794.0
 Planned,AZ,AZPS,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,1,300.0
-Planned,AZ,CISO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,210.0
 Planned,AZ,CISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",2,322.4
-Planned,AZ,CISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,100.0
 Planned,AZ,CISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,425.0
 Planned,AZ,CISO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,350.0
 Planned,AZ,DOPD,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,150.0
@@ -8858,32 +8868,33 @@ Planned,AZ,WALC,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than o
 Planned,AZ,WALC,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,87.8
 Planned,AZ,WALC,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,400.0
 Planned,AZ,WALC,Solar Thermal without Energy Storage,SUN,2030,"(P) Planned for installation, but regulatory approvals not initiated",1,200.0
-Planned,CA,BANC,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,172.0
-Planned,CA,BANC,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,1,160.0
+Planned,CA,BANC,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,172.0
 Planned,CA,BANC,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,50.0
+Planned,CA,BANC,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",1,160.0
 Planned,CA,BANC,Batteries,MWH,2029,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
-Planned,CA,BANC,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,344.0
+Planned,CA,BANC,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,344.0
 Planned,CA,BANC,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,50.0
 Planned,CA,BANC,Solar Photovoltaic,SUN,2029,"(U) Under construction, less than or equal to 50 percent complete",1,200.0
-Planned,CA,CISO,Batteries,MWH,2026,(L) Regulatory approvals pending. Not under construction,1,70.0
-Planned,CA,CISO,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",10,521.3
+Planned,CA,CISO,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",7,561.7
 Planned,CA,CISO,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",3,152.0
-Planned,CA,CISO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",9,952.1
-Planned,CA,CISO,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,5,889.5
+Planned,CA,CISO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",6,740.9
+Planned,CA,CISO,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,4,884.5
 Planned,CA,CISO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,9.5
-Planned,CA,CISO,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,5,218.1
-Planned,CA,CISO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",6,838.5
-Planned,CA,CISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",6,519.7
-Planned,CA,CISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",14,1416.7
+Planned,CA,CISO,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,5,183.1
+Planned,CA,CISO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",10,1123.5
+Planned,CA,CISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",5,517.3
+Planned,CA,CISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",16,1365.3
 Planned,CA,CISO,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",6,902.3
-Planned,CA,CISO,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,7,1746.1
-Planned,CA,CISO,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",1,400.0
+Planned,CA,CISO,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,8,1786.1
+Planned,CA,CISO,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",2,538.5
+Planned,CA,CISO,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,70.0
 Planned,CA,CISO,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,355.0
+Planned,CA,CISO,Batteries,MWH,2030,(L) Regulatory approvals pending. Not under construction,1,216.0
 Planned,CA,CISO,Batteries,MWH,2030,"(P) Planned for installation, but regulatory approvals not initiated",2,550.0
 Planned,CA,CISO,Batteries,MWH,2031,"(P) Planned for installation, but regulatory approvals not initiated",1,213.6
 Planned,CA,CISO,Conventional Hydroelectric,WAT,2027,"(U) Under construction, less than or equal to 50 percent complete",1,4.3
 Planned,CA,CISO,Conventional Hydroelectric,WAT,2028,(T) Regulatory approvals received. Not under construction,1,3.8
-Planned,CA,CISO,Hydroelectric Pumped Storage,WAT,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,600.0
+Planned,CA,CISO,Hydroelectric Pumped Storage,WAT,2028,"(P) Planned for installation, but regulatory approvals not initiated",3,600.0
 Planned,CA,CISO,Landfill Gas,LFG,2027,(L) Regulatory approvals pending. Not under construction,1,3.0
 Planned,CA,CISO,Landfill Gas,LFG,2027,"(P) Planned for installation, but regulatory approvals not initiated",4,6.4
 Planned,CA,CISO,Natural Gas Fired Combustion Turbine,NG,2030,"(P) Planned for installation, but regulatory approvals not initiated",3,0.9
@@ -8891,19 +8902,21 @@ Planned,CA,CISO,Onshore Wind Turbine,WND,2026,"(V) Under construction, more than
 Planned,CA,CISO,Onshore Wind Turbine,WND,2027,(L) Regulatory approvals pending. Not under construction,4,131.5
 Planned,CA,CISO,Other,MWH,2030,"(P) Planned for installation, but regulatory approvals not initiated",4,500.0
 Planned,CA,CISO,Other Waste Biomass,AB,2027,"(U) Under construction, less than or equal to 50 percent complete",1,5.0
-Planned,CA,CISO,Other Waste Biomass,OBG,2026,"(TS) Construction complete, but not yet in commercial operation",2,2.6
-Planned,CA,CISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",13,600.0
+Planned,CA,CISO,Other Waste Biomass,OBG,2027,"(TS) Construction complete, but not yet in commercial operation",2,2.6
+Planned,CA,CISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",13,727.2
 Planned,CA,CISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",2,4.5
-Planned,CA,CISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",15,858.3
+Planned,CA,CISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",6,513.7
 Planned,CA,CISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,3,924.5
 Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,5.6
-Planned,CA,CISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,302.7
-Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,440.0
-Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",8,333.2
-Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",16,772.7
+Planned,CA,CISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,2,262.7
+Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",3,443.0
+Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",7,330.6
+Planned,CA,CISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",24,784.5
 Planned,CA,CISO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",4,875.0
-Planned,CA,CISO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,5,1495.8
+Planned,CA,CISO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,6,1539.8
+Planned,CA,CISO,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",1,300.0
 Planned,CA,CISO,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,55.0
+Planned,CA,CISO,Solar Photovoltaic,SUN,2030,(L) Regulatory approvals pending. Not under construction,1,216.0
 Planned,CA,CISO,Solar Photovoltaic,SUN,2030,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,CA,IID,All Other,OTH,2029,(T) Regulatory approvals received. Not under construction,1,50.0
 Planned,CA,IID,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
@@ -8911,28 +8924,30 @@ Planned,CA,IID,Natural Gas Internal Combustion Engine,NG,2029,"(P) Planned for i
 Planned,CA,IID,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
 Planned,CA,LDWP,Hydroelectric Pumped Storage,WAT,2028,"(P) Planned for installation, but regulatory approvals not initiated",4,1000.0
 Planned,CA,LDWP,Landfill Gas,LFG,2027,"(V) Under construction, more than 50 percent complete",4,12.0
-Planned,CA,LDWP,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,1.9
 Planned,CA,LDWP,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,1.6
+Planned,CA,LDWP,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,1.9
 Planned,CA,LDWP,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,1.2
 Planned,CA,WALC,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,100.0
 Planned,CA,WALC,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,100.0
 Planned,CO,PSCO,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",1,199.0
-Planned,CO,PSCO,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,250.0
-Planned,CO,PSCO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,50.0
 Planned,CO,PSCO,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,2,150.0
+Planned,CO,PSCO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",1,250.0
 Planned,CO,PSCO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",2,450.0
+Planned,CO,PSCO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,200.0
 Planned,CO,PSCO,Batteries,MWH,2028,(L) Regulatory approvals pending. Not under construction,2,199.9
 Planned,CO,PSCO,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,100.0
 Planned,CO,PSCO,Natural Gas Fired Combustion Turbine,NG,2027,"(U) Under construction, less than or equal to 50 percent complete",2,478.0
 Planned,CO,PSCO,Natural Gas Fired Combustion Turbine,NG,2028,"(P) Planned for installation, but regulatory approvals not initiated",5,223.0
+Planned,CO,PSCO,Onshore Wind Turbine,WND,2027,(T) Regulatory approvals received. Not under construction,1,500.0
 Planned,CO,PSCO,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",2,1041.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",2,11.2
-Planned,CO,PSCO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",6,14.8
+Planned,CO,PSCO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",5,13.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,300.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",4,407.0
-Planned,CO,PSCO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,12.6
+Planned,CO,PSCO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,5.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,199.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,400.0
+Planned,CO,PSCO,Solar Photovoltaic,SUN,2028,"(V) Under construction, more than 50 percent complete",3,12.6
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,2,300.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2029,(T) Regulatory approvals received. Not under construction,1,230.0
 Planned,CO,PSCO,Solar Photovoltaic,SUN,2030,"(P) Planned for installation, but regulatory approvals not initiated",1,300.0
@@ -8945,7 +8960,7 @@ Planned,CO,WACM,Natural Gas Fired Combustion Turbine,NG,2028,"(P) Planned for in
 Planned,CO,WACM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,140.0
 Planned,CO,WACM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,1,200.0
 Planned,CO,WACM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",5,213.2
-Planned,CO,WACM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,5.0
+Planned,CO,WACM,Solar Photovoltaic,SUN,2028,"(V) Under construction, more than 50 percent complete",1,5.0
 Planned,CT,ISNE,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,275.0
 Planned,CT,ISNE,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,20.0
 Planned,CT,ISNE,Batteries,MWH,2031,"(P) Planned for installation, but regulatory approvals not initiated",1,45.0
@@ -8954,58 +8969,61 @@ Planned,CT,ISNE,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. No
 Planned,CT,ISNE,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,4.0
 Planned,CT,ISNE,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",4,81.0
 Planned,CT,ISNE,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,200.0
-Planned,DC,PJM,Natural Gas Fired Combustion Turbine,NG,2026,"(V) Under construction, more than 50 percent complete",1,5.7
+Planned,DC,PJM,Natural Gas Fired Combustion Turbine,NG,2027,"(V) Under construction, more than 50 percent complete",1,5.7
 Planned,DE,PJM,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,12.5
 Planned,DE,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,4.0
 Planned,DE,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,4.0
-Planned,DE,PJM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,2,6.5
+Planned,DE,PJM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,2.5
 Planned,DE,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,50.0
-Planned,DE,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,9.0
-Planned,DE,PJM,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,114.0
+Planned,DE,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,5.0
+Planned,DE,PJM,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,2,118.0
 Planned,FL,FPC,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
 Planned,FL,FPC,Municipal Solid Waste,MSW,2027,"(U) Under construction, less than or equal to 50 percent complete",1,17.0
-Planned,FL,FPC,Natural Gas Fired Combined Cycle,NG,2026,"(TS) Construction complete, but not yet in commercial operation",1,612.0
+Planned,FL,FPC,Natural Gas Fired Combined Cycle,NG,2027,"(TS) Construction complete, but not yet in commercial operation",1,612.0
 Planned,FL,FPC,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,74.9
 Planned,FL,FPC,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,149.8
-Planned,FL,FPL,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",16,1192.0
+Planned,FL,FPL,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",15,1117.5
+Planned,FL,FPL,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",1,74.5
 Planned,FL,FPL,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,1,75.0
-Planned,FL,JEA,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,50.0
-Planned,FL,JEA,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",2,124.5
+Planned,FL,JEA,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,50.0
 Planned,FL,TEC,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,20.0
 Planned,FL,TEC,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,1,75.0
 Planned,FL,TEC,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",3,166.5
-Planned,GA,SOCO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,76.0
+Planned,GA,SEPA,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,420.0
+Planned,GA,SEPA,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,185.0
+Planned,GA,SOCO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,226.0
 Planned,GA,SOCO,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,400.0
 Planned,GA,SOCO,Natural Gas Fired Combined Cycle,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,804.0
 Planned,GA,SOCO,Natural Gas Fired Combustion Turbine,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,965.6
 Planned,GA,SOCO,Natural Gas Fired Combustion Turbine,NG,2027,"(V) Under construction, more than 50 percent complete",4,488.8
 Planned,GA,SOCO,Natural Gas Fired Combustion Turbine,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,262.0
-Planned,GA,SOCO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",3,255.0
+Planned,GA,SOCO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,80.0
+Planned,GA,SOCO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,175.0
 Planned,GA,SOCO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,2,130.0
 Planned,GA,SOCO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,400.0
 Planned,GA,SOCO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,2,215.0
 Planned,GA,SOCO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,150.0
 Planned,GA,SOCO,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,3,2250.0
 Planned,GA,SOCO,Solar Photovoltaic,SUN,2030,"(P) Planned for installation, but regulatory approvals not initiated",1,261.0
+Planned,GA,SOCO,Wood/Wood Waste Biomass,WDS,2028,"(U) Under construction, less than or equal to 50 percent complete",1,70.0
 Planned,GA,TVA,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,2,157.0
 Planned,HI,HECO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",2,37.0
 Planned,HI,HECO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,6.0
 Planned,HI,HECO,Batteries,MWH,2030,(L) Regulatory approvals pending. Not under construction,1,86.0
 Planned,HI,HECO,Other Waste Biomass,OBL,2029,"(P) Planned for installation, but regulatory approvals not initiated",11,103.4
 Planned,HI,HECO,Other Waste Biomass,OBS,2027,"(V) Under construction, more than 50 percent complete",1,36.0
-Planned,HI,HECO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,37.0
+Planned,HI,HECO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",3,39.0
 Planned,HI,HECO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,6.4
 Planned,HI,HECO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,1.7
 Planned,HI,HECO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,40.0
 Planned,HI,HECO,Solar Photovoltaic,SUN,2030,(L) Regulatory approvals pending. Not under construction,1,86.0
 Planned,HI,Unknown,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,24.0
 Planned,HI,Unknown,Batteries,MWH,2030,"(P) Planned for installation, but regulatory approvals not initiated",1,7.5
-Planned,IA,MISO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",3,125.0
+Planned,IA,MISO,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",3,125.0
 Planned,IA,MISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,150.0
 Planned,IA,MISO,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,2,270.0
-Planned,IA,MISO,Natural Gas Fired Combustion Turbine,NG,2027,(T) Regulatory approvals received. Not under construction,1,35.0
-Planned,IA,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,50.0
-Planned,IA,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,2.5
+Planned,IA,MISO,Natural Gas Fired Combustion Turbine,NG,2028,(T) Regulatory approvals received. Not under construction,1,35.0
+Planned,IA,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,50.0
 Planned,IA,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
 Planned,IA,MISO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,2,450.0
 Planned,IA,MISO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,24.0
@@ -9017,38 +9035,44 @@ Planned,ID,PACE,Onshore Wind Turbine,WND,2027,(T) Regulatory approvals received.
 Planned,ID,PACE,Onshore Wind Turbine,WND,2028,(T) Regulatory approvals received. Not under construction,1,206.0
 Planned,IL,MISO,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,1,5.0
 Planned,IL,MISO,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
+Planned,IL,MISO,Batteries,MWH,2028,"(V) Under construction, more than 50 percent complete",1,135.0
 Planned,IL,MISO,Conventional Hydroelectric,WAT,2027,"(U) Under construction, less than or equal to 50 percent complete",4,10.4
 Planned,IL,MISO,Natural Gas Fired Combined Cycle,NG,2030,"(P) Planned for installation, but regulatory approvals not initiated",2,1276.8
+Planned,IL,MISO,Onshore Wind Turbine,WND,2026,"(V) Under construction, more than 50 percent complete",1,200.0
 Planned,IL,MISO,Onshore Wind Turbine,WND,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,202.5
 Planned,IL,MISO,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",1,300.0
 Planned,IL,MISO,Onshore Wind Turbine,WND,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,178.0
 Planned,IL,MISO,Petroleum Liquids,DFO,2027,"(U) Under construction, less than or equal to 50 percent complete",1,2.5
-Planned,IL,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",11,224.5
-Planned,IL,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",4,20.0
-Planned,IL,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",22,271.8
+Planned,IL,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",13,330.0
+Planned,IL,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",8,37.8
+Planned,IL,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",16,152.4
 Planned,IL,MISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,3,13.0
 Planned,IL,MISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,390.0
 Planned,IL,MISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,11.0
-Planned,IL,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",13,132.7
-Planned,IL,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",10,64.6
+Planned,IL,MISO,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,2.5
+Planned,IL,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",14,137.7
+Planned,IL,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",12,218.5
 Planned,IL,MISO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,2,8.5
 Planned,IL,MISO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,IL,PJM,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,1,5.0
 Planned,IL,PJM,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,0.5
 Planned,IL,PJM,Conventional Hydroelectric,WAT,2030,(L) Regulatory approvals pending. Not under construction,10,10.0
 Planned,IL,PJM,Natural Gas Internal Combustion Engine,NG,2027,"(V) Under construction, more than 50 percent complete",2,8.2
-Planned,IL,PJM,Onshore Wind Turbine,WND,2026,"(TS) Construction complete, but not yet in commercial operation",2,573.0
+Planned,IL,PJM,Onshore Wind Turbine,WND,2026,"(TS) Construction complete, but not yet in commercial operation",1,423.0
 Planned,IL,PJM,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",1,472.5
 Planned,IL,PJM,Onshore Wind Turbine,WND,2028,(T) Regulatory approvals received. Not under construction,1,616.5
-Planned,IL,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",11,38.7
-Planned,IL,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",6,23.9
-Planned,IL,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",7,22.5
-Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,126.5
-Planned,IL,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,6,21.6
-Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",11,18.1
-Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",9,29.5
+Planned,IL,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",6,137.4
+Planned,IL,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",3,12.0
+Planned,IL,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",7,21.3
+Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,125.0
+Planned,IL,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,12.1
+Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",2,3.2
+Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",13,38.4
+Planned,IL,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",9,24.0
 Planned,IL,PJM,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,95.0
-Planned,IL,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,2,305.0
+Planned,IL,PJM,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,1.5
+Planned,IL,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,5,314.5
+Planned,IL,PJM,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",1,1.9
 Planned,IL,PJM,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,1350.0
 Planned,IN,MISO,Natural Gas Fired Combined Cycle,NG,2027,(T) Regulatory approvals received. Not under construction,1,16.3
 Planned,IN,MISO,Natural Gas Fired Combustion Turbine,NG,2027,(T) Regulatory approvals received. Not under construction,4,448.3
@@ -9056,6 +9080,7 @@ Planned,IN,MISO,Onshore Wind Turbine,WND,2027,(T) Regulatory approvals received.
 Planned,IN,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,100.0
 Planned,IN,MISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,435.0
 Planned,IN,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
+Planned,IN,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,150.0
 Planned,IN,MISO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,100.0
 Planned,IN,MISO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,2,200.0
 Planned,IN,MISO,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,1,200.0
@@ -9063,12 +9088,14 @@ Planned,IN,MISO,Solar Photovoltaic,SUN,2029,"(U) Under construction, less than o
 Planned,IN,PJM,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,20.0
 Planned,IN,PJM,Natural Gas Fired Combustion Turbine,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,964.0
 Planned,IN,PJM,Onshore Wind Turbine,WND,2026,"(V) Under construction, more than 50 percent complete",1,200.0
-Planned,IN,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",2,600.0
-Planned,IN,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,450.0
+Planned,IN,PJM,Onshore Wind Turbine,WND,2027,"(V) Under construction, more than 50 percent complete",2,300.0
+Planned,IN,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,300.0
 Planned,IN,PJM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,545.0
 Planned,IN,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,180.0
+Planned,IN,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,150.0
 Planned,IN,PJM,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,219.0
 Planned,IN,PJM,Solar Photovoltaic,SUN,2029,(T) Regulatory approvals received. Not under construction,1,224.0
+Planned,KS,SWPP,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,1,165.5
 Planned,KS,SWPP,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,1,75.0
 Planned,KS,SWPP,Natural Gas Fired Combined Cycle,NG,2029,(T) Regulatory approvals received. Not under construction,1,765.0
 Planned,KS,SWPP,Natural Gas Fired Combined Cycle,NG,2030,(T) Regulatory approvals received. Not under construction,1,765.0
@@ -9076,15 +9103,13 @@ Planned,KS,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,"(TS) Construction 
 Planned,KS,SWPP,Onshore Wind Turbine,WND,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,201.6
 Planned,KS,SWPP,Onshore Wind Turbine,WND,2027,"(V) Under construction, more than 50 percent complete",1,252.0
 Planned,KS,SWPP,Petroleum Liquids,DFO,2026,"(U) Under construction, less than or equal to 50 percent complete",4,8.0
-Planned,KS,SWPP,Petroleum Liquids,DFO,2026,"(V) Under construction, more than 50 percent complete",3,6.6
-Planned,KS,SWPP,Petroleum Liquids,DFO,2027,"(V) Under construction, more than 50 percent complete",1,3.0
+Planned,KS,SWPP,Petroleum Liquids,DFO,2027,"(V) Under construction, more than 50 percent complete",4,9.6
 Planned,KS,SWPP,Petroleum Liquids,DFO,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,3.0
 Planned,KS,SWPP,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,65.0
 Planned,KY,LGEE,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,125.0
 Planned,KY,LGEE,Natural Gas Fired Combined Cycle,NG,2027,"(V) Under construction, more than 50 percent complete",1,740.0
 Planned,KY,LGEE,Natural Gas Internal Combustion Engine,NG,2027,"(V) Under construction, more than 50 percent complete",4,75.2
-Planned,KY,LGEE,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,120.0
-Planned,KY,LGEE,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,120.0
+Planned,KY,LGEE,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",2,240.0
 Planned,KY,LGEE,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,120.0
 Planned,KY,LGEE,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,2,400.0
 Planned,KY,MISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,100.0
@@ -9093,42 +9118,42 @@ Planned,KY,MISO,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. No
 Planned,KY,PJM,Conventional Hydroelectric,WAT,2026,"(TS) Construction complete, but not yet in commercial operation",6,2.8
 Planned,KY,PJM,Conventional Hydroelectric,WAT,2027,(T) Regulatory approvals received. Not under construction,6,2.8
 Planned,KY,PJM,Conventional Hydroelectric,WAT,2029,(T) Regulatory approvals received. Not under construction,6,2.8
+Planned,KY,PJM,Natural Gas Fired Combined Cycle,NG,2031,"(P) Planned for installation, but regulatory approvals not initiated",3,792.0
 Planned,KY,PJM,Natural Gas Internal Combustion Engine,NG,2028,"(P) Planned for installation, but regulatory approvals not initiated",12,217.2
-Planned,KY,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,70.0
 Planned,KY,PJM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,80.0
 Planned,KY,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,1,96.0
 Planned,KY,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,40.0
 Planned,KY,PJM,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",2,288.5
 Planned,KY,PJM,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,1,410.0
 Planned,KY,TVA,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,79.7
-Planned,LA,MISO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,7.7
+Planned,LA,MISO,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,1,7.7
 Planned,LA,MISO,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,200.0
 Planned,LA,MISO,Conventional Hydroelectric,WAT,2028,"(P) Planned for installation, but regulatory approvals not initiated",6,48.6
 Planned,LA,MISO,Natural Gas Fired Combined Cycle,NG,2028,(L) Regulatory approvals pending. Not under construction,4,1560.6
 Planned,LA,MISO,Natural Gas Fired Combined Cycle,NG,2029,(T) Regulatory approvals received. Not under construction,2,820.0
 Planned,LA,MISO,Natural Gas Fired Combined Cycle,NG,2030,"(P) Planned for installation, but regulatory approvals not initiated",12,4760.6
 Planned,LA,MISO,Natural Gas Fired Combined Cycle,NG,2031,"(P) Planned for installation, but regulatory approvals not initiated",6,2340.9
-Planned,LA,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",2,9.6
-Planned,LA,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,240.0
+Planned,LA,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,240.0
+Planned,LA,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,9.6
 Planned,LA,MISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,150.0
-Planned,LA,MISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,80.0
 Planned,LA,MISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,1,4.3
-Planned,LA,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,300.0
-Planned,LA,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,426.8
+Planned,LA,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",4,806.8
 Planned,LA,MISO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,400.0
-Planned,MA,ISNE,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",6,24.1
-Planned,MA,ISNE,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",3,8.0
-Planned,MA,ISNE,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,3,255.0
-Planned,MA,ISNE,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",6,220.7
+Planned,MA,ISNE,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",2,7.8
+Planned,MA,ISNE,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,5.0
+Planned,MA,ISNE,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,2,252.0
+Planned,MA,ISNE,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",2,10.0
+Planned,MA,ISNE,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",2,6.3
+Planned,MA,ISNE,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",10,231.7
 Planned,MA,ISNE,Batteries,MWH,2028,(L) Regulatory approvals pending. Not under construction,1,168.0
-Planned,MA,ISNE,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",3,11.8
-Planned,MA,ISNE,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,3.0
-Planned,MA,ISNE,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,2,7.0
-Planned,MA,ISNE,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,15.0
-Planned,MA,ISNE,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",5,20.0
+Planned,MA,ISNE,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,2.8
+Planned,MA,ISNE,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,4.0
+Planned,MA,ISNE,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",5,24.0
+Planned,MA,ISNE,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",8,26.0
 Planned,MD,DOPD,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,2.0
-Planned,MD,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,4.0
-Planned,MD,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",8,15.7
+Planned,MD,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",4,7.8
+Planned,MD,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,3.2
+Planned,MD,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",6,11.9
 Planned,ME,ISNE,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,2,15.0
 Planned,ME,ISNE,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,100.0
 Planned,ME,ISNE,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,2.0
@@ -9137,9 +9162,8 @@ Planned,ME,ISNE,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. No
 Planned,ME,ISNE,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,3,111.4
 Planned,ME,ISNE,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,318.0
 Planned,MI,MISO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",1,220.0
-Planned,MI,MISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",2,325.0
-Planned,MI,MISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",4,557.0
-Planned,MI,MISO,Landfill Gas,LFG,2027,(T) Regulatory approvals received. Not under construction,1,1.6
+Planned,MI,MISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,225.0
+Planned,MI,MISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",5,657.0
 Planned,MI,MISO,Natural Gas Fired Combined Cycle,NG,2034,(L) Regulatory approvals pending. Not under construction,1,500.0
 Planned,MI,MISO,Natural Gas Fired Combined Cycle,NG,2034,(T) Regulatory approvals received. Not under construction,1,500.0
 Planned,MI,MISO,Natural Gas Fired Combustion Turbine,NG,2028,"(U) Under construction, less than or equal to 50 percent complete",1,15.0
@@ -9149,26 +9173,28 @@ Planned,MI,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than o
 Planned,MI,MISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,120.0
 Planned,MI,MISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,1,7.0
 Planned,MI,MISO,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,150.0
-Planned,MI,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",3,474.0
+Planned,MI,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",3,474.4
 Planned,MI,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,425.0
 Planned,MI,MISO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,499.0
 Planned,MI,MISO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,MI,MISO,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",6,1066.4
-Planned,MI,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,85.0
+Planned,MI,PJM,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,85.0
 Planned,MI,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,150.0
-Planned,MN,MISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",5,816.5
+Planned,MN,DOPD,Solar Photovoltaic,SUN,2026,(T) Regulatory approvals received. Not under construction,1,3.0
+Planned,MN,MISO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",4,736.5
+Planned,MN,MISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,80.0
 Planned,MN,MISO,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,1,10.0
 Planned,MN,MISO,Natural Gas Fired Combined Cycle,NG,2027,"(V) Under construction, more than 50 percent complete",1,7.5
 Planned,MN,MISO,Natural Gas Fired Combustion Turbine,NG,2028,(L) Regulatory approvals pending. Not under construction,2,420.0
 Planned,MN,MISO,Onshore Wind Turbine,WND,2027,(T) Regulatory approvals received. Not under construction,1,228.0
 Planned,MN,MISO,Onshore Wind Turbine,WND,2028,(L) Regulatory approvals pending. Not under construction,1,200.0
-Planned,MN,MISO,Petroleum Liquids,DFO,2027,"(V) Under construction, more than 50 percent complete",5,17.0
+Planned,MN,MISO,Petroleum Liquids,DFO,2026,"(V) Under construction, more than 50 percent complete",4,12.4
+Planned,MN,MISO,Petroleum Liquids,DFO,2027,"(V) Under construction, more than 50 percent complete",6,30.0
 Planned,MN,MISO,Petroleum Liquids,DFO,2028,(T) Regulatory approvals received. Not under construction,1,3.1
-Planned,MN,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,4.0
-Planned,MN,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,5.0
-Planned,MN,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",3,6.1
-Planned,MN,MISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,2,101.0
-Planned,MN,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",5,12.0
+Planned,MN,MISO,Solar Photovoltaic,SUN,2026,(T) Regulatory approvals received. Not under construction,2,6.0
+Planned,MN,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,2.6
+Planned,MN,MISO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,1,1.0
+Planned,MN,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",7,117.0
 Planned,MN,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,56.0
 Planned,MO,AECI,Natural Gas Fired Combustion Turbine,NG,2027,"(U) Under construction, less than or equal to 50 percent complete",1,419.0
 Planned,MO,AECI,Onshore Wind Turbine,WND,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,247.0
@@ -9181,7 +9207,7 @@ Planned,MO,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 5
 Planned,MO,MISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,400.0
 Planned,MO,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,66.0
 Planned,MO,SPA,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,400.0
-Planned,MO,SWPP,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,1,5.0
+Planned,MO,SWPP,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",1,5.0
 Planned,MO,SWPP,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,31.0
 Planned,MO,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,"(V) Under construction, more than 50 percent complete",2,46.2
 Planned,MO,SWPP,Natural Gas Fired Combustion Turbine,NG,2027,"(U) Under construction, less than or equal to 50 percent complete",3,146.7
@@ -9220,62 +9246,67 @@ Planned,NC,CPLE,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than o
 Planned,NC,CPLE,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,160.0
 Planned,NC,CPLE,Solar Photovoltaic,SUN,2030,(L) Regulatory approvals pending. Not under construction,1,80.0
 Planned,NC,CPLW,Batteries,MWH,2028,(L) Regulatory approvals pending. Not under construction,1,14.0
-Planned,NC,CPLW,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,9.5
+Planned,NC,CPLW,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,9.5
 Planned,NC,CPLW,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,40.0
+Planned,NC,DUK,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",1,11.6
 Planned,NC,DUK,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,2.7
-Planned,NC,DUK,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,11.6
 Planned,NC,DUK,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,167.0
 Planned,NC,DUK,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,50.0
 Planned,NC,DUK,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,32.0
 Planned,NC,DUK,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,32.0
-Planned,NC,DUK,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,4,295.0
-Planned,NC,DUK,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,34.5
-Planned,NC,DUK,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",3,147.9
-Planned,NC,DUK,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,2.0
-Planned,NC,DUK,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,80.0
+Planned,NC,DUK,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,2,135.0
+Planned,NC,DUK,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,73.0
+Planned,NC,DUK,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,34.9
+Planned,NC,DUK,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,42.0
+Planned,NC,DUK,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,3,240.0
 Planned,NC,DUK,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,60.0
 Planned,NC,DUK,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",1,10.0
-Planned,NC,PJM,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,3.9
-Planned,NC,PJM,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,3.9
+Planned,NC,PJM,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",2,7.8
 Planned,NC,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,1,93.0
 Planned,NC,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,75.0
-Planned,ND,MISO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,140.0
+Planned,ND,MISO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,140.0
 Planned,ND,MISO,Onshore Wind Turbine,WND,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,202.0
 Planned,ND,MISO,Onshore Wind Turbine,WND,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,426.0
 Planned,ND,MISO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,295.1
 Planned,ND,SWPP,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,100.0
 Planned,ND,SWPP,Natural Gas Fired Combined Cycle,NG,2029,(L) Regulatory approvals pending. Not under construction,2,759.0
 Planned,ND,SWPP,Natural Gas Fired Combined Cycle,NG,2030,(L) Regulatory approvals pending. Not under construction,2,759.0
-Planned,NE,SWPP,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,50.0
+Planned,NE,SWPP,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",2,130.0
 Planned,NE,SWPP,Natural Gas Fired Combustion Turbine,NG,2028,(T) Regulatory approvals received. Not under construction,1,264.0
 Planned,NE,SWPP,Natural Gas Fired Combustion Turbine,NG,2029,(L) Regulatory approvals pending. Not under construction,2,104.0
 Planned,NE,SWPP,Natural Gas Fired Combustion Turbine,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,530.8
 Planned,NE,SWPP,Natural Gas Fired Combustion Turbine,NG,2029,(T) Regulatory approvals received. Not under construction,3,792.0
 Planned,NE,SWPP,Natural Gas Internal Combustion Engine,NG,2026,"(V) Under construction, more than 50 percent complete",3,7.5
 Planned,NE,SWPP,Natural Gas Internal Combustion Engine,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",12,217.2
+Planned,NE,SWPP,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",1,115.0
 Planned,NE,SWPP,Onshore Wind Turbine,WND,2029,(L) Regulatory approvals pending. Not under construction,1,75.0
 Planned,NE,SWPP,Petroleum Liquids,DFO,2026,"(TS) Construction complete, but not yet in commercial operation",1,1.5
 Planned,NE,SWPP,Petroleum Liquids,DFO,2027,"(U) Under construction, less than or equal to 50 percent complete",2,4.2
+Planned,NE,SWPP,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,202.0
 Planned,NE,SWPP,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,100.0
 Planned,NE,SWPP,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",1,250.0
 Planned,NH,ISNE,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,20.0
 Planned,NJ,NYIS,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,49.8
-Planned,NJ,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",5,12.1
-Planned,NJ,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,2.3
-Planned,NJ,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,4.5
+Planned,NJ,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",2,2.7
+Planned,NJ,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,3.0
+Planned,NJ,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,2.3
+Planned,NJ,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,1.5
 Planned,NJ,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,1.4
 Planned,NM,EPE,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
 Planned,NM,EPE,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,100.0
 Planned,NM,PNM,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",2,168.0
 Planned,NM,PNM,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,1,30.0
-Planned,NM,PNM,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",3,330.0
+Planned,NM,PNM,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",2,250.0
+Planned,NM,PNM,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,80.0
 Planned,NM,PNM,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,50.0
 Planned,NM,PNM,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,1,100.0
 Planned,NM,PNM,Natural Gas Fired Combustion Turbine,NG,2028,(L) Regulatory approvals pending. Not under construction,18,1089.0
 Planned,NM,PNM,Onshore Wind Turbine,WND,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,190.0
-Planned,NM,PNM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",7,207.3
+Planned,NM,PNM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",6,205.6
+Planned,NM,PNM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,1.7
 Planned,NM,PNM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,100.0
-Planned,NM,PNM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",5,284.6
+Planned,NM,PNM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",4,114.6
+Planned,NM,PNM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,170.0
 Planned,NM,PNM,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,90.0
 Planned,NM,SWPP,Natural Gas Internal Combustion Engine,NG,2027,"(U) Under construction, less than or equal to 50 percent complete",1,16.0
 Planned,NM,SWPP,Natural Gas Internal Combustion Engine,NG,2028,"(U) Under construction, less than or equal to 50 percent complete",2,44.0
@@ -9297,17 +9328,18 @@ Planned,NV,NEVP,Batteries,MWH,2028,"(P) Planned for installation, but regulatory
 Planned,NV,NEVP,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,300.0
 Planned,NV,NEVP,Geothermal,GEO,2027,"(P) Planned for installation, but regulatory approvals not initiated",5,26.5
 Planned,NV,NEVP,Natural Gas Fired Combustion Turbine,NG,2028,"(U) Under construction, less than or equal to 50 percent complete",2,416.0
-Planned,NV,NEVP,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",2,401.0
+Planned,NV,NEVP,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",3,421.0
 Planned,NV,NEVP,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,200.0
 Planned,NV,NEVP,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,128.0
-Planned,NV,NEVP,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",2,714.0
+Planned,NV,NEVP,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,700.0
+Planned,NV,NEVP,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,14.0
 Planned,NV,NEVP,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,100.0
 Planned,NV,NEVP,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,300.0
 Planned,NV,NEVP,Solar Photovoltaic,SUN,2028,"(V) Under construction, more than 50 percent complete",1,113.0
 Planned,NV,NEVP,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,300.0
 Planned,NY,ISNE,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,5.0
 Planned,NY,ISNE,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,2.4
-Planned,NY,NYIS,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",3,21.6
+Planned,NY,NYIS,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",2,19.1
 Planned,NY,NYIS,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,2,20.8
 Planned,NY,NYIS,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",2,7.4
 Planned,NY,NYIS,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",18,78.4
@@ -9318,9 +9350,7 @@ Planned,NY,NYIS,Batteries,MWH,2030,"(P) Planned for installation, but regulatory
 Planned,NY,NYIS,Batteries,MWH,2031,"(P) Planned for installation, but regulatory approvals not initiated",1,50.0
 Planned,NY,NYIS,Landfill Gas,LFG,2027,"(U) Under construction, less than or equal to 50 percent complete",1,3.0
 Planned,NY,NYIS,Natural Gas Fired Combined Cycle,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,2.9
-Planned,NY,NYIS,Natural Gas Internal Combustion Engine,NG,2026,"(V) Under construction, more than 50 percent complete",1,2.6
-Planned,NY,NYIS,Offshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",1,924.0
-Planned,NY,NYIS,Offshore Wind Turbine,WND,2027,"(V) Under construction, more than 50 percent complete",1,810.0
+Planned,NY,NYIS,Offshore Wind Turbine,WND,2027,"(V) Under construction, more than 50 percent complete",2,1734.0
 Planned,NY,NYIS,Onshore Wind Turbine,WND,2026,"(V) Under construction, more than 50 percent complete",1,340.0
 Planned,NY,NYIS,Onshore Wind Turbine,WND,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,103.2
 Planned,NY,NYIS,Onshore Wind Turbine,WND,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,126.0
@@ -9328,14 +9358,15 @@ Planned,NY,NYIS,Onshore Wind Turbine,WND,2029,"(P) Planned for installation, but
 Planned,NY,NYIS,Onshore Wind Turbine,WND,2029,"(U) Under construction, less than or equal to 50 percent complete",3,7.2
 Planned,NY,NYIS,Other Waste Biomass,OBG,2039,"(U) Under construction, less than or equal to 50 percent complete",2,21.0
 Planned,NY,NYIS,Petroleum Liquids,DFO,2026,"(TS) Construction complete, but not yet in commercial operation",1,1.0
-Planned,NY,NYIS,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",7,299.7
+Planned,NY,NYIS,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",3,12.9
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,5.0
-Planned,NY,NYIS,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",16,623.4
+Planned,NY,NYIS,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",11,601.4
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,7,595.0
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",9,209.4
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,5,100.0
-Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",12,70.3
-Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",10,86.5
+Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,3.3
+Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",19,99.1
+Planned,NY,NYIS,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",14,103.6
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,5,703.0
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",3,415.0
 Planned,NY,NYIS,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,100.0
@@ -9347,26 +9378,29 @@ Planned,OH,PJM,Batteries,MWH,2027,"(U) Under construction, less than or equal to
 Planned,OH,PJM,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,50.0
 Planned,OH,PJM,Conventional Hydroelectric,WAT,2029,(L) Regulatory approvals pending. Not under construction,2,20.0
 Planned,OH,PJM,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",1,297.0
-Planned,OH,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,50.0
+Planned,OH,PJM,Other Natural Gas,NG,2027,"(V) Under construction, more than 50 percent complete",1,79.2
+Planned,OH,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",5,128.1
 Planned,OH,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,320.0
 Planned,OH,PJM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,115.0
 Planned,OH,PJM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",4,570.0
+Planned,OH,PJM,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,50.0
 Planned,OH,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",5,764.5
 Planned,OH,PJM,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,220.0
 Planned,OH,PJM,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,249.0
 Planned,OH,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,350.0
 Planned,OK,AECI,Natural Gas Fired Combustion Turbine,NG,2027,"(V) Under construction, more than 50 percent complete",1,419.0
+Planned,OK,AECI,Natural Gas Fired Combustion Turbine,NG,2030,(L) Regulatory approvals pending. Not under construction,1,419.0
 Planned,OK,SPA,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,200.0
 Planned,OK,SPA,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,OK,SPA,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,258.0
+Planned,OK,SWPP,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,200.0
 Planned,OK,SWPP,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,301.2
 Planned,OK,SWPP,Natural Gas Fired Combined Cycle,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",4,1372.8
-Planned,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,"(TS) Construction complete, but not yet in commercial operation",2,448.0
 Planned,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,2029,(T) Regulatory approvals received. Not under construction,2,448.0
 Planned,OK,SWPP,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,102.0
-Planned,OK,SWPP,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,400.0
 Planned,OK,SWPP,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,400.0
 Planned,OK,SWPP,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,80.0
+Planned,OK,SWPP,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,155.0
 Planned,OK,SWPP,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,200.0
 Planned,OR,AVRN,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",1,41.0
 Planned,OR,BPAT,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,1,1200.0
@@ -9404,24 +9438,29 @@ Planned,PA,PJM,Natural Gas Fired Combined Cycle,NG,2028,"(P) Planned for install
 Planned,PA,PJM,Natural Gas Fired Combined Cycle,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",6,1884.0
 Planned,PA,PJM,Natural Gas Fired Combustion Turbine,NG,2027,"(V) Under construction, more than 50 percent complete",1,5.8
 Planned,PA,PJM,Natural Gas Internal Combustion Engine,NG,2027,"(V) Under construction, more than 50 percent complete",1,2.5
-Planned,PA,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",2,41.0
-Planned,PA,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",4,129.0
-Planned,PA,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,2.5
+Planned,PA,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",3,42.1
+Planned,PA,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,3.0
+Planned,PA,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,122.5
 Planned,PA,PJM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,3,536.3
 Planned,PA,PJM,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,60.0
-Planned,PA,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,5,163.6
-Planned,PA,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",26,194.1
+Planned,PA,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,4,160.6
+Planned,PA,PJM,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",1,21.0
+Planned,PA,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",30,206.1
 Planned,PA,PJM,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",4,144.8
 Planned,PA,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,5,186.0
 Planned,PA,PJM,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",5,15.0
+Planned,RI,ISNE,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,3.5
 Planned,RI,ISNE,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,3.5
 Planned,SC,CPLE,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,74.9
 Planned,SC,CPLE,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,2,85.6
-Planned,SC,CPLE,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,6,434.6
-Planned,SC,CPLE,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,3,131.0
+Planned,SC,CPLE,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,5,359.6
+Planned,SC,CPLE,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,4,206.0
 Planned,SC,CPLW,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,45.0
 Planned,SC,DUK,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,4.5
-Planned,SC,DUK,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,50.0
+Planned,SC,DUK,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,5.7
+Planned,SC,DUK,Natural Gas Fired Combustion Turbine,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",29,132.5
+Planned,SC,DUK,Natural Gas Fired Combustion Turbine,NG,2028,"(P) Planned for installation, but regulatory approvals not initiated",4,216.0
+Planned,SC,DUK,Natural Gas Fired Combustion Turbine,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,108.0
 Planned,SC,DUK,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,1,70.7
 Planned,SC,SC,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,300.0
 Planned,SC,SC,Petroleum Liquids,DFO,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,114.0
@@ -9433,35 +9472,40 @@ Planned,SC,SCEG,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. N
 Planned,SD,MISO,Natural Gas Fired Combustion Turbine,NG,2029,(L) Regulatory approvals pending. Not under construction,4,145.2
 Planned,SD,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,99.0
 Planned,SD,SWPP,Natural Gas Fired Combustion Turbine,NG,2026,"(V) Under construction, more than 50 percent complete",2,32.0
-Planned,SD,WACM,Natural Gas Internal Combustion Engine,NG,2026,"(V) Under construction, more than 50 percent complete",6,99.6
+Planned,SD,WACM,Natural Gas Internal Combustion Engine,NG,2027,"(V) Under construction, more than 50 percent complete",6,99.6
 Planned,TN,TVA,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,20.0
 Planned,TN,TVA,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",1,50.0
 Planned,TN,TVA,Natural Gas Fired Combined Cycle,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,777.8
 Planned,TN,TVA,Natural Gas Fired Combined Cycle,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",2,777.8
 Planned,TN,TVA,Natural Gas Fired Combined Cycle,NG,2034,"(U) Under construction, less than or equal to 50 percent complete",2,777.8
 Planned,TN,TVA,Natural Gas Fired Combustion Turbine,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",16,1052.8
+Planned,TN,TVA,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,6.1
 Planned,TN,TVA,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",1,42.0
 Planned,TN,TVA,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,3,185.8
 Planned,TN,TVA,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,305.0
 Planned,TN,TVA,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,2,8.8
 Planned,TX,DOPD,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",1,200.0
+Planned,TX,DOPD,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,33.0
+Planned,TX,DOPD,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,95.0
+Planned,TX,EPE,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,TX,EPE,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",1,250.0
+Planned,TX,EPE,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,TX,EPE,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,102.2
 Planned,TX,EPE,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",1,250.0
 Planned,TX,ERCO,All Other,OTH,2026,"(TS) Construction complete, but not yet in commercial operation",1,9.9
 Planned,TX,ERCO,All Other,WH,2028,"(U) Under construction, less than or equal to 50 percent complete",2,28.6
-Planned,TX,ERCO,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",12,1315.9
+Planned,TX,ERCO,Batteries,MWH,2026,"(TS) Construction complete, but not yet in commercial operation",8,1454.6
 Planned,TX,ERCO,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",3,600.0
-Planned,TX,ERCO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",12,1091.3
-Planned,TX,ERCO,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,10,1359.4
-Planned,TX,ERCO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",15,3192.0
-Planned,TX,ERCO,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,2,262.4
-Planned,TX,ERCO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",1,10.0
-Planned,TX,ERCO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",17,3208.5
-Planned,TX,ERCO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",8,877.4
+Planned,TX,ERCO,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",5,99.4
+Planned,TX,ERCO,Batteries,MWH,2027,(L) Regulatory approvals pending. Not under construction,13,1389.1
+Planned,TX,ERCO,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",14,3012.0
+Planned,TX,ERCO,Batteries,MWH,2027,(T) Regulatory approvals received. Not under construction,1,162.4
+Planned,TX,ERCO,Batteries,MWH,2027,"(TS) Construction complete, but not yet in commercial operation",11,792.2
+Planned,TX,ERCO,Batteries,MWH,2027,"(U) Under construction, less than or equal to 50 percent complete",16,3238.6
+Planned,TX,ERCO,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",11,1407.7
 Planned,TX,ERCO,Batteries,MWH,2028,(L) Regulatory approvals pending. Not under construction,15,2338.2
 Planned,TX,ERCO,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",16,3329.1
-Planned,TX,ERCO,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,5,904.3
+Planned,TX,ERCO,Batteries,MWH,2028,(T) Regulatory approvals received. Not under construction,6,1004.3
 Planned,TX,ERCO,Batteries,MWH,2028,"(U) Under construction, less than or equal to 50 percent complete",1,125.0
 Planned,TX,ERCO,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,115.9
 Planned,TX,ERCO,Batteries,MWH,2029,"(P) Planned for installation, but regulatory approvals not initiated",13,2835.1
@@ -9476,39 +9520,38 @@ Planned,TX,ERCO,Natural Gas Fired Combined Cycle,NG,2028,"(P) Planned for instal
 Planned,TX,ERCO,Natural Gas Fired Combined Cycle,NG,2028,"(U) Under construction, less than or equal to 50 percent complete",1,721.0
 Planned,TX,ERCO,Natural Gas Fired Combined Cycle,NG,2029,"(U) Under construction, less than or equal to 50 percent complete",2,1445.0
 Planned,TX,ERCO,Natural Gas Fired Combined Cycle,NG,2030,"(P) Planned for installation, but regulatory approvals not initiated",128,8832.0
+Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2027,(L) Regulatory approvals pending. Not under construction,1,44.2
 Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",7,132.3
 Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2027,(T) Regulatory approvals received. Not under construction,3,120.0
 Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2027,"(TS) Construction complete, but not yet in commercial operation",2,20.0
-Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2027,"(U) Under construction, less than or equal to 50 percent complete",3,923.4
+Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2027,"(U) Under construction, less than or equal to 50 percent complete",4,933.4
 Planned,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,2028,"(U) Under construction, less than or equal to 50 percent complete",1,447.0
-Planned,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2026,"(TS) Construction complete, but not yet in commercial operation",3,9.9
 Planned,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2027,(L) Regulatory approvals pending. Not under construction,6,121.8
 Planned,TX,ERCO,Natural Gas Internal Combustion Engine,NG,2027,"(V) Under construction, more than 50 percent complete",4,10.0
 Planned,TX,ERCO,Nuclear,NUC,2031,"(P) Planned for installation, but regulatory approvals not initiated",2,2234.0
 Planned,TX,ERCO,Nuclear,NUC,2032,"(P) Planned for installation, but regulatory approvals not initiated",2,2234.0
-Planned,TX,ERCO,Onshore Wind Turbine,WND,2026,"(TS) Construction complete, but not yet in commercial operation",3,652.7
-Planned,TX,ERCO,Onshore Wind Turbine,WND,2026,"(V) Under construction, more than 50 percent complete",1,270.0
-Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,(L) Regulatory approvals pending. Not under construction,1,150.0
+Planned,TX,ERCO,Onshore Wind Turbine,WND,2026,"(TS) Construction complete, but not yet in commercial operation",4,922.7
 Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,180.0
 Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,(T) Regulatory approvals received. Not under construction,1,167.8
-Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",2,435.5
-Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,"(V) Under construction, more than 50 percent complete",2,439.6
+Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,"(TS) Construction complete, but not yet in commercial operation",1,152.0
+Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",3,632.0
+Planned,TX,ERCO,Onshore Wind Turbine,WND,2027,"(V) Under construction, more than 50 percent complete",2,553.1
 Planned,TX,ERCO,Onshore Wind Turbine,WND,2028,(L) Regulatory approvals pending. Not under construction,3,1458.5
 Planned,TX,ERCO,Onshore Wind Turbine,WND,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,175.0
 Planned,TX,ERCO,Onshore Wind Turbine,WND,2029,(L) Regulatory approvals pending. Not under construction,2,476.0
 Planned,TX,ERCO,Onshore Wind Turbine,WND,2030,"(P) Planned for installation, but regulatory approvals not initiated",2,246.6
 Planned,TX,ERCO,Petroleum Liquids,DFO,2027,(T) Regulatory approvals received. Not under construction,1,9.9
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",27,6995.6
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",4,1205.9
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",5,989.2
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,17,3218.9
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",11,2122.4
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,8,2257.5
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",4,682.8
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",14,2547.0
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",8,1717.9
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",20,5344.6
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",3,605.9
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",2,633.5
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,16,3038.9
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",8,1652.4
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,10,2626.6
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(TS) Construction complete, but not yet in commercial operation",9,1924.0
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",18,3796.9
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",14,2281.1
 Planned,TX,ERCO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,18,4666.2
-Planned,TX,ERCO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",19,4400.8
+Planned,TX,ERCO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",20,4550.8
 Planned,TX,ERCO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,7,1719.7
 Planned,TX,ERCO,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than or equal to 50 percent complete",2,826.0
 Planned,TX,ERCO,Solar Photovoltaic,SUN,2028,"(V) Under construction, more than 50 percent complete",1,308.0
@@ -9531,6 +9574,7 @@ Planned,TX,SWPP,Batteries,MWH,2029,"(P) Planned for installation, but regulatory
 Planned,TX,SWPP,Natural Gas Fired Combustion Turbine,NG,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,450.0
 Planned,TX,SWPP,Natural Gas Fired Combustion Turbine,NG,2027,"(V) Under construction, more than 50 percent complete",1,199.8
 Planned,TX,SWPP,Natural Gas Fired Combustion Turbine,NG,2028,"(P) Planned for installation, but regulatory approvals not initiated",2,900.0
+Planned,TX,SWPP,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,298.0
 Planned,UT,LDWP,Batteries,MWH,2030,"(P) Planned for installation, but regulatory approvals not initiated",1,150.0
 Planned,UT,LDWP,Geothermal,GEO,2027,"(TS) Construction complete, but not yet in commercial operation",2,86.0
 Planned,UT,LDWP,Hydroelectric Pumped Storage,WAT,2028,"(P) Planned for installation, but regulatory approvals not initiated",4,1000.0
@@ -9549,27 +9593,29 @@ Planned,UT,PACE,Solar Photovoltaic,SUN,2028,"(U) Under construction, less than o
 Planned,UT,PACE,Solar Photovoltaic,SUN,2029,(L) Regulatory approvals pending. Not under construction,1,300.0
 Planned,VA,LGEE,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,20.0
 Planned,VA,PJM,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",3,60.0
-Planned,VA,PJM,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",6,86.0
-Planned,VA,PJM,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",3,80.0
+Planned,VA,PJM,Batteries,MWH,2026,"(V) Under construction, more than 50 percent complete",1,50.0
+Planned,VA,PJM,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,30.0
+Planned,VA,PJM,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,52.0
 Planned,VA,PJM,Natural Gas Fired Combustion Turbine,NG,2029,(L) Regulatory approvals pending. Not under construction,4,1000.0
 Planned,VA,PJM,Offshore Wind Turbine,WND,2027,"(U) Under construction, less than or equal to 50 percent complete",1,2640.0
-Planned,VA,PJM,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",1,50.2
 Planned,VA,PJM,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",2,63.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",3,212.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,2,17.0
-Planned,VA,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,5,208.1
-Planned,VA,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",4,179.8
-Planned,VA,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",1,160.0
+Planned,VA,PJM,Solar Photovoltaic,SUN,2027,(T) Regulatory approvals received. Not under construction,4,58.6
+Planned,VA,PJM,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",5,230.0
+Planned,VA,PJM,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,260.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,7,468.6
 Planned,VA,PJM,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",5,428.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,100.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2028,"(V) Under construction, more than 50 percent complete",1,74.8
 Planned,VA,PJM,Solar Photovoltaic,SUN,2029,"(P) Planned for installation, but regulatory approvals not initiated",4,389.2
+Planned,VA,PJM,Solar Photovoltaic,SUN,2029,(T) Regulatory approvals received. Not under construction,1,149.5
+Planned,VA,PJM,Solar Photovoltaic,SUN,2029,"(V) Under construction, more than 50 percent complete",1,370.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2030,"(P) Planned for installation, but regulatory approvals not initiated",4,884.9
 Planned,VA,PJM,Solar Photovoltaic,SUN,2030,"(U) Under construction, less than or equal to 50 percent complete",1,167.0
 Planned,VA,PJM,Solar Photovoltaic,SUN,2031,"(P) Planned for installation, but regulatory approvals not initiated",1,60.4
 Planned,VA,TVA,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,5.0
-Planned,VT,ISNE,Batteries,MWH,2026,"(U) Under construction, less than or equal to 50 percent complete",1,16.0
+Planned,VT,ISNE,Batteries,MWH,2027,"(V) Under construction, more than 50 percent complete",1,16.0
 Planned,VT,ISNE,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",1,2.0
 Planned,VT,ISNE,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,2,70.0
 Planned,VT,ISNE,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,20.0
@@ -9599,14 +9645,12 @@ Planned,WI,MISO,Natural Gas Fired Combustion Turbine,NG,2028,"(P) Planned for in
 Planned,WI,MISO,Natural Gas Fired Combustion Turbine,NG,2029,(L) Regulatory approvals pending. Not under construction,2,484.0
 Planned,WI,MISO,Natural Gas Fired Combustion Turbine,NG,2029,"(P) Planned for installation, but regulatory approvals not initiated",3,726.0
 Planned,WI,MISO,Onshore Wind Turbine,WND,2027,(T) Regulatory approvals received. Not under construction,1,67.2
-Planned,WI,MISO,Solar Photovoltaic,SUN,2026,(L) Regulatory approvals pending. Not under construction,9,52.0
-Planned,WI,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",3,159.6
+Planned,WI,MISO,Solar Photovoltaic,SUN,2026,"(TS) Construction complete, but not yet in commercial operation",12,211.6
 Planned,WI,MISO,Solar Photovoltaic,SUN,2026,"(U) Under construction, less than or equal to 50 percent complete",1,6.0
-Planned,WI,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",8,341.1
-Planned,WI,MISO,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,3.0
+Planned,WI,MISO,Solar Photovoltaic,SUN,2026,"(V) Under construction, more than 50 percent complete",6,334.8
 Planned,WI,MISO,Solar Photovoltaic,SUN,2027,"(P) Planned for installation, but regulatory approvals not initiated",2,350.0
 Planned,WI,MISO,Solar Photovoltaic,SUN,2027,"(U) Under construction, less than or equal to 50 percent complete",2,308.0
-Planned,WI,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",2,251.4
+Planned,WI,MISO,Solar Photovoltaic,SUN,2027,"(V) Under construction, more than 50 percent complete",3,254.4
 Planned,WI,MISO,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,3,1707.0
 Planned,WI,MISO,Solar Photovoltaic,SUN,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,100.0
 Planned,WI,MISO,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,101.0
@@ -9616,6 +9660,7 @@ Planned,WV,PJM,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under co
 Planned,WV,PJM,Conventional Hydroelectric,WAT,2028,"(P) Planned for installation, but regulatory approvals not initiated",4,11.0
 Planned,WV,PJM,Conventional Hydroelectric,WAT,2029,(L) Regulatory approvals pending. Not under construction,11,78.8
 Planned,WV,PJM,Natural Gas Fired Combined Cycle,NG,2028,(L) Regulatory approvals pending. Not under construction,2,578.9
+Planned,WV,PJM,Other Natural Gas,NG,2027,"(V) Under construction, more than 50 percent complete",1,25.0
 Planned,WV,PJM,Solar Photovoltaic,SUN,2027,(L) Regulatory approvals pending. Not under construction,1,8.4
 Planned,WV,PJM,Solar Photovoltaic,SUN,2028,(L) Regulatory approvals pending. Not under construction,3,197.5
 Planned,WV,PJM,Solar Photovoltaic,SUN,2028,(T) Regulatory approvals received. Not under construction,1,117.1
@@ -9624,6 +9669,7 @@ Planned,WY,CISO,Onshore Wind Turbine,WND,2032,"(U) Under construction, less than
 Planned,WY,CISO,Onshore Wind Turbine,WND,2033,"(U) Under construction, less than or equal to 50 percent complete",1,553.5
 Planned,WY,PACE,Nuclear,NUC,2030,(L) Regulatory approvals pending. Not under construction,1,500.0
 Planned,WY,PACE,Onshore Wind Turbine,WND,2028,(L) Regulatory approvals pending. Not under construction,1,6.1
+Planned,WY,Unknown,Other Natural Gas,NG,2027,"(V) Under construction, more than 50 percent complete",1,702.0
 Planned,WY,WACM,Batteries,MWH,2027,"(P) Planned for installation, but regulatory approvals not initiated",1,200.0
 Planned,WY,WACM,Batteries,MWH,2028,"(P) Planned for installation, but regulatory approvals not initiated",1,400.0
 Planned,WY,WACM,Batteries,MWH,2029,(L) Regulatory approvals pending. Not under construction,1,499.0
@@ -10149,6 +10195,7 @@ Retired,FL,FPC,Petroleum Liquids,DFO,2015,,1,71.2
 Retired,FL,FPC,Petroleum Liquids,DFO,2016,,5,195.6
 Retired,FL,FPC,Petroleum Liquids,DFO,2020,,1,33.7
 Retired,FL,FPC,Petroleum Liquids,DFO,2025,,1,56.7
+Retired,FL,FPC,Petroleum Liquids,DFO,2026,,3,170.1
 Retired,FL,FPC,Petroleum Liquids,RFO,2009,,3,494.3
 Retired,FL,FPC,Solar Photovoltaic,SUN,2021,,1,10.0
 Retired,FL,FPC,Wood/Wood Waste Biomass,BLQ,2023,,5,73.0
